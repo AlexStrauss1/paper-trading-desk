@@ -1,5 +1,5 @@
 {
- "cash": 9763.181938400005,
+ "cash": 8268.951891400004,
  "positions": {
   "MDT": {
    "qty": 2.0967,
@@ -14,6 +14,90 @@
    "trail": null,
    "tp": null,
    "sl": 91.73
+  },
+  "TGT": {
+   "qty": 1.4564,
+   "avg_price": 170.99,
+   "opened": "2026-11-30T23:35:08+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "3 down days",
+   "entry_date": "2026-11-30",
+   "max_hold": 7,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": 157.31
+  },
+  "KO": {
+   "qty": 2.5958,
+   "avg_price": 95.94,
+   "opened": "2026-11-30T23:35:08+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "3 down days",
+   "entry_date": "2026-11-30",
+   "max_hold": 7,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": 88.26
+  },
+  "ABBV": {
+   "qty": 0.8555,
+   "avg_price": 291.1,
+   "opened": "2026-11-30T23:35:08+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "3 down days",
+   "entry_date": "2026-11-30",
+   "max_hold": 7,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": 267.81
+  },
+  "KDP": {
+   "qty": 7.3012,
+   "avg_price": 34.11,
+   "opened": "2026-11-30T23:35:08+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "3 down days",
+   "entry_date": "2026-11-30",
+   "max_hold": 7,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": 31.38
+  },
+  "KR": {
+   "qty": 3.7137,
+   "avg_price": 67.06,
+   "opened": "2026-11-30T23:35:08+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "3 down days",
+   "entry_date": "2026-11-30",
+   "max_hold": 7,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": 61.7
+  },
+  "VEEV": {
+   "qty": 0.9403,
+   "avg_price": 264.85,
+   "opened": "2026-11-30T23:35:08+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "3 down days",
+   "entry_date": "2026-11-30",
+   "max_hold": 7,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": 243.66
   }
  },
  "last_prices": {
@@ -23,7 +107,7 @@
   "LOW": 231.04,
   "MRNA": 195.54,
   "AMGN": 450.38,
-  "VEEV": 262.92,
+  "VEEV": 264.85,
   "ILMN": 210.01,
   "DE": 633.227,
   "VRTX": 539.385,
@@ -51,7 +135,7 @@
   "TRV": 393.06,
   "PSX": 242.12,
   "VLO": 329.39,
-  "ABBV": 286.095,
+  "ABBV": 291.1,
   "JNJ": 276.46,
   "BRK-B": 577.21,
   "LLY": 1407.59,
@@ -78,7 +162,7 @@
   "WDAY": 173.36,
   "ABT": 102.95,
   "CAH": 279.65,
-  "KO": 96.935,
+  "KO": 95.94,
   "MCK": 1078.09,
   "MSI": 540.69,
   "CB": 375.37,
@@ -94,7 +178,7 @@
   "FDX": 314.64,
   "MDLZ": 65.69,
   "WM": 238.67,
-  "MDT": 95.41,
+  "MDT": 94.74,
   "HUM": 380.0,
   "CME": 306.31,
   "KMB": 105.25,
@@ -105,7 +189,10 @@
   "ADSK": 243.45,
   "REGN": 987.09,
   "GILD": 170.55,
-  "SO": 94.11
+  "SO": 94.11,
+  "TGT": 170.99,
+  "KDP": 34.11,
+  "KR": 67.06
  },
  "trades": [
   {
@@ -1349,6 +1436,66 @@
    "reason": "held 7 trading days",
    "pnl": -11.93,
    "pnl_pct": -4.83
+  },
+  {
+   "time": "2026-11-30T23:35:08+00:00",
+   "ticker": "TGT",
+   "side": "buy",
+   "qty": 1.4564,
+   "price": 170.99,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "3 down days"
+  },
+  {
+   "time": "2026-11-30T23:35:08+00:00",
+   "ticker": "KO",
+   "side": "buy",
+   "qty": 2.5958,
+   "price": 95.94,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "3 down days"
+  },
+  {
+   "time": "2026-11-30T23:35:08+00:00",
+   "ticker": "ABBV",
+   "side": "buy",
+   "qty": 0.8555,
+   "price": 291.1,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "3 down days"
+  },
+  {
+   "time": "2026-11-30T23:35:08+00:00",
+   "ticker": "KDP",
+   "side": "buy",
+   "qty": 7.3012,
+   "price": 34.11,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "3 down days"
+  },
+  {
+   "time": "2026-11-30T23:35:08+00:00",
+   "ticker": "KR",
+   "side": "buy",
+   "qty": 3.7137,
+   "price": 67.06,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "3 down days"
+  },
+  {
+   "time": "2026-11-30T23:35:08+00:00",
+   "ticker": "VEEV",
+   "side": "buy",
+   "qty": 0.9403,
+   "price": 264.85,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "3 down days"
   }
  ],
  "events": [
@@ -2839,15 +2986,63 @@
    "price": 984.87,
    "source": "auto",
    "result": "filled sell 0.2387 @ 984.87 (held 7 trading days)"
+  },
+  {
+   "time": "2026-11-30T23:35:08+00:00",
+   "ticker": "TGT",
+   "action": "buy",
+   "price": 170.99,
+   "source": "auto",
+   "result": "filled buy 1.4564 @ 170.99 (3 down days)"
+  },
+  {
+   "time": "2026-11-30T23:35:08+00:00",
+   "ticker": "KO",
+   "action": "buy",
+   "price": 95.94,
+   "source": "auto",
+   "result": "filled buy 2.5958 @ 95.94 (3 down days)"
+  },
+  {
+   "time": "2026-11-30T23:35:08+00:00",
+   "ticker": "ABBV",
+   "action": "buy",
+   "price": 291.1,
+   "source": "auto",
+   "result": "filled buy 0.8555 @ 291.1 (3 down days)"
+  },
+  {
+   "time": "2026-11-30T23:35:08+00:00",
+   "ticker": "KDP",
+   "action": "buy",
+   "price": 34.11,
+   "source": "auto",
+   "result": "filled buy 7.3012 @ 34.11 (3 down days)"
+  },
+  {
+   "time": "2026-11-30T23:35:08+00:00",
+   "ticker": "KR",
+   "action": "buy",
+   "price": 67.06,
+   "source": "auto",
+   "result": "filled buy 3.7137 @ 67.06 (3 down days)"
+  },
+  {
+   "time": "2026-11-30T23:35:08+00:00",
+   "ticker": "VEEV",
+   "action": "buy",
+   "price": 264.85,
+   "source": "auto",
+   "result": "filled buy 0.9403 @ 264.85 (3 down days)"
   }
  ],
  "day": {
-  "date": "2026-11-27",
-  "start_equity": 9963.228085400002,
+  "date": "2026-11-30",
+  "start_equity": 9961.823296400005,
   "trades": 6
  },
  "halted": false,
- "last_daily_run": "2026-11-27",
+ "last_daily_run": "2026-11-30",
  "price_sources": {
   "TMO": "yahoo",
   "MMM": "yahoo",
@@ -2906,41 +3101,41 @@
   "COR": "yahoo"
  },
  "status": {
-  "note": "next decision after 15:30 ET on trading days",
+  "note": "6 action(s) at today's run",
   "decisions": [
    {
-    "ticker": "PSX",
-    "info": "242.12",
-    "decision": "CLOSED: closed above prior high"
+    "ticker": "TGT",
+    "info": "170.99",
+    "decision": "BOUGHT: 3 down days"
    },
    {
-    "ticker": "ABNB",
-    "info": "179.16",
-    "decision": "CLOSED: closed above prior high"
+    "ticker": "KO",
+    "info": "95.94",
+    "decision": "BOUGHT: 3 down days"
    },
    {
-    "ticker": "PM",
-    "info": "187.80",
-    "decision": "CLOSED: closed above prior high"
+    "ticker": "ABBV",
+    "info": "291.10",
+    "decision": "BOUGHT: 3 down days"
    },
    {
-    "ticker": "MPC",
-    "info": "359.80",
-    "decision": "CLOSED: closed above prior high"
+    "ticker": "KDP",
+    "info": "34.11",
+    "decision": "BOUGHT: 3 down days"
    },
    {
-    "ticker": "VLO",
-    "info": "329.39",
-    "decision": "CLOSED: closed above prior high"
+    "ticker": "KR",
+    "info": "67.06",
+    "decision": "BOUGHT: 3 down days"
    },
    {
-    "ticker": "EQIX",
-    "info": "984.87",
-    "decision": "CLOSED: held 7 trading days"
+    "ticker": "VEEV",
+    "info": "264.85",
+    "decision": "BOUGHT: 3 down days"
    }
   ],
-  "last_run": "2026-11-30T14:29:32+00:00",
+  "last_run": "2026-11-30T23:34:40+00:00",
   "market_open": false,
-  "last_daily": "2026-11-27T21:11:57+00:00"
+  "last_daily": "2026-11-30T23:35:08+00:00"
  }
 }

@@ -1,20 +1,6 @@
 {
- "cash": 4079.0736000999996,
+ "cash": 4339.5076601,
  "positions": {
-  "MRNA": {
-   "qty": 9.4313,
-   "avg_price": 206.8,
-   "opened": "2026-11-17T21:10:47+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "leader pullback",
-   "entry_date": "2026-11-17",
-   "max_hold": 15,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": 192.32
-  },
   "JNJ": {
    "qty": 7.0369,
    "avg_price": 272.72,
@@ -42,18 +28,32 @@
    "trail": null,
    "tp": null,
    "sl": 640.54
+  },
+  "KO": {
+   "qty": 21.252,
+   "avg_price": 95.94,
+   "opened": "2026-11-30T23:35:08+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "leader pullback",
+   "entry_date": "2026-11-30",
+   "max_hold": 15,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": 89.22
   }
  },
  "last_prices": {
-  "MRNA": 228.64,
+  "MRNA": 243.8,
   "VEEV": 279.095,
   "TRV": 406.76,
   "ABBV": 300.28,
-  "JNJ": 275.51,
-  "TMO": 683.04,
+  "JNJ": 270.96,
+  "TMO": 687.9,
   "HLT": 362.3,
   "MAR": 406.64,
-  "KO": 95.82
+  "KO": 95.94
  },
  "trades": [
   {
@@ -173,6 +173,28 @@
    "reason": "new 10-day high",
    "pnl": 74.29,
    "pnl_pct": 3.87
+  },
+  {
+   "time": "2026-11-30T23:35:08+00:00",
+   "ticker": "MRNA",
+   "side": "sell",
+   "qty": 9.4313,
+   "price": 243.8,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "new 10-day high",
+   "pnl": 348.96,
+   "pnl_pct": 17.89
+  },
+  {
+   "time": "2026-11-30T23:35:08+00:00",
+   "ticker": "KO",
+   "side": "buy",
+   "qty": 21.252,
+   "price": 95.94,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "leader pullback"
   }
  ],
  "events": [
@@ -287,15 +309,31 @@
    "price": 406.76,
    "source": "auto",
    "result": "filled sell 4.9007 @ 406.76 (new 10-day high)"
+  },
+  {
+   "time": "2026-11-30T23:35:08+00:00",
+   "ticker": "MRNA",
+   "action": "sell",
+   "price": 243.8,
+   "source": "auto",
+   "result": "filled sell 9.4313 @ 243.8 (new 10-day high)"
+  },
+  {
+   "time": "2026-11-30T23:35:08+00:00",
+   "ticker": "KO",
+   "action": "buy",
+   "price": 95.94,
+   "source": "auto",
+   "result": "filled buy 21.252 @ 95.94 (leader pullback)"
   }
  ],
  "day": {
-  "date": "2026-11-25",
-  "start_equity": 9992.199777099999,
-  "trades": 1
+  "date": "2026-11-30",
+  "start_equity": 10194.615784099999,
+  "trades": 2
  },
  "halted": false,
- "last_daily_run": "2026-11-27",
+ "last_daily_run": "2026-11-30",
  "price_sources": {
   "MRNA": "yahoo",
   "VEEV": "yahoo",
@@ -305,10 +343,21 @@
   "TMO": "yahoo"
  },
  "status": {
-  "note": "next decision after 15:30 ET on trading days",
-  "decisions": [],
-  "last_run": "2026-11-30T14:29:32+00:00",
+  "note": "2 action(s) at today's run",
+  "decisions": [
+   {
+    "ticker": "MRNA",
+    "info": "243.80",
+    "decision": "CLOSED: new 10-day high"
+   },
+   {
+    "ticker": "KO",
+    "info": "95.94",
+    "decision": "BOUGHT: leader pullback"
+   }
+  ],
+  "last_run": "2026-11-30T23:34:40+00:00",
   "market_open": false,
-  "last_daily": "2026-11-27T21:11:57+00:00"
+  "last_daily": "2026-11-30T23:35:08+00:00"
  }
 }

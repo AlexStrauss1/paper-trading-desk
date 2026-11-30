@@ -145,8 +145,8 @@
  "last_prices": {
   "KO": 95.82,
   "JNJ": 267.14,
-  "CAH": 282.86,
-  "ABBV": 291.88,
+  "CAH": 280.81,
+  "ABBV": 291.1,
   "LLY": 1351.12,
   "MCK": 1051.625,
   "MO": 74.68,
@@ -171,27 +171,27 @@
   "HCA": 511.735,
   "DUK": 131.91,
   "SO": 95.04,
-  "ORLY": 96.28,
+  "ORLY": 94.6,
   "APP": 415.22,
-  "PCG": 14.43,
-  "TGT": 171.97,
-  "DIS": 127.24,
+  "PCG": 14.32,
+  "TGT": 170.99,
+  "DIS": 128.59,
   "CMG": 37.41,
-  "WMT": 133.13,
-  "T": 23.21,
-  "GILD": 177.0,
-  "REGN": 992.14,
+  "WMT": 130.03,
+  "T": 23.1,
+  "GILD": 175.06,
+  "REGN": 969.6,
   "MRSH": 218.04,
   "VRTX": 564.12,
   "VZ": 47.54,
   "AZO": 3408.24,
   "SCHW": 94.06,
   "DKS": 164.41,
-  "MSI": 544.83,
+  "MSI": 546.75,
   "MDLZ": 67.81,
   "HD": 362.15,
   "O": 60.51,
-  "LOW": 236.46,
+  "LOW": 236.67,
   "AON": 348.43,
   "TJX": 146.09,
   "MCD": 283.45,
@@ -201,7 +201,14 @@
   "HPQ": 32.15,
   "SHW": 363.24,
   "HON": 228.48,
-  "FTNT": 139.48
+  "FTNT": 144.42,
+  "OKTA": 216.2,
+  "PANW": 403.96,
+  "UPS": 113.57,
+  "TTWO": 237.61,
+  "TSLA": 413.73,
+  "COHR": 242.64,
+  "AKAM": 94.1
  },
  "trades": [
   {
@@ -1431,15 +1438,95 @@
    "price": 164.41,
    "source": "auto",
    "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-11-30T23:35:08+00:00",
+   "ticker": "OKTA",
+   "action": "buy",
+   "price": 216.2,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-11-30T23:35:08+00:00",
+   "ticker": "MSI",
+   "action": "buy",
+   "price": 546.75,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-11-30T23:35:08+00:00",
+   "ticker": "PANW",
+   "action": "buy",
+   "price": 403.96,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-11-30T23:35:08+00:00",
+   "ticker": "UPS",
+   "action": "buy",
+   "price": 113.57,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-11-30T23:35:08+00:00",
+   "ticker": "LOW",
+   "action": "buy",
+   "price": 236.67,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-11-30T23:35:08+00:00",
+   "ticker": "TTWO",
+   "action": "buy",
+   "price": 237.61,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-11-30T23:35:08+00:00",
+   "ticker": "FTNT",
+   "action": "buy",
+   "price": 144.42,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-11-30T23:35:08+00:00",
+   "ticker": "TSLA",
+   "action": "buy",
+   "price": 413.73,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-11-30T23:35:08+00:00",
+   "ticker": "COHR",
+   "action": "buy",
+   "price": 242.64,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-11-30T23:35:08+00:00",
+   "ticker": "AKAM",
+   "action": "buy",
+   "price": 94.1,
+   "source": "auto",
+   "result": "rejected: not enough cash"
   }
  ],
  "day": {
-  "date": "2026-11-27",
-  "start_equity": 9670.8006624,
+  "date": "2026-11-30",
+  "start_equity": 9580.4655894,
   "trades": 0
  },
  "halted": false,
- "last_daily_run": "2026-11-27",
+ "last_daily_run": "2026-11-30",
  "price_sources": {
   "KO": "yahoo",
   "JNJ": "yahoo",
@@ -1461,16 +1548,16 @@
   "REGN": "yahoo"
  },
  "status": {
-  "note": "next decision after 15:30 ET on trading days",
+  "note": "1 action(s) at today's run",
   "decisions": [
    {
-    "ticker": "+24",
+    "ticker": "+10",
     "info": "",
-    "decision": "more signals, out of cash: MSI, COST, MRSH, ADP, ALL, LIN, AAPL, PTC\u2026"
+    "decision": "more signals, out of cash: OKTA, MSI, PANW, UPS, LOW, TTWO, FTNT, TSLA\u2026"
    }
   ],
-  "last_run": "2026-11-30T14:29:32+00:00",
+  "last_run": "2026-11-30T23:34:40+00:00",
   "market_open": false,
-  "last_daily": "2026-11-27T21:11:57+00:00"
+  "last_daily": "2026-11-30T23:35:08+00:00"
  }
 }

@@ -1,5 +1,5 @@
 {
- "cash": 8948.4504812,
+ "cash": 8948.7497952,
  "positions": {
   "TGT": {
    "qty": 1.4454,
@@ -43,14 +43,14 @@
    "tp": null,
    "sl": null
   },
-  "MCK": {
-   "qty": 0.231,
-   "avg_price": 1075.66,
-   "opened": "2026-11-27T21:11:57+00:00",
+  "CAH": {
+   "qty": 0.8846,
+   "avg_price": 280.81,
+   "opened": "2026-11-30T23:35:08+00:00",
    "side": "long",
    "source": "auto",
    "reason": "leader dip",
-   "entry_date": "2026-11-27",
+   "entry_date": "2026-11-30",
    "max_hold": 10,
    "meta": null,
    "trail": null,
@@ -60,7 +60,7 @@
  },
  "last_prices": {
   "MRNA": 211.85,
-  "TGT": 171.97,
+  "TGT": 170.99,
   "AMGN": 450.38,
   "MSI": 528.285,
   "VEEV": 273.62,
@@ -73,16 +73,16 @@
   "PSX": 242.12,
   "TRV": 395.43,
   "VLO": 329.39,
-  "ABBV": 291.88,
+  "ABBV": 291.1,
   "JNJ": 276.46,
   "BRK-B": 577.21,
   "LLY": 1407.59,
   "MRK": 141.57,
   "KDP": 35.46,
   "V": 410.06,
-  "CAH": 279.65,
-  "KO": 97.4,
-  "MCK": 1075.66,
+  "CAH": 280.81,
+  "KO": 95.94,
+  "MCK": 1076.64,
   "PG": 170.08,
   "MO": 76.245,
   "MA": 637.058,
@@ -925,6 +925,28 @@
    "broker": "sim",
    "source": "auto",
    "reason": "leader dip"
+  },
+  {
+   "time": "2026-11-30T23:35:08+00:00",
+   "ticker": "MCK",
+   "side": "sell",
+   "qty": 0.231,
+   "price": 1076.64,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "bounced",
+   "pnl": 0.23,
+   "pnl_pct": 0.09
+  },
+  {
+   "time": "2026-11-30T23:35:08+00:00",
+   "ticker": "CAH",
+   "side": "buy",
+   "qty": 0.8846,
+   "price": 280.81,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "leader dip"
   }
  ],
  "events": [
@@ -1535,15 +1557,31 @@
    "price": 1075.66,
    "source": "auto",
    "result": "filled buy 0.231 @ 1075.66 (leader dip)"
+  },
+  {
+   "time": "2026-11-30T23:35:08+00:00",
+   "ticker": "MCK",
+   "action": "sell",
+   "price": 1076.64,
+   "source": "auto",
+   "result": "filled sell 0.231 @ 1076.64 (bounced)"
+  },
+  {
+   "time": "2026-11-30T23:35:08+00:00",
+   "ticker": "CAH",
+   "action": "buy",
+   "price": 280.81,
+   "source": "auto",
+   "result": "filled buy 0.8846 @ 280.81 (leader dip)"
   }
  ],
  "day": {
-  "date": "2026-11-27",
-  "start_equity": 9942.6231872,
-  "trades": 7
+  "date": "2026-11-30",
+  "start_equity": 9937.042907199999,
+  "trades": 2
  },
  "halted": false,
- "last_daily_run": "2026-11-27",
+ "last_daily_run": "2026-11-30",
  "price_sources": {
   "MRNA": "yahoo",
   "TGT": "yahoo",
@@ -1580,46 +1618,21 @@
   "AAPL": "yahoo"
  },
  "status": {
-  "note": "next decision after 15:30 ET on trading days",
+  "note": "2 action(s) at today's run",
   "decisions": [
    {
-    "ticker": "MPC",
-    "info": "359.80",
-    "decision": "CLOSED: bounced"
-   },
-   {
-    "ticker": "PSX",
-    "info": "242.12",
-    "decision": "CLOSED: bounced"
-   },
-   {
-    "ticker": "VLO",
-    "info": "329.39",
-    "decision": "CLOSED: bounced"
-   },
-   {
-    "ticker": "TGT",
-    "info": "171.97",
-    "decision": "BOUGHT: leader dip"
-   },
-   {
-    "ticker": "KO",
-    "info": "97.40",
-    "decision": "BOUGHT: leader dip"
-   },
-   {
-    "ticker": "ABBV",
-    "info": "291.88",
-    "decision": "BOUGHT: leader dip"
-   },
-   {
     "ticker": "MCK",
-    "info": "1075.66",
+    "info": "1076.64",
+    "decision": "CLOSED: bounced"
+   },
+   {
+    "ticker": "CAH",
+    "info": "280.81",
     "decision": "BOUGHT: leader dip"
    }
   ],
-  "last_run": "2026-11-30T14:29:32+00:00",
+  "last_run": "2026-11-30T23:34:40+00:00",
   "market_open": false,
-  "last_daily": "2026-11-27T21:11:57+00:00"
+  "last_daily": "2026-11-30T23:35:08+00:00"
  }
 }
