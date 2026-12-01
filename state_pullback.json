@@ -340,7 +340,8 @@
   "TRV": "yahoo",
   "ABBV": "yahoo",
   "JNJ": "yahoo",
-  "TMO": "yahoo"
+  "TMO": "yahoo",
+  "KO": "yahoo"
  },
  "status": {
   "note": "2 action(s) at today's run",
@@ -356,7 +357,7 @@
     "decision": "BOUGHT: leader pullback"
    }
   ],
-  "last_run": "2026-11-30T23:34:40+00:00",
+  "last_run": "2026-12-01T04:48:04+00:00",
   "market_open": false,
   "last_daily": "2026-11-30T23:35:08+00:00"
  }
