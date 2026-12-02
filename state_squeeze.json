@@ -31,9 +31,9 @@
   }
  },
  "last_prices": {
-  "PCG": 14.43,
+  "PCG": 14.725,
   "ABBV": 291.1,
-  "SO": 94.08
+  "SO": 95.58
  },
  "trades": [
   {
@@ -129,8 +129,8 @@
     "decision": "CLOSED: below 20-day"
    }
   ],
-  "last_run": "2026-12-02T11:42:51+00:00",
-  "market_open": false,
+  "last_run": "2026-12-02T17:48:09+00:00",
+  "market_open": true,
   "last_daily": "2026-11-30T23:35:08+00:00"
  },
  "price_sources": {

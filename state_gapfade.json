@@ -3026,8 +3026,8 @@
     "decision": "short exposure would exceed 100% of equity"
    }
   ],
-  "last_run": "2026-12-02T11:42:51+00:00",
-  "market_open": false,
+  "last_run": "2026-12-02T17:48:09+00:00",
+  "market_open": true,
   "last_daily": null
  },
  "gap_scan_date": "2026-11-27",
