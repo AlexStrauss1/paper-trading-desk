@@ -176,19 +176,19 @@
   }
  },
  "last_prices": {
-  "ABBV": 285.76,
-  "LLY": 1384.23,
-  "KO": 94.64,
-  "JNJ": 264.32,
-  "MO": 77.305,
-  "AAPL": 344.91,
-  "PG": 173.97,
-  "CL": 97.61,
-  "COST": 1103.04,
-  "CAH": 267.17,
+  "ABBV": 285.6,
+  "LLY": 1390.95,
+  "KO": 94.85,
+  "JNJ": 264.38,
+  "MO": 77.13,
+  "AAPL": 346.85,
+  "PG": 175.15,
+  "CL": 98.46,
+  "COST": 1095.26,
+  "CAH": 268.23,
   "HUM": 385.55,
-  "MCK": 1055.57,
-  "BRK-B": 569.7,
+  "MCK": 1054.86,
+  "BRK-B": 574.46,
   "CB": 381.39,
   "ADP": 319.43,
   "WM": 247.22,
@@ -196,15 +196,20 @@
   "ELV": 446.47,
   "DUK": 131.91,
   "CME": 319.37,
-  "DIS": 129.8,
+  "DIS": 129.95,
   "TGT": 176.06,
   "GILD": 178.29,
-  "REGN": 992.14,
+  "REGN": 1001.37,
   "MRSH": 218.04,
   "VRTX": 564.12,
-  "MSI": 546.75,
+  "MSI": 565.67,
   "MDLZ": 67.81,
-  "PTC": 196.85
+  "PTC": 196.85,
+  "OKTA": 232.17,
+  "PANW": 461.91,
+  "WELL": 250.74,
+  "UPS": 119.13,
+  "XEL": 82.41
  },
  "trades": [
   {
@@ -728,15 +733,71 @@
    "price": 546.75,
    "source": "auto",
    "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-03T21:46:10+00:00",
+   "ticker": "OKTA",
+   "action": "buy",
+   "price": 232.17,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-03T21:46:10+00:00",
+   "ticker": "PANW",
+   "action": "buy",
+   "price": 461.91,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-03T21:46:10+00:00",
+   "ticker": "MSI",
+   "action": "buy",
+   "price": 565.67,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-03T21:46:10+00:00",
+   "ticker": "REGN",
+   "action": "buy",
+   "price": 1001.37,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-03T21:46:10+00:00",
+   "ticker": "WELL",
+   "action": "buy",
+   "price": 250.74,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-03T21:46:10+00:00",
+   "ticker": "UPS",
+   "action": "buy",
+   "price": 119.13,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-03T21:46:10+00:00",
+   "ticker": "XEL",
+   "action": "buy",
+   "price": 82.41,
+   "source": "auto",
+   "result": "rejected: not enough cash"
   }
  ],
  "day": {
-  "date": "2026-11-30",
-  "start_equity": 9769.485260500001,
+  "date": "2026-12-03",
+  "start_equity": 9714.501074500002,
   "trades": 0
  },
  "halted": false,
- "last_daily_run": "2026-11-30",
+ "last_daily_run": "2026-12-03",
  "price_sources": {
   "ABBV": "yahoo",
   "LLY": "yahoo",
@@ -754,16 +815,16 @@
   "DIS": "yahoo"
  },
  "status": {
-  "note": "next decision after 15:30 ET on trading days",
+  "note": "1 action(s) at today's run",
   "decisions": [
    {
-    "ticker": "+1",
+    "ticker": "+7",
     "info": "",
-    "decision": "more signals, out of cash: MSI"
+    "decision": "more signals, out of cash: OKTA, PANW, MSI, REGN, WELL, UPS, XEL"
    }
   ],
-  "last_run": "2026-12-03T15:47:03+00:00",
-  "market_open": true,
-  "last_daily": "2026-11-30T23:35:08+00:00"
+  "last_run": "2026-12-03T21:45:43+00:00",
+  "market_open": false,
+  "last_daily": "2026-12-03T21:46:10+00:00"
  }
 }

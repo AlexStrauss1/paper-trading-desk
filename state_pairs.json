@@ -1,5 +1,5 @@
 {
- "cash": 2081.0948875000017,
+ "cash": 0.004943500001900247,
  "positions": {
   "HD": {
    "qty": 5.8391,
@@ -68,14 +68,33 @@
    "trail": null,
    "tp": null,
    "sl": 291.73
+  },
+  "CL": {
+   "qty": 21.1364,
+   "avg_price": 98.46,
+   "opened": "2026-12-03T21:46:13+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "CL lags PG",
+   "entry_date": "2026-12-03",
+   "max_hold": 20,
+   "meta": [
+    "PG",
+    "CL"
+   ],
+   "trail": null,
+   "tp": null,
+   "sl": 90.58
   }
  },
  "last_prices": {
   "NVDA": 166.27,
-  "HD": 353.08,
-  "XOM": 161.52,
-  "FDX": 320.205,
-  "JPM": 319.495
+  "HD": 354.87,
+  "XOM": 161.37,
+  "FDX": 324.91,
+  "JPM": 320.91,
+  "CL": 98.46,
+  "WMT": 126.04
  },
  "trades": [
   {
@@ -183,6 +202,16 @@
    "broker": "sim",
    "source": "auto",
    "reason": "JPM lags WFC"
+  },
+  {
+   "time": "2026-12-03T21:46:13+00:00",
+   "ticker": "CL",
+   "side": "buy",
+   "qty": 21.1364,
+   "price": 98.46,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "CL lags PG"
   }
  ],
  "events": [
@@ -265,15 +294,31 @@
    "price": 317.1,
    "source": "auto",
    "result": "filled buy 6.5488 @ 317.1 (JPM lags WFC)"
+  },
+  {
+   "time": "2026-12-03T21:46:13+00:00",
+   "ticker": "CL",
+   "action": "buy",
+   "price": 98.46,
+   "source": "auto",
+   "result": "filled buy 21.1364 @ 98.46 (CL lags PG)"
+  },
+  {
+   "time": "2026-12-03T21:46:13+00:00",
+   "ticker": "WMT",
+   "action": "buy",
+   "price": 126.04,
+   "source": "auto",
+   "result": "rejected: not enough cash"
   }
  ],
  "day": {
-  "date": "2026-11-24",
-  "start_equity": 10383.243841500002,
-  "trades": 2
+  "date": "2026-12-03",
+  "start_equity": 10568.386317500002,
+  "trades": 1
  },
  "halted": false,
- "last_daily_run": "2026-11-30",
+ "last_daily_run": "2026-12-03",
  "price_sources": {
   "NVDA": "yahoo",
   "HD": "yahoo",
@@ -282,10 +327,21 @@
   "JPM": "yahoo"
  },
  "status": {
-  "note": "next decision after 15:30 ET on trading days",
-  "decisions": [],
-  "last_run": "2026-12-03T15:47:03+00:00",
-  "market_open": true,
-  "last_daily": "2026-11-30T23:35:10+00:00"
+  "note": "2 action(s) at today's run",
+  "decisions": [
+   {
+    "ticker": "CL",
+    "info": "98.46",
+    "decision": "BOUGHT: CL lags PG"
+   },
+   {
+    "ticker": "+1",
+    "info": "",
+    "decision": "more signals, out of cash: WMT"
+   }
+  ],
+  "last_run": "2026-12-03T21:45:43+00:00",
+  "market_open": false,
+  "last_daily": "2026-12-03T21:46:13+00:00"
  }
 }

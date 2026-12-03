@@ -1,132 +1,6 @@
 {
- "cash": 6308.2136423,
+ "cash": 8838.3802913,
  "positions": {
-  "PFE": {
-   "qty": 8.7842,
-   "avg_price": 28.46,
-   "opened": "2026-11-17T21:10:49+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "below lower band",
-   "entry_date": "2026-11-17",
-   "max_hold": 10,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": 26.18
-  },
-  "DHR": {
-   "qty": 1.1076,
-   "avg_price": 225.7,
-   "opened": "2026-11-17T21:10:49+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "below lower band",
-   "entry_date": "2026-11-17",
-   "max_hold": 10,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": 207.64
-  },
-  "USB": {
-   "qty": 4.2679,
-   "avg_price": 58.27,
-   "opened": "2026-11-18T21:08:31+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "below lower band",
-   "entry_date": "2026-11-18",
-   "max_hold": 10,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": 53.61
-  },
-  "ACN": {
-   "qty": 1.0933,
-   "avg_price": 227.46,
-   "opened": "2026-11-18T21:08:31+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "below lower band",
-   "entry_date": "2026-11-18",
-   "max_hold": 10,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": 209.26
-  },
-  "MRK": {
-   "qty": 1.8054,
-   "avg_price": 137.75,
-   "opened": "2026-11-18T21:08:31+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "below lower band",
-   "entry_date": "2026-11-18",
-   "max_hold": 10,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": 126.73
-  },
-  "JPM": {
-   "qty": 0.7672,
-   "avg_price": 324.13,
-   "opened": "2026-11-18T21:08:31+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "below lower band",
-   "entry_date": "2026-11-18",
-   "max_hold": 10,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": 298.2
-  },
-  "ELV": {
-   "qty": 0.6201,
-   "avg_price": 401.02,
-   "opened": "2026-11-18T21:08:31+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "below lower band",
-   "entry_date": "2026-11-18",
-   "max_hold": 10,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": 368.94
-  },
-  "HUM": {
-   "qty": 0.645,
-   "avg_price": 385.55,
-   "opened": "2026-11-18T21:08:31+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "below lower band",
-   "entry_date": "2026-11-18",
-   "max_hold": 10,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": 354.71
-  },
-  "CI": {
-   "qty": 0.8714,
-   "avg_price": 285.38,
-   "opened": "2026-11-18T21:08:31+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "below lower band",
-   "entry_date": "2026-11-18",
-   "max_hold": 10,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": 262.55
-  },
   "VEEV": {
    "qty": 0.9381,
    "avg_price": 262.92,
@@ -196,50 +70,36 @@
    "trail": null,
    "tp": null,
    "sl": 1010.85
-  },
-  "TMO": {
-   "qty": 0.3674,
-   "avg_price": 668.94,
-   "opened": "2026-11-20T21:04:49+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "below lower band",
-   "entry_date": "2026-11-20",
-   "max_hold": 10,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": 615.42
   }
  },
  "last_prices": {
-  "VEEV": 265.48,
+  "VEEV": 267.48,
   "WDAY": 167.838,
-  "PFE": 28.24,
-  "DHR": 228.3,
+  "PFE": 28.32,
+  "DHR": 228.38,
   "PATH": 11.345,
   "UNH": 356.445,
-  "USB": 56.405,
+  "USB": 56.94,
   "BMY": 62.02,
-  "ACN": 241.38,
-  "MRK": 142.265,
-  "JPM": 319.495,
-  "ELV": 381.08,
-  "HUM": 435.71,
-  "CI": 267.11,
+  "ACN": 249.7,
+  "MRK": 142.75,
+  "JPM": 320.91,
+  "ELV": 387.47,
+  "HUM": 431.75,
+  "CI": 269.22,
   "SWKS": 86.66,
-  "PM": 185.46,
-  "MSFT": 466.445,
-  "AMT": 181.66,
+  "PM": 188.05,
+  "MSFT": 467.11,
+  "AMT": 181.78,
   "DE": 658.96,
   "BNY": 149.66,
   "PYPL": 59.14,
   "UNP": 299.06,
   "CSX": 51.16,
-  "BLK": 1151.833,
+  "BLK": 1158.36,
   "AMGN": 473.935,
   "EBAY": 104.835,
-  "TMO": 702.12
+  "TMO": 694.51
  },
  "trades": [
   {
@@ -677,6 +537,126 @@
    "reason": "stop 106.34 [yahoo price]",
    "pnl": -22.87,
    "pnl_pct": -9.3
+  },
+  {
+   "time": "2026-12-03T21:46:13+00:00",
+   "ticker": "ACN",
+   "side": "sell",
+   "qty": 1.0933,
+   "price": 249.7,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "back to average",
+   "pnl": 24.31,
+   "pnl_pct": 9.78
+  },
+  {
+   "time": "2026-12-03T21:46:13+00:00",
+   "ticker": "MRK",
+   "side": "sell",
+   "qty": 1.8054,
+   "price": 142.75,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "back to average",
+   "pnl": 9.03,
+   "pnl_pct": 3.63
+  },
+  {
+   "time": "2026-12-03T21:46:13+00:00",
+   "ticker": "HUM",
+   "side": "sell",
+   "qty": 0.645,
+   "price": 431.75,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "back to average",
+   "pnl": 29.8,
+   "pnl_pct": 11.98
+  },
+  {
+   "time": "2026-12-03T21:46:13+00:00",
+   "ticker": "TMO",
+   "side": "sell",
+   "qty": 0.3674,
+   "price": 694.51,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "back to average",
+   "pnl": 9.39,
+   "pnl_pct": 3.82
+  },
+  {
+   "time": "2026-12-03T21:46:13+00:00",
+   "ticker": "PFE",
+   "side": "sell",
+   "qty": 8.7842,
+   "price": 28.32,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "held 10 trading days",
+   "pnl": -1.23,
+   "pnl_pct": -0.49
+  },
+  {
+   "time": "2026-12-03T21:46:13+00:00",
+   "ticker": "DHR",
+   "side": "sell",
+   "qty": 1.1076,
+   "price": 228.38,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "held 10 trading days",
+   "pnl": 2.97,
+   "pnl_pct": 1.19
+  },
+  {
+   "time": "2026-12-03T21:46:13+00:00",
+   "ticker": "USB",
+   "side": "sell",
+   "qty": 4.2679,
+   "price": 56.94,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "held 10 trading days",
+   "pnl": -5.68,
+   "pnl_pct": -2.28
+  },
+  {
+   "time": "2026-12-03T21:46:13+00:00",
+   "ticker": "JPM",
+   "side": "sell",
+   "qty": 0.7672,
+   "price": 320.91,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "held 10 trading days",
+   "pnl": -2.47,
+   "pnl_pct": -0.99
+  },
+  {
+   "time": "2026-12-03T21:46:13+00:00",
+   "ticker": "ELV",
+   "side": "sell",
+   "qty": 0.6201,
+   "price": 387.47,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "held 10 trading days",
+   "pnl": -8.4,
+   "pnl_pct": -3.38
+  },
+  {
+   "time": "2026-12-03T21:46:13+00:00",
+   "ticker": "CI",
+   "side": "sell",
+   "qty": 0.8714,
+   "price": 269.22,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "held 10 trading days",
+   "pnl": -14.08,
+   "pnl_pct": -5.66
   }
  ],
  "events": [
@@ -1007,32 +987,152 @@
    "price": 104.835,
    "source": "auto",
    "result": "filled sell 2.1265 @ 104.835 (stop 106.34 [yahoo price])"
+  },
+  {
+   "time": "2026-12-03T21:46:13+00:00",
+   "ticker": "ACN",
+   "action": "sell",
+   "price": 249.7,
+   "source": "auto",
+   "result": "filled sell 1.0933 @ 249.7 (back to average)"
+  },
+  {
+   "time": "2026-12-03T21:46:13+00:00",
+   "ticker": "MRK",
+   "action": "sell",
+   "price": 142.75,
+   "source": "auto",
+   "result": "filled sell 1.8054 @ 142.75 (back to average)"
+  },
+  {
+   "time": "2026-12-03T21:46:13+00:00",
+   "ticker": "HUM",
+   "action": "sell",
+   "price": 431.75,
+   "source": "auto",
+   "result": "filled sell 0.645 @ 431.75 (back to average)"
+  },
+  {
+   "time": "2026-12-03T21:46:13+00:00",
+   "ticker": "TMO",
+   "action": "sell",
+   "price": 694.51,
+   "source": "auto",
+   "result": "filled sell 0.3674 @ 694.51 (back to average)"
+  },
+  {
+   "time": "2026-12-03T21:46:13+00:00",
+   "ticker": "PFE",
+   "action": "sell",
+   "price": 28.32,
+   "source": "auto",
+   "result": "filled sell 8.7842 @ 28.32 (held 10 trading days)"
+  },
+  {
+   "time": "2026-12-03T21:46:13+00:00",
+   "ticker": "DHR",
+   "action": "sell",
+   "price": 228.38,
+   "source": "auto",
+   "result": "filled sell 1.1076 @ 228.38 (held 10 trading days)"
+  },
+  {
+   "time": "2026-12-03T21:46:13+00:00",
+   "ticker": "USB",
+   "action": "sell",
+   "price": 56.94,
+   "source": "auto",
+   "result": "filled sell 4.2679 @ 56.94 (held 10 trading days)"
+  },
+  {
+   "time": "2026-12-03T21:46:13+00:00",
+   "ticker": "JPM",
+   "action": "sell",
+   "price": 320.91,
+   "source": "auto",
+   "result": "filled sell 0.7672 @ 320.91 (held 10 trading days)"
+  },
+  {
+   "time": "2026-12-03T21:46:13+00:00",
+   "ticker": "ELV",
+   "action": "sell",
+   "price": 387.47,
+   "source": "auto",
+   "result": "filled sell 0.6201 @ 387.47 (held 10 trading days)"
+  },
+  {
+   "time": "2026-12-03T21:46:13+00:00",
+   "ticker": "CI",
+   "action": "sell",
+   "price": 269.22,
+   "source": "auto",
+   "result": "filled sell 0.8714 @ 269.22 (held 10 trading days)"
   }
  ],
  "day": {
   "date": "2026-12-03",
   "start_equity": 10060.831617,
-  "trades": 2
+  "trades": 12
  },
  "halted": false,
- "last_daily_run": "2026-11-30",
+ "last_daily_run": "2026-12-03",
  "status": {
-  "note": "next decision after 15:30 ET on trading days",
+  "note": "10 action(s) at today's run",
   "decisions": [
    {
-    "ticker": "DE",
-    "info": "658.96",
+    "ticker": "ACN",
+    "info": "249.70",
     "decision": "CLOSED: back to average"
    },
    {
-    "ticker": "UNP",
-    "info": "299.06",
+    "ticker": "MRK",
+    "info": "142.75",
     "decision": "CLOSED: back to average"
+   },
+   {
+    "ticker": "HUM",
+    "info": "431.75",
+    "decision": "CLOSED: back to average"
+   },
+   {
+    "ticker": "TMO",
+    "info": "694.51",
+    "decision": "CLOSED: back to average"
+   },
+   {
+    "ticker": "PFE",
+    "info": "28.32",
+    "decision": "CLOSED: held 10 trading days"
+   },
+   {
+    "ticker": "DHR",
+    "info": "228.38",
+    "decision": "CLOSED: held 10 trading days"
+   },
+   {
+    "ticker": "USB",
+    "info": "56.94",
+    "decision": "CLOSED: held 10 trading days"
+   },
+   {
+    "ticker": "JPM",
+    "info": "320.91",
+    "decision": "CLOSED: held 10 trading days"
+   },
+   {
+    "ticker": "ELV",
+    "info": "387.47",
+    "decision": "CLOSED: held 10 trading days"
+   },
+   {
+    "ticker": "CI",
+    "info": "269.22",
+    "decision": "CLOSED: held 10 trading days"
    }
   ],
-  "last_run": "2026-12-03T15:47:03+00:00",
-  "market_open": true,
-  "last_daily": "2026-11-30T23:35:10+00:00"
+  "last_run": "2026-12-03T21:45:43+00:00",
+  "market_open": false,
+  "last_daily": "2026-12-03T21:46:13+00:00"
  },
  "price_sources": {
   "VEEV": "yahoo",
