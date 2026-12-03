@@ -1,20 +1,6 @@
 {
- "cash": 5855.746766,
+ "cash": 6308.2136423,
  "positions": {
-  "WDAY": {
-   "qty": 1.3676,
-   "avg_price": 182.8,
-   "opened": "2026-11-17T21:10:49+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "below lower band",
-   "entry_date": "2026-11-17",
-   "max_hold": 10,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": 168.18
-  },
   "PFE": {
    "qty": 8.7842,
    "avg_price": 28.46,
@@ -211,20 +197,6 @@
    "tp": null,
    "sl": 1010.85
   },
-  "EBAY": {
-   "qty": 2.1265,
-   "avg_price": 115.59,
-   "opened": "2026-11-20T21:04:49+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "below lower band",
-   "entry_date": "2026-11-20",
-   "max_hold": 10,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": 106.34
-  },
   "TMO": {
    "qty": 0.3674,
    "avg_price": 668.94,
@@ -241,33 +213,33 @@
   }
  },
  "last_prices": {
-  "VEEV": 270.93,
-  "WDAY": 175.47,
-  "PFE": 28.605,
-  "DHR": 229.22,
+  "VEEV": 266.42,
+  "WDAY": 167.838,
+  "PFE": 28.335,
+  "DHR": 228.345,
   "PATH": 11.345,
   "UNH": 356.445,
-  "USB": 58.725,
+  "USB": 56.48,
   "BMY": 62.02,
-  "ACN": 232.26,
-  "MRK": 143.98,
-  "JPM": 326.33,
-  "ELV": 379.19,
-  "HUM": 427.72,
-  "CI": 268.895,
+  "ACN": 240.47,
+  "MRK": 142.12,
+  "JPM": 319.89,
+  "ELV": 382.56,
+  "HUM": 437.205,
+  "CI": 268.25,
   "SWKS": 86.66,
-  "PM": 185.88,
-  "MSFT": 474.78,
-  "AMT": 182.76,
+  "PM": 185.625,
+  "MSFT": 468.085,
+  "AMT": 182.18,
   "DE": 658.96,
   "BNY": 149.66,
   "PYPL": 59.14,
   "UNP": 299.06,
   "CSX": 51.16,
-  "BLK": 1176.065,
+  "BLK": 1155.35,
   "AMGN": 473.935,
-  "EBAY": 109.63,
-  "TMO": 701.0
+  "EBAY": 104.835,
+  "TMO": 702.758
  },
  "trades": [
   {
@@ -681,6 +653,30 @@
    "reason": "back to average",
    "pnl": 10.39,
    "pnl_pct": 4.23
+  },
+  {
+   "time": "2026-12-03T15:35:09+00:00",
+   "ticker": "WDAY",
+   "side": "sell",
+   "qty": 1.3676,
+   "price": 167.838,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "stop 168.18 [yahoo price]",
+   "pnl": -20.46,
+   "pnl_pct": -8.18
+  },
+  {
+   "time": "2026-12-03T15:35:09+00:00",
+   "ticker": "EBAY",
+   "side": "sell",
+   "qty": 2.1265,
+   "price": 104.835,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "stop 106.34 [yahoo price]",
+   "pnl": -22.87,
+   "pnl_pct": -9.3
   }
  ],
  "events": [
@@ -995,11 +991,27 @@
    "price": 299.06,
    "source": "auto",
    "result": "filled sell 0.8566 @ 299.06 (back to average)"
+  },
+  {
+   "time": "2026-12-03T15:35:09+00:00",
+   "ticker": "WDAY",
+   "action": "sell",
+   "price": 167.838,
+   "source": "auto",
+   "result": "filled sell 1.3676 @ 167.838 (stop 168.18 [yahoo price])"
+  },
+  {
+   "time": "2026-12-03T15:35:09+00:00",
+   "ticker": "EBAY",
+   "action": "sell",
+   "price": 104.835,
+   "source": "auto",
+   "result": "filled sell 2.1265 @ 104.835 (stop 106.34 [yahoo price])"
   }
  ],
  "day": {
-  "date": "2026-11-30",
-  "start_equity": 10091.871927,
+  "date": "2026-12-03",
+  "start_equity": 10060.831617,
   "trades": 2
  },
  "halted": false,
@@ -1018,7 +1030,7 @@
     "decision": "CLOSED: back to average"
    }
   ],
-  "last_run": "2026-12-02T17:48:09+00:00",
+  "last_run": "2026-12-03T15:35:09+00:00",
   "market_open": true,
   "last_daily": "2026-11-30T23:35:10+00:00"
  },
