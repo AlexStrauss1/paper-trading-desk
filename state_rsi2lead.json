@@ -1801,7 +1801,9 @@
   "REGN": "yahoo",
   "ADP": "yahoo",
   "ALL": "yahoo",
-  "AAPL": "yahoo"
+  "AAPL": "yahoo",
+  "PTC": "yahoo",
+  "DIS": "yahoo"
  },
  "status": {
   "note": "5 action(s) at today's run",
@@ -1832,7 +1834,7 @@
     "decision": "BOUGHT: leader dip"
    }
   ],
-  "last_run": "2026-12-04T21:20:49+00:00",
+  "last_run": "2026-12-04T21:26:23+00:00",
   "market_open": false,
   "last_daily": "2026-12-04T21:21:16+00:00"
  }
