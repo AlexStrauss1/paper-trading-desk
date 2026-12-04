@@ -3210,10 +3210,12 @@
   "COR": "yahoo",
   "TGT": "yahoo",
   "KDP": "yahoo",
-  "KR": "yahoo"
+  "KR": "yahoo",
+  "AAPL": "yahoo",
+  "WMT": "yahoo"
  },
  "status": {
-  "note": "5 action(s) at today's run",
+  "note": "next decision after 15:30 ET on trading days",
   "decisions": [
    {
     "ticker": "KR",
@@ -3241,7 +3243,7 @@
     "decision": "BOUGHT: 3 down days"
    }
   ],
-  "last_run": "2026-12-03T21:45:43+00:00",
+  "last_run": "2026-12-04T08:46:53+00:00",
   "market_open": false,
   "last_daily": "2026-12-03T21:46:11+00:00"
  }
