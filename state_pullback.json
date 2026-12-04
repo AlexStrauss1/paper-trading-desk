@@ -1,5 +1,5 @@
 {
- "cash": 4339.5076601,
+ "cash": 6299.0003961,
  "positions": {
   "JNJ": {
    "qty": 7.0369,
@@ -14,20 +14,6 @@
    "trail": null,
    "tp": null,
    "sl": 253.63
-  },
-  "TMO": {
-   "qty": 2.7758,
-   "avg_price": 688.75,
-   "opened": "2026-11-19T21:22:50+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "leader pullback",
-   "entry_date": "2026-11-19",
-   "max_hold": 15,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": 640.54
   },
   "KO": {
    "qty": 21.252,
@@ -49,11 +35,11 @@
   "VEEV": 279.095,
   "TRV": 406.76,
   "ABBV": 300.28,
-  "JNJ": 264.38,
-  "TMO": 694.51,
+  "JNJ": 268.29,
+  "TMO": 705.92,
   "HLT": 362.3,
   "MAR": 406.64,
-  "KO": 94.85
+  "KO": 95.72
  },
  "trades": [
   {
@@ -195,6 +181,18 @@
    "broker": "sim",
    "source": "auto",
    "reason": "leader pullback"
+  },
+  {
+   "time": "2026-12-04T21:21:16+00:00",
+   "ticker": "TMO",
+   "side": "sell",
+   "qty": 2.7758,
+   "price": 705.92,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "new 10-day high",
+   "pnl": 47.66,
+   "pnl_pct": 2.49
   }
  ],
  "events": [
@@ -325,15 +323,23 @@
    "price": 95.94,
    "source": "auto",
    "result": "filled buy 21.252 @ 95.94 (leader pullback)"
+  },
+  {
+   "time": "2026-12-04T21:21:16+00:00",
+   "ticker": "TMO",
+   "action": "sell",
+   "price": 705.92,
+   "source": "auto",
+   "result": "filled sell 2.7758 @ 705.92 (new 10-day high)"
   }
  ],
  "day": {
-  "date": "2026-11-30",
-  "start_equity": 10194.615784099999,
-  "trades": 2
+  "date": "2026-12-04",
+  "start_equity": 10221.1717371,
+  "trades": 1
  },
  "halted": false,
- "last_daily_run": "2026-12-03",
+ "last_daily_run": "2026-12-04",
  "price_sources": {
   "MRNA": "yahoo",
   "VEEV": "yahoo",
@@ -344,10 +350,16 @@
   "KO": "yahoo"
  },
  "status": {
-  "note": "next decision after 15:30 ET on trading days",
-  "decisions": [],
-  "last_run": "2026-12-04T11:13:59+00:00",
+  "note": "1 action(s) at today's run",
+  "decisions": [
+   {
+    "ticker": "TMO",
+    "info": "705.92",
+    "decision": "CLOSED: new 10-day high"
+   }
+  ],
+  "last_run": "2026-12-04T21:20:49+00:00",
   "market_open": false,
-  "last_daily": "2026-12-03T21:46:11+00:00"
+  "last_daily": "2026-12-04T21:21:16+00:00"
  }
 }

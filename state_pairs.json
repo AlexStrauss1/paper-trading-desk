@@ -89,12 +89,12 @@
  },
  "last_prices": {
   "NVDA": 166.27,
-  "HD": 354.87,
-  "XOM": 161.37,
-  "FDX": 324.91,
-  "JPM": 320.91,
-  "CL": 98.46,
-  "WMT": 126.04
+  "HD": 356.79,
+  "XOM": 162.3,
+  "FDX": 324.28,
+  "JPM": 317.85,
+  "CL": 99.08,
+  "WMT": 126.76
  },
  "trades": [
   {
@@ -310,15 +310,23 @@
    "price": 126.04,
    "source": "auto",
    "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-04T21:21:19+00:00",
+   "ticker": "WMT",
+   "action": "buy",
+   "price": 126.76,
+   "source": "auto",
+   "result": "rejected: not enough cash"
   }
  ],
  "day": {
-  "date": "2026-12-03",
-  "start_equity": 10568.386317500002,
-  "trades": 1
+  "date": "2026-12-04",
+  "start_equity": 10580.665654500002,
+  "trades": 0
  },
  "halted": false,
- "last_daily_run": "2026-12-03",
+ "last_daily_run": "2026-12-04",
  "price_sources": {
   "NVDA": "yahoo",
   "HD": "yahoo",
@@ -328,21 +336,16 @@
   "CL": "yahoo"
  },
  "status": {
-  "note": "next decision after 15:30 ET on trading days",
+  "note": "1 action(s) at today's run",
   "decisions": [
-   {
-    "ticker": "CL",
-    "info": "98.46",
-    "decision": "BOUGHT: CL lags PG"
-   },
    {
     "ticker": "+1",
     "info": "",
     "decision": "more signals, out of cash: WMT"
    }
   ],
-  "last_run": "2026-12-04T11:13:59+00:00",
+  "last_run": "2026-12-04T21:20:49+00:00",
   "market_open": false,
-  "last_daily": "2026-12-03T21:46:13+00:00"
+  "last_daily": "2026-12-04T21:21:19+00:00"
  }
 }

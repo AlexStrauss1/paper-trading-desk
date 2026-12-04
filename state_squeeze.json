@@ -73,12 +73,12 @@
   }
  },
  "last_prices": {
-  "PCG": 14.64,
+  "PCG": 14.57,
   "ABBV": 291.1,
-  "SO": 96.15,
-  "WELL": 250.74,
-  "RTX": 205.49,
-  "XEL": 82.41
+  "SO": 95.82,
+  "WELL": 254.11,
+  "RTX": 206.26,
+  "XEL": 81.76
  },
  "trades": [
   {
@@ -218,29 +218,13 @@
   "trades": 3
  },
  "halted": false,
- "last_daily_run": "2026-12-03",
+ "last_daily_run": "2026-12-04",
  "status": {
-  "note": "next decision after 15:30 ET on trading days",
-  "decisions": [
-   {
-    "ticker": "WELL",
-    "info": "250.74",
-    "decision": "BOUGHT: squeeze breakout"
-   },
-   {
-    "ticker": "RTX",
-    "info": "205.49",
-    "decision": "BOUGHT: squeeze breakout"
-   },
-   {
-    "ticker": "XEL",
-    "info": "82.41",
-    "decision": "BOUGHT: squeeze breakout"
-   }
-  ],
-  "last_run": "2026-12-04T11:13:59+00:00",
+  "note": "no signals today",
+  "decisions": [],
+  "last_run": "2026-12-04T21:20:49+00:00",
   "market_open": false,
-  "last_daily": "2026-12-03T21:46:11+00:00"
+  "last_daily": "2026-12-04T21:21:16+00:00"
  },
  "price_sources": {
   "PCG": "yahoo",
