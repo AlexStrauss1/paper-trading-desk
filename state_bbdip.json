@@ -33,7 +33,7 @@
   "CI": 269.22,
   "SWKS": 86.66,
   "PM": 190.62,
-  "MSFT": 458.57,
+  "MSFT": 476.88,
   "AMT": 187.78,
   "DE": 658.96,
   "BNY": 149.66,
@@ -1137,19 +1137,13 @@
   "trades": 1
  },
  "halted": false,
- "last_daily_run": "2026-12-07",
+ "last_daily_run": "2026-12-08",
  "status": {
-  "note": "next decision after 15:30 ET on trading days",
-  "decisions": [
-   {
-    "ticker": "BLK",
-    "info": "1134.03",
-    "decision": "CLOSED: held 10 trading days"
-   }
-  ],
-  "last_run": "2026-12-08T07:51:38+00:00",
+  "note": "no signals today",
+  "decisions": [],
+  "last_run": "2026-12-08T23:53:46+00:00",
   "market_open": false,
-  "last_daily": "2026-12-08T02:45:48+00:00"
+  "last_daily": "2026-12-08T23:54:15+00:00"
  },
  "price_sources": {
   "VEEV": "yahoo",

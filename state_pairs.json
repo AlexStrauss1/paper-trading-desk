@@ -89,11 +89,11 @@
  },
  "last_prices": {
   "NVDA": 166.27,
-  "HD": 352.2,
-  "XOM": 162.15,
-  "FDX": 309.15,
-  "JPM": 314.78,
-  "CL": 98.69,
+  "HD": 348.43,
+  "XOM": 162.74,
+  "FDX": 308.09,
+  "JPM": 311.53,
+  "CL": 99.05,
   "WMT": 125.72
  },
  "trades": [
@@ -334,7 +334,7 @@
   "trades": 0
  },
  "halted": false,
- "last_daily_run": "2026-12-07",
+ "last_daily_run": "2026-12-08",
  "price_sources": {
   "NVDA": "yahoo",
   "HD": "yahoo",
@@ -344,16 +344,10 @@
   "CL": "yahoo"
  },
  "status": {
-  "note": "next decision after 15:30 ET on trading days",
-  "decisions": [
-   {
-    "ticker": "+1",
-    "info": "",
-    "decision": "more signals, out of cash: WMT"
-   }
-  ],
-  "last_run": "2026-12-08T07:51:38+00:00",
+  "note": "no signals today",
+  "decisions": [],
+  "last_run": "2026-12-08T23:53:46+00:00",
   "market_open": false,
-  "last_daily": "2026-12-08T02:45:48+00:00"
+  "last_daily": "2026-12-08T23:54:15+00:00"
  }
 }

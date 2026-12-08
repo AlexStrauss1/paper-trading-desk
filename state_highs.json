@@ -176,42 +176,45 @@
   }
  },
  "last_prices": {
-  "ABBV": 289.37,
-  "LLY": 1428.54,
-  "KO": 96.34,
-  "JNJ": 267.91,
-  "MO": 79.22,
-  "AAPL": 349.46,
-  "PG": 176.77,
-  "CL": 98.69,
-  "COST": 1096.73,
-  "CAH": 268.01,
+  "ABBV": 290.91,
+  "LLY": 1424.1,
+  "KO": 97.05,
+  "JNJ": 267.84,
+  "MO": 78.95,
+  "AAPL": 354.05,
+  "PG": 177.08,
+  "CL": 99.05,
+  "COST": 1085.86,
+  "CAH": 269.39,
   "HUM": 385.55,
-  "MCK": 1080.1,
-  "BRK-B": 576.28,
+  "MCK": 1084.41,
+  "BRK-B": 577.37,
   "CB": 381.39,
-  "ADP": 320.56,
+  "ADP": 321.71,
   "WM": 247.22,
   "PGR": 239.14,
   "ELV": 446.47,
   "DUK": 132.17,
   "CME": 319.37,
-  "DIS": 132.94,
+  "DIS": 133.07,
   "TGT": 178.7,
   "GILD": 178.29,
-  "REGN": 1035.23,
+  "REGN": 1060.48,
   "MRSH": 218.04,
   "VRTX": 564.12,
   "MSI": 566.97,
   "MDLZ": 67.81,
-  "PTC": 196.85,
+  "PTC": 196.9,
   "OKTA": 232.17,
-  "PANW": 466.61,
+  "PANW": 471.11,
   "WELL": 254.49,
   "UPS": 119.13,
   "XEL": 82.41,
   "AMGN": 485.35,
-  "MA": 674.55
+  "MA": 677.43,
+  "V": 437.47,
+  "MAR": 432.09,
+  "ICE": 181.1
  },
  "trades": [
   {
@@ -895,15 +898,79 @@
    "price": 254.49,
    "source": "auto",
    "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-08T23:54:13+00:00",
+   "ticker": "PANW",
+   "action": "buy",
+   "price": 471.11,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-08T23:54:13+00:00",
+   "ticker": "REGN",
+   "action": "buy",
+   "price": 1060.48,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-08T23:54:13+00:00",
+   "ticker": "V",
+   "action": "buy",
+   "price": 437.47,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-08T23:54:13+00:00",
+   "ticker": "MAR",
+   "action": "buy",
+   "price": 432.09,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-08T23:54:13+00:00",
+   "ticker": "PTC",
+   "action": "buy",
+   "price": 196.9,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-08T23:54:13+00:00",
+   "ticker": "MA",
+   "action": "buy",
+   "price": 677.43,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-08T23:54:13+00:00",
+   "ticker": "ADP",
+   "action": "buy",
+   "price": 321.71,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-08T23:54:13+00:00",
+   "ticker": "ICE",
+   "action": "buy",
+   "price": 181.1,
+   "source": "auto",
+   "result": "rejected: not enough cash"
   }
  ],
  "day": {
-  "date": "2026-12-07",
-  "start_equity": 9839.1374555,
+  "date": "2026-12-08",
+  "start_equity": 9856.037798500001,
   "trades": 0
  },
  "halted": false,
- "last_daily_run": "2026-12-07",
+ "last_daily_run": "2026-12-08",
  "price_sources": {
   "ABBV": "yahoo",
   "LLY": "yahoo",
@@ -921,16 +988,16 @@
   "DIS": "yahoo"
  },
  "status": {
-  "note": "next decision after 15:30 ET on trading days",
+  "note": "1 action(s) at today's run",
   "decisions": [
    {
-    "ticker": "+5",
+    "ticker": "+8",
     "info": "",
-    "decision": "more signals, out of cash: TGT, REGN, MA, ADP, WELL"
+    "decision": "more signals, out of cash: PANW, REGN, V, MAR, PTC, MA, ADP, ICE"
    }
   ],
-  "last_run": "2026-12-08T07:51:38+00:00",
+  "last_run": "2026-12-08T23:53:46+00:00",
   "market_open": false,
-  "last_daily": "2026-12-08T02:45:45+00:00"
+  "last_daily": "2026-12-08T23:54:13+00:00"
  }
 }

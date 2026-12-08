@@ -1,5 +1,5 @@
 {
- "cash": 5939.0307745,
+ "cash": 4938.6545505,
  "positions": {
   "PCG": {
    "qty": 73.0193,
@@ -56,15 +56,30 @@
    "trail": null,
    "tp": null,
    "sl": 189.05
+  },
+  "CMCSA": {
+   "qty": 36.6304,
+   "avg_price": 27.31,
+   "opened": "2026-12-08T23:54:13+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "squeeze breakout",
+   "entry_date": "2026-12-08",
+   "max_hold": 20,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": 25.13
   }
  },
  "last_prices": {
-  "PCG": 14.36,
+  "PCG": 14.3,
   "ABBV": 291.1,
-  "SO": 95.52,
-  "WELL": 254.49,
-  "RTX": 203.16,
-  "XEL": 80.91
+  "SO": 95.31,
+  "WELL": 254.4,
+  "RTX": 203.59,
+  "XEL": 80.91,
+  "CMCSA": 27.31
  },
  "trades": [
   {
@@ -150,6 +165,16 @@
    "reason": "below 20-day",
    "pnl": -18.29,
    "pnl_pct": -1.82
+  },
+  {
+   "time": "2026-12-08T23:54:13+00:00",
+   "ticker": "CMCSA",
+   "side": "buy",
+   "qty": 36.6304,
+   "price": 27.31,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "squeeze breakout"
   }
  ],
  "events": [
@@ -216,27 +241,35 @@
    "price": 80.91,
    "source": "auto",
    "result": "filled sell 12.1955 @ 80.91 (below 20-day)"
+  },
+  {
+   "time": "2026-12-08T23:54:13+00:00",
+   "ticker": "CMCSA",
+   "action": "buy",
+   "price": 27.31,
+   "source": "auto",
+   "result": "filled buy 36.6304 @ 27.31 (squeeze breakout)"
   }
  ],
  "day": {
-  "date": "2026-12-07",
-  "start_equity": 10008.6430085,
+  "date": "2026-12-08",
+  "start_equity": 10003.7894975,
   "trades": 1
  },
  "halted": false,
- "last_daily_run": "2026-12-07",
+ "last_daily_run": "2026-12-08",
  "status": {
-  "note": "next decision after 15:30 ET on trading days",
+  "note": "1 action(s) at today's run",
   "decisions": [
    {
-    "ticker": "XEL",
-    "info": "80.91",
-    "decision": "CLOSED: below 20-day"
+    "ticker": "CMCSA",
+    "info": "27.31",
+    "decision": "BOUGHT: squeeze breakout"
    }
   ],
-  "last_run": "2026-12-08T07:51:38+00:00",
+  "last_run": "2026-12-08T23:53:46+00:00",
   "market_open": false,
-  "last_daily": "2026-12-08T02:45:46+00:00"
+  "last_daily": "2026-12-08T23:54:13+00:00"
  },
  "price_sources": {
   "PCG": "yahoo",
