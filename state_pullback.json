@@ -35,11 +35,11 @@
   "VEEV": 279.095,
   "TRV": 406.76,
   "ABBV": 300.28,
-  "JNJ": 268.29,
+  "JNJ": 267.91,
   "TMO": 705.92,
   "HLT": 362.3,
   "MAR": 406.64,
-  "KO": 95.72
+  "KO": 96.34
  },
  "trades": [
   {
@@ -339,7 +339,7 @@
   "trades": 1
  },
  "halted": false,
- "last_daily_run": "2026-12-04",
+ "last_daily_run": "2026-12-07",
  "price_sources": {
   "MRNA": "yahoo",
   "VEEV": "yahoo",
@@ -350,16 +350,10 @@
   "KO": "yahoo"
  },
  "status": {
-  "note": "1 action(s) at today's run",
-  "decisions": [
-   {
-    "ticker": "TMO",
-    "info": "705.92",
-    "decision": "CLOSED: new 10-day high"
-   }
-  ],
-  "last_run": "2026-12-05T03:47:27+00:00",
+  "note": "no signals today",
+  "decisions": [],
+  "last_run": "2026-12-08T02:45:18+00:00",
   "market_open": false,
-  "last_daily": "2026-12-04T21:21:16+00:00"
+  "last_daily": "2026-12-08T02:45:46+00:00"
  }
 }

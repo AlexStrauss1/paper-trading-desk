@@ -76,7 +76,7 @@
   }
  },
  "last_prices": {
-  "TGT": 176.84,
+  "TGT": 178.7,
   "MRK": 147.23,
   "V": 425.81,
   "MA": 659.7,
@@ -84,15 +84,15 @@
   "COP": 142.215,
   "NVDA": 150.0,
   "ABBV": 295.46,
-  "MU": 727.08,
-  "INTC": 58.51,
-  "AMD": 451.14,
-  "AMAT": 321.6,
-  "CRWD": 267.31,
-  "LRCX": 196.5,
-  "PANW": 466.61,
-  "TXN": 282.19,
-  "FCX": 54.06
+  "MU": 678.12,
+  "INTC": 55.64,
+  "AMD": 428.69,
+  "AMAT": 312.06,
+  "CRWD": 245.47,
+  "LRCX": 190.42,
+  "PANW": 455.14,
+  "TXN": 274.31,
+  "FCX": 52.54
  },
  "trades": [
   {
@@ -912,12 +912,12 @@
   "TXN"
  ],
  "last_rebalance_date": "2026-11-13",
- "last_daily_run": "2026-12-04",
+ "last_daily_run": "2026-12-07",
  "status": {
-  "note": "no signals today \u00b7 next rebalance in 7 trading days",
+  "note": "no signals today \u00b7 next rebalance in 6 trading days",
   "decisions": [],
-  "last_run": "2026-12-05T03:47:27+00:00",
+  "last_run": "2026-12-08T02:45:18+00:00",
   "market_open": false,
-  "last_daily": "2026-12-04T21:21:16+00:00"
+  "last_daily": "2026-12-08T02:45:45+00:00"
  }
 }

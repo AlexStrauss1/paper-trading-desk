@@ -1,5 +1,5 @@
 {
- "cash": 4952.2928695,
+ "cash": 5939.0307745,
  "positions": {
   "PCG": {
    "qty": 73.0193,
@@ -56,29 +56,15 @@
    "trail": null,
    "tp": null,
    "sl": 189.05
-  },
-  "XEL": {
-   "qty": 12.1955,
-   "avg_price": 82.41,
-   "opened": "2026-12-03T21:46:11+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "squeeze breakout",
-   "entry_date": "2026-12-03",
-   "max_hold": 20,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": 75.82
   }
  },
  "last_prices": {
-  "PCG": 14.57,
+  "PCG": 14.36,
   "ABBV": 291.1,
-  "SO": 95.82,
-  "WELL": 254.11,
-  "RTX": 206.26,
-  "XEL": 81.76
+  "SO": 95.52,
+  "WELL": 254.49,
+  "RTX": 203.16,
+  "XEL": 80.91
  },
  "trades": [
   {
@@ -152,6 +138,18 @@
    "broker": "sim",
    "source": "auto",
    "reason": "squeeze breakout"
+  },
+  {
+   "time": "2026-12-08T02:45:46+00:00",
+   "ticker": "XEL",
+   "side": "sell",
+   "qty": 12.1955,
+   "price": 80.91,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "below 20-day",
+   "pnl": -18.29,
+   "pnl_pct": -1.82
   }
  ],
  "events": [
@@ -210,21 +208,35 @@
    "price": 82.41,
    "source": "auto",
    "result": "filled buy 12.1955 @ 82.41 (squeeze breakout)"
+  },
+  {
+   "time": "2026-12-08T02:45:46+00:00",
+   "ticker": "XEL",
+   "action": "sell",
+   "price": 80.91,
+   "source": "auto",
+   "result": "filled sell 12.1955 @ 80.91 (below 20-day)"
   }
  ],
  "day": {
-  "date": "2026-12-03",
-  "start_equity": 10050.390815499999,
-  "trades": 3
+  "date": "2026-12-07",
+  "start_equity": 10008.6430085,
+  "trades": 1
  },
  "halted": false,
- "last_daily_run": "2026-12-04",
+ "last_daily_run": "2026-12-07",
  "status": {
-  "note": "no signals today",
-  "decisions": [],
-  "last_run": "2026-12-05T03:47:27+00:00",
+  "note": "1 action(s) at today's run",
+  "decisions": [
+   {
+    "ticker": "XEL",
+    "info": "80.91",
+    "decision": "CLOSED: below 20-day"
+   }
+  ],
+  "last_run": "2026-12-08T02:45:18+00:00",
   "market_open": false,
-  "last_daily": "2026-12-04T21:21:16+00:00"
+  "last_daily": "2026-12-08T02:45:46+00:00"
  },
  "price_sources": {
   "PCG": "yahoo",

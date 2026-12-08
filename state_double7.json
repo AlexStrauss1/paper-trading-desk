@@ -166,20 +166,20 @@
   "OKTA": 174.54,
   "TGT": 159.5,
   "ABBV": 283.54,
-  "JNJ": 268.29,
+  "JNJ": 267.91,
   "MSI": 519.29,
   "AMGN": 435.64,
   "V": 401.81,
   "HLT": 356.25,
-  "KDP": 35.16,
+  "KDP": 34.78,
   "MA": 624.94,
   "CRWD": 208.33,
-  "EBAY": 108.01,
-  "PTC": 195.1,
+  "EBAY": 109.52,
+  "PTC": 196.12,
   "ABNB": 170.36,
-  "DAL": 79.92,
+  "DAL": 80.61,
   "LIN": 502.83,
-  "BNY": 146.14,
+  "BNY": 143.59,
   "NTAP": 157.65,
   "USB": 58.27,
   "AMD": 489.19,
@@ -187,8 +187,8 @@
   "HPE": 45.49,
   "BMY": 59.56,
   "EQIX": 1018.05,
-  "ICE": 176.49,
-  "BLK": 1098.75,
+  "ICE": 178.01,
+  "BLK": 1134.03,
   "CI": 285.38,
   "URI": 1059.56,
   "PANW": 309.29,
@@ -202,13 +202,13 @@
   "NXPI": 251.76,
   "P": 91.675,
   "SNOW": 254.225,
-  "TEL": 211.21,
+  "TEL": 211.74,
   "WFC": 82.71,
   "PYPL": 57.51,
   "GD": 355.65,
-  "HD": 336.68,
+  "HD": 352.2,
   "WDAY": 170.55,
-  "ADSK": 241.85,
+  "ADSK": 237.82,
   "ABT": 102.11,
   "PLTR": 156.56,
   "PATH": 12.395,
@@ -220,13 +220,13 @@
   "LLY": 1344.71,
   "MO": 73.95,
   "MRSH": 204.66,
-  "TXN": 285.75,
-  "COP": 132.12,
-  "FDX": 314.64,
+  "TXN": 274.31,
+  "COP": 136.01,
+  "FDX": 309.15,
   "CVX": 205.745,
   "SWKS": 73.9,
   "EOG": 145.185,
-  "MDT": 94.06,
+  "MDT": 94.12,
   "ADI": 377.44,
   "HUM": 380.0,
   "XOM": 156.79,
@@ -240,16 +240,16 @@
   "KO": 95.82,
   "MCK": 1051.625,
   "MAR": 406.64,
-  "GILD": 174.92,
+  "GILD": 173.35,
   "REGN": 920.69,
-  "AAPL": 345.87,
+  "AAPL": 349.46,
   "CB": 369.955,
   "CSX": 49.1,
   "ADP": 301.19,
   "WELL": 240.25,
   "CL": 96.88,
   "UNP": 286.925,
-  "MDLZ": 66.53,
+  "MDLZ": 66.4,
   "WM": 242.12,
   "SBUX": 103.13,
   "HPQ": 27.82,
@@ -262,8 +262,9 @@
   "AZO": 3251.885,
   "ALL": 265.405,
   "COST": 1091.71,
-  "WMT": 126.04,
-  "ORLY": 90.85
+  "WMT": 125.72,
+  "ORLY": 90.85,
+  "LOW": 233.35
  },
  "trades": [
   {
@@ -3205,15 +3206,95 @@
    "price": 450.0,
    "source": "auto",
    "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-08T02:45:46+00:00",
+   "ticker": "PTC",
+   "action": "buy",
+   "price": 196.12,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-08T02:45:46+00:00",
+   "ticker": "COP",
+   "action": "buy",
+   "price": 136.01,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-08T02:45:46+00:00",
+   "ticker": "WMT",
+   "action": "buy",
+   "price": 125.72,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-08T02:45:46+00:00",
+   "ticker": "FDX",
+   "action": "buy",
+   "price": 309.15,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-08T02:45:46+00:00",
+   "ticker": "TXN",
+   "action": "buy",
+   "price": 274.31,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-08T02:45:46+00:00",
+   "ticker": "HD",
+   "action": "buy",
+   "price": 352.2,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-08T02:45:46+00:00",
+   "ticker": "BLK",
+   "action": "buy",
+   "price": 1134.03,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-08T02:45:46+00:00",
+   "ticker": "DAL",
+   "action": "buy",
+   "price": 80.61,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-08T02:45:46+00:00",
+   "ticker": "LOW",
+   "action": "buy",
+   "price": 233.35,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-08T02:45:46+00:00",
+   "ticker": "TEL",
+   "action": "buy",
+   "price": 211.74,
+   "source": "auto",
+   "result": "rejected: not enough cash"
   }
  ],
  "day": {
-  "date": "2026-12-04",
-  "start_equity": 10153.607897599999,
-  "trades": 4
+  "date": "2026-12-07",
+  "start_equity": 10128.4483016,
+  "trades": 0
  },
  "halted": false,
- "last_daily_run": "2026-12-04",
+ "last_daily_run": "2026-12-07",
  "price_sources": {
   "PFE": "yahoo",
   "MRNA": "yahoo",
@@ -3240,36 +3321,16 @@
   "BNY": "yahoo"
  },
  "status": {
-  "note": "5 action(s) at today's run",
+  "note": "1 action(s) at today's run",
   "decisions": [
    {
-    "ticker": "VEEV",
-    "info": "274.73",
-    "decision": "CLOSED: 7-day high"
-   },
-   {
-    "ticker": "KR",
-    "info": "70.30",
-    "decision": "CLOSED: 7-day high"
-   },
-   {
-    "ticker": "ICE",
-    "info": "176.49",
-    "decision": "BOUGHT: 7-day low"
-   },
-   {
-    "ticker": "BNY",
-    "info": "146.14",
-    "decision": "BOUGHT: 7-day low"
-   },
-   {
-    "ticker": "+3",
+    "ticker": "+10",
     "info": "",
-    "decision": "more signals, out of cash: PYPL, AON, MSFT"
+    "decision": "more signals, out of cash: PTC, COP, WMT, FDX, TXN, HD, BLK, DAL\u2026"
    }
   ],
-  "last_run": "2026-12-05T03:47:27+00:00",
+  "last_run": "2026-12-08T02:45:18+00:00",
   "market_open": false,
-  "last_daily": "2026-12-04T21:21:16+00:00"
+  "last_daily": "2026-12-08T02:45:46+00:00"
  }
 }

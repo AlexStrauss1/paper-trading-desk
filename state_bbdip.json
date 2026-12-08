@@ -1,20 +1,6 @@
 {
- "cash": 9574.6360123,
+ "cash": 9828.3185233,
  "positions": {
-  "BLK": {
-   "qty": 0.2237,
-   "avg_price": 1098.75,
-   "opened": "2026-11-20T21:04:49+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "below lower band",
-   "entry_date": "2026-11-20",
-   "max_hold": 10,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": 1010.85
-  },
   "MSFT": {
    "qty": 0.5601,
    "avg_price": 450.0,
@@ -47,14 +33,14 @@
   "CI": 269.22,
   "SWKS": 86.66,
   "PM": 190.62,
-  "MSFT": 450.0,
+  "MSFT": 458.57,
   "AMT": 187.78,
   "DE": 658.96,
   "BNY": 149.66,
   "PYPL": 59.14,
   "UNP": 299.06,
   "CSX": 51.16,
-  "BLK": 1144.7,
+  "BLK": 1134.03,
   "AMGN": 473.935,
   "EBAY": 104.835,
   "TMO": 694.51
@@ -673,6 +659,18 @@
    "broker": "sim",
    "source": "auto",
    "reason": "below lower band"
+  },
+  {
+   "time": "2026-12-08T02:45:48+00:00",
+   "ticker": "BLK",
+   "side": "sell",
+   "qty": 0.2237,
+   "price": 1134.03,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "held 10 trading days",
+   "pnl": 7.89,
+   "pnl_pct": 3.21
   }
  ],
  "events": [
@@ -1123,47 +1121,35 @@
    "price": 450.0,
    "source": "auto",
    "result": "filled buy 0.5601 @ 450.0 (below lower band)"
+  },
+  {
+   "time": "2026-12-08T02:45:48+00:00",
+   "ticker": "BLK",
+   "action": "sell",
+   "price": 1134.03,
+   "source": "auto",
+   "result": "filled sell 0.2237 @ 1134.03 (held 10 trading days)"
   }
  ],
  "day": {
-  "date": "2026-12-04",
-  "start_equity": 10082.7504023,
-  "trades": 5
+  "date": "2026-12-07",
+  "start_equity": 10085.163580299999,
+  "trades": 1
  },
  "halted": false,
- "last_daily_run": "2026-12-04",
+ "last_daily_run": "2026-12-07",
  "status": {
-  "note": "5 action(s) at today's run",
+  "note": "1 action(s) at today's run",
   "decisions": [
    {
-    "ticker": "PM",
-    "info": "190.62",
-    "decision": "CLOSED: back to average"
-   },
-   {
-    "ticker": "AMT",
-    "info": "187.78",
-    "decision": "CLOSED: back to average"
-   },
-   {
-    "ticker": "VEEV",
-    "info": "274.73",
+    "ticker": "BLK",
+    "info": "1134.03",
     "decision": "CLOSED: held 10 trading days"
-   },
-   {
-    "ticker": "MSFT",
-    "info": "450.00",
-    "decision": "CLOSED: held 10 trading days"
-   },
-   {
-    "ticker": "MSFT",
-    "info": "450.00",
-    "decision": "BOUGHT: below lower band"
    }
   ],
-  "last_run": "2026-12-05T03:47:27+00:00",
+  "last_run": "2026-12-08T02:45:18+00:00",
   "market_open": false,
-  "last_daily": "2026-12-04T21:21:19+00:00"
+  "last_daily": "2026-12-08T02:45:48+00:00"
  },
  "price_sources": {
   "VEEV": "yahoo",
