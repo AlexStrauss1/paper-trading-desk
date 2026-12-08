@@ -344,7 +344,7 @@
   "CL": "yahoo"
  },
  "status": {
-  "note": "1 action(s) at today's run",
+  "note": "next decision after 15:30 ET on trading days",
   "decisions": [
    {
     "ticker": "+1",
@@ -352,7 +352,7 @@
     "decision": "more signals, out of cash: WMT"
    }
   ],
-  "last_run": "2026-12-08T02:53:21+00:00",
+  "last_run": "2026-12-08T07:51:38+00:00",
   "market_open": false,
   "last_daily": "2026-12-08T02:45:48+00:00"
  }
