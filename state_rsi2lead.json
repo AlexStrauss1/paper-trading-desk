@@ -1912,7 +1912,8 @@
   "ALL": "yahoo",
   "AAPL": "yahoo",
   "PTC": "yahoo",
-  "DIS": "yahoo"
+  "DIS": "yahoo",
+  "CRWD": "yahoo"
  },
  "status": {
   "note": "5 action(s) at today's run",
@@ -1943,7 +1944,7 @@
     "decision": "BOUGHT: leader dip"
    }
   ],
-  "last_run": "2026-12-08T02:45:18+00:00",
+  "last_run": "2026-12-08T02:53:21+00:00",
   "market_open": false,
   "last_daily": "2026-12-08T02:45:46+00:00"
  }

@@ -3672,7 +3672,13 @@
   "MAR": "yahoo",
   "BNY": "yahoo",
   "PYPL": "yahoo",
-  "AMZN": "yahoo"
+  "AMZN": "yahoo",
+  "PTC": "yahoo",
+  "CVX": "yahoo",
+  "COP": "yahoo",
+  "HUM": "yahoo",
+  "HPQ": "yahoo",
+  "BLK": "yahoo"
  },
  "status": {
   "note": "9 action(s) at today's run",
@@ -3723,7 +3729,7 @@
     "decision": "BOUGHT: 3 down days"
    }
   ],
-  "last_run": "2026-12-08T02:45:18+00:00",
+  "last_run": "2026-12-08T02:53:21+00:00",
   "market_open": false,
   "last_daily": "2026-12-08T02:45:46+00:00"
  }
