@@ -4371,7 +4371,7 @@
   "MRK": "yahoo"
  },
  "status": {
-  "note": "1 action(s) at today's run",
+  "note": "next decision after 15:30 ET on trading days",
   "decisions": [
    {
     "ticker": "+70",
@@ -4379,7 +4379,7 @@
     "decision": "more signals, out of cash: MRNA, OKTA, PANW, REGN, CRWD, PTC, ADP, PLTR\u2026"
    }
   ],
-  "last_run": "2026-12-08T23:59:02+00:00",
+  "last_run": "2026-12-09T07:04:11+00:00",
   "market_open": false,
   "last_daily": "2026-12-08T23:54:13+00:00"
  }

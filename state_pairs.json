@@ -344,9 +344,9 @@
   "CL": "yahoo"
  },
  "status": {
-  "note": "no signals today",
+  "note": "next decision after 15:30 ET on trading days",
   "decisions": [],
-  "last_run": "2026-12-08T23:59:02+00:00",
+  "last_run": "2026-12-09T07:04:11+00:00",
   "market_open": false,
   "last_daily": "2026-12-08T23:54:15+00:00"
  }

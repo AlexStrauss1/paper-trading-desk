@@ -4038,7 +4038,7 @@
   "DAL": "yahoo"
  },
  "status": {
-  "note": "15 action(s) at today's run",
+  "note": "next decision after 15:30 ET on trading days",
   "decisions": [
    {
     "ticker": "AAPL",
@@ -4116,7 +4116,7 @@
     "decision": "BOUGHT: 3 down days"
    }
   ],
-  "last_run": "2026-12-08T23:59:02+00:00",
+  "last_run": "2026-12-09T07:04:11+00:00",
   "market_open": false,
   "last_daily": "2026-12-08T23:54:13+00:00"
  }
