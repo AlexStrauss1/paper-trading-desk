@@ -1,34 +1,6 @@
 {
- "cash": 5006.609234400006,
+ "cash": 3021.0117594000067,
  "positions": {
-  "TGT": {
-   "qty": 1.4564,
-   "avg_price": 170.99,
-   "opened": "2026-11-30T23:35:08+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "3 down days",
-   "entry_date": "2026-11-30",
-   "max_hold": 7,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": 157.31
-  },
-  "KDP": {
-   "qty": 7.3012,
-   "avg_price": 34.11,
-   "opened": "2026-11-30T23:35:08+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "3 down days",
-   "entry_date": "2026-11-30",
-   "max_hold": 7,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": 31.38
-  },
   "PYPL": {
    "qty": 4.3425,
    "avg_price": 57.51,
@@ -127,20 +99,6 @@
    "tp": null,
    "sl": 28.73
   },
-  "BLK": {
-   "qty": 0.2203,
-   "avg_price": 1134.03,
-   "opened": "2026-12-08T02:45:46+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "3 down days",
-   "entry_date": "2026-12-07",
-   "max_hold": 7,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": 1043.31
-  },
   "VLO": {
    "qty": 0.7227,
    "avg_price": 346.19,
@@ -197,20 +155,6 @@
    "tp": null,
    "sl": 87.69
   },
-  "URI": {
-   "qty": 0.222,
-   "avg_price": 1127.06,
-   "opened": "2026-12-08T23:54:13+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "3 down days",
-   "entry_date": "2026-12-08",
-   "max_hold": 7,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": 1036.9
-  },
   "XEL": {
    "qty": 3.1363,
    "avg_price": 79.78,
@@ -224,34 +168,6 @@
    "trail": null,
    "tp": null,
    "sl": 73.4
-  },
-  "PH": {
-   "qty": 0.2645,
-   "avg_price": 945.82,
-   "opened": "2026-12-08T23:54:13+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "3 down days",
-   "entry_date": "2026-12-08",
-   "max_hold": 7,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": 870.15
-  },
-  "DAL": {
-   "qty": 3.1498,
-   "avg_price": 79.44,
-   "opened": "2026-12-08T23:54:13+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "3 down days",
-   "entry_date": "2026-12-08",
-   "max_hold": 7,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": 73.08
   },
   "NXPI": {
    "qty": 0.9809,
@@ -280,12 +196,208 @@
    "trail": null,
    "tp": null,
    "sl": 69.97
+  },
+  "MSI": {
+   "qty": 0.4554,
+   "avg_price": 550.51,
+   "opened": "2026-12-10T03:55:13+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "3 down days",
+   "entry_date": "2026-12-09",
+   "max_hold": 7,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": 506.47
+  },
+  "GILD": {
+   "qty": 1.4613,
+   "avg_price": 171.57,
+   "opened": "2026-12-10T03:55:13+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "3 down days",
+   "entry_date": "2026-12-09",
+   "max_hold": 7,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": 157.84
+  },
+  "MO": {
+   "qty": 3.1915,
+   "avg_price": 78.56,
+   "opened": "2026-12-10T03:55:13+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "3 down days",
+   "entry_date": "2026-12-09",
+   "max_hold": 7,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": 72.28
+  },
+  "COST": {
+   "qty": 0.2318,
+   "avg_price": 1081.25,
+   "opened": "2026-12-10T03:55:13+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "3 down days",
+   "entry_date": "2026-12-09",
+   "max_hold": 7,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": 994.75
+  },
+  "JNJ": {
+   "qty": 0.9405,
+   "avg_price": 266.58,
+   "opened": "2026-12-10T03:55:13+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "3 down days",
+   "entry_date": "2026-12-09",
+   "max_hold": 7,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": 245.25
+  },
+  "DUK": {
+   "qty": 1.9319,
+   "avg_price": 129.78,
+   "opened": "2026-12-10T03:55:13+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "3 down days",
+   "entry_date": "2026-12-09",
+   "max_hold": 7,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": 119.4
+  },
+  "UNP": {
+   "qty": 0.8555,
+   "avg_price": 293.05,
+   "opened": "2026-12-10T03:55:13+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "3 down days",
+   "entry_date": "2026-12-09",
+   "max_hold": 7,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": 269.61
+  },
+  "KDP": {
+   "qty": 7.3355,
+   "avg_price": 34.18,
+   "opened": "2026-12-10T03:55:13+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "3 down days",
+   "entry_date": "2026-12-09",
+   "max_hold": 7,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": 31.45
+  },
+  "KMB": {
+   "qty": 2.3445,
+   "avg_price": 106.94,
+   "opened": "2026-12-10T03:55:13+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "3 down days",
+   "entry_date": "2026-12-09",
+   "max_hold": 7,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": 98.38
+  },
+  "PM": {
+   "qty": 1.3374,
+   "avg_price": 187.47,
+   "opened": "2026-12-10T03:55:13+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "3 down days",
+   "entry_date": "2026-12-09",
+   "max_hold": 7,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": 172.47
+  },
+  "GM": {
+   "qty": 3.0179,
+   "avg_price": 83.08,
+   "opened": "2026-12-10T03:55:13+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "3 down days",
+   "entry_date": "2026-12-09",
+   "max_hold": 7,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": 76.43
+  },
+  "NOC": {
+   "qty": 0.4382,
+   "avg_price": 572.13,
+   "opened": "2026-12-10T03:55:13+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "3 down days",
+   "entry_date": "2026-12-09",
+   "max_hold": 7,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": 526.36
+  },
+  "TEL": {
+   "qty": 1.1938,
+   "avg_price": 210.02,
+   "opened": "2026-12-10T03:55:13+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "3 down days",
+   "entry_date": "2026-12-09",
+   "max_hold": 7,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": 193.22
+  },
+  "MCD": {
+   "qty": 0.8881,
+   "avg_price": 282.3,
+   "opened": "2026-12-10T03:55:13+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "3 down days",
+   "entry_date": "2026-12-09",
+   "max_hold": 7,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": 259.72
   }
  },
  "last_prices": {
   "TMO": 695.62,
   "MMM": 184.64,
-  "SBUX": 108.55,
+  "SBUX": 108.08,
   "LOW": 231.04,
   "MRNA": 195.54,
   "AMGN": 450.38,
@@ -294,20 +406,20 @@
   "DE": 633.227,
   "VRTX": 539.385,
   "HPE": 42.445,
-  "GM": 83.99,
+  "GM": 83.08,
   "LMT": 586.63,
-  "URI": 1127.06,
+  "URI": 1168.47,
   "PANW": 339.92,
   "SNOW": 257.39,
   "VZ": 46.445,
   "CCL": 27.985,
-  "NXPI": 255.08,
-  "TEL": 214.38,
+  "NXPI": 262.06,
+  "TEL": 210.02,
   "TWLO": 181.68,
   "PLTR": 184.42,
-  "CSX": 50.78,
+  "CSX": 49.7,
   "CRWD": 237.03,
-  "SWKS": 76.05,
+  "SWKS": 78.32,
   "NTAP": 157.65,
   "AMD": 530.14,
   "ANET": 193.965,
@@ -316,44 +428,44 @@
   "MPC": 359.8,
   "TRV": 393.06,
   "PSX": 242.12,
-  "VLO": 346.19,
+  "VLO": 347.56,
   "ABBV": 289.55,
-  "JNJ": 276.46,
+  "JNJ": 266.58,
   "BRK-B": 577.21,
   "LLY": 1407.59,
   "MRK": 132.81,
   "ABNB": 184.18,
-  "COP": 136.75,
+  "COP": 136.12,
   "BNY": 147.08,
   "LIN": 524.61,
-  "CVX": 212.45,
+  "CVX": 212.37,
   "EOG": 148.32,
   "PFE": 28.46,
   "USB": 58.27,
-  "PM": 187.8,
+  "PM": 187.47,
   "ICE": 170.06,
-  "BLK": 1135.08,
+  "BLK": 1139.51,
   "COR": 349.68,
   "ACN": 218.58,
   "BMY": 59.56,
   "JPM": 324.13,
-  "XEL": 79.78,
+  "XEL": 79.29,
   "SPGI": 438.98,
   "HD": 336.68,
-  "PYPL": 57.11,
+  "PYPL": 56.81,
   "WDAY": 173.36,
   "ABT": 102.95,
   "CAH": 279.65,
   "KO": 95.72,
   "MCK": 1078.09,
-  "MSI": 540.69,
+  "MSI": 550.51,
   "CB": 375.37,
   "PG": 167.85,
   "V": 410.06,
-  "MO": 74.68,
+  "MO": 78.56,
   "ADP": 301.19,
   "MA": 637.058,
-  "COST": 1093.83,
+  "COST": 1081.25,
   "WMT": 126.76,
   "MRSH": 204.66,
   "CL": 96.88,
@@ -361,28 +473,32 @@
   "MDLZ": 65.69,
   "WM": 238.67,
   "MDT": 92.97,
-  "HUM": 421.05,
+  "HUM": 424.0,
   "CME": 306.31,
-  "KMB": 105.25,
+  "KMB": 106.94,
   "HCA": 460.33,
   "ELV": 390.16,
   "SHOP": 131.97,
   "AON": 331.02,
   "ADSK": 243.45,
   "REGN": 987.09,
-  "GILD": 174.92,
-  "SO": 95.31,
-  "TGT": 173.68,
-  "KDP": 34.59,
+  "GILD": 171.57,
+  "SO": 94.54,
+  "TGT": 171.77,
+  "KDP": 34.18,
   "KR": 67.75,
   "AAPL": 354.05,
   "MAR": 432.09,
   "AMZN": 259.43,
-  "PTC": 196.9,
-  "HPQ": 31.19,
-  "UPS": 114.55,
-  "PH": 945.82,
-  "DAL": 79.44
+  "PTC": 196.85,
+  "HPQ": 31.11,
+  "UPS": 113.8,
+  "PH": 965.9,
+  "DAL": 82.14,
+  "DUK": 129.78,
+  "UNP": 293.05,
+  "NOC": 572.13,
+  "MCD": 282.3
  },
  "trades": [
   {
@@ -2099,6 +2215,218 @@
    "side": "buy",
    "qty": 3.2902,
    "price": 76.05,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "3 down days"
+  },
+  {
+   "time": "2026-12-10T03:55:13+00:00",
+   "ticker": "BLK",
+   "side": "sell",
+   "qty": 0.2203,
+   "price": 1139.51,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "closed above prior high",
+   "pnl": 1.21,
+   "pnl_pct": 0.48
+  },
+  {
+   "time": "2026-12-10T03:55:13+00:00",
+   "ticker": "URI",
+   "side": "sell",
+   "qty": 0.222,
+   "price": 1168.47,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "closed above prior high",
+   "pnl": 9.19,
+   "pnl_pct": 3.67
+  },
+  {
+   "time": "2026-12-10T03:55:13+00:00",
+   "ticker": "PH",
+   "side": "sell",
+   "qty": 0.2645,
+   "price": 965.9,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "closed above prior high",
+   "pnl": 5.31,
+   "pnl_pct": 2.12
+  },
+  {
+   "time": "2026-12-10T03:55:13+00:00",
+   "ticker": "DAL",
+   "side": "sell",
+   "qty": 3.1498,
+   "price": 82.14,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "closed above prior high",
+   "pnl": 8.5,
+   "pnl_pct": 3.4
+  },
+  {
+   "time": "2026-12-10T03:55:13+00:00",
+   "ticker": "TGT",
+   "side": "sell",
+   "qty": 1.4564,
+   "price": 171.77,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "held 7 trading days",
+   "pnl": 1.14,
+   "pnl_pct": 0.46
+  },
+  {
+   "time": "2026-12-10T03:55:13+00:00",
+   "ticker": "KDP",
+   "side": "sell",
+   "qty": 7.3012,
+   "price": 34.18,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "held 7 trading days",
+   "pnl": 0.51,
+   "pnl_pct": 0.21
+  },
+  {
+   "time": "2026-12-10T03:55:13+00:00",
+   "ticker": "MSI",
+   "side": "buy",
+   "qty": 0.4554,
+   "price": 550.51,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "3 down days"
+  },
+  {
+   "time": "2026-12-10T03:55:13+00:00",
+   "ticker": "GILD",
+   "side": "buy",
+   "qty": 1.4613,
+   "price": 171.57,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "3 down days"
+  },
+  {
+   "time": "2026-12-10T03:55:13+00:00",
+   "ticker": "MO",
+   "side": "buy",
+   "qty": 3.1915,
+   "price": 78.56,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "3 down days"
+  },
+  {
+   "time": "2026-12-10T03:55:13+00:00",
+   "ticker": "COST",
+   "side": "buy",
+   "qty": 0.2318,
+   "price": 1081.25,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "3 down days"
+  },
+  {
+   "time": "2026-12-10T03:55:13+00:00",
+   "ticker": "JNJ",
+   "side": "buy",
+   "qty": 0.9405,
+   "price": 266.58,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "3 down days"
+  },
+  {
+   "time": "2026-12-10T03:55:13+00:00",
+   "ticker": "DUK",
+   "side": "buy",
+   "qty": 1.9319,
+   "price": 129.78,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "3 down days"
+  },
+  {
+   "time": "2026-12-10T03:55:13+00:00",
+   "ticker": "UNP",
+   "side": "buy",
+   "qty": 0.8555,
+   "price": 293.05,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "3 down days"
+  },
+  {
+   "time": "2026-12-10T03:55:13+00:00",
+   "ticker": "KDP",
+   "side": "buy",
+   "qty": 7.3355,
+   "price": 34.18,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "3 down days"
+  },
+  {
+   "time": "2026-12-10T03:55:13+00:00",
+   "ticker": "KMB",
+   "side": "buy",
+   "qty": 2.3445,
+   "price": 106.94,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "3 down days"
+  },
+  {
+   "time": "2026-12-10T03:55:13+00:00",
+   "ticker": "PM",
+   "side": "buy",
+   "qty": 1.3374,
+   "price": 187.47,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "3 down days"
+  },
+  {
+   "time": "2026-12-10T03:55:13+00:00",
+   "ticker": "GM",
+   "side": "buy",
+   "qty": 3.0179,
+   "price": 83.08,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "3 down days"
+  },
+  {
+   "time": "2026-12-10T03:55:13+00:00",
+   "ticker": "NOC",
+   "side": "buy",
+   "qty": 0.4382,
+   "price": 572.13,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "3 down days"
+  },
+  {
+   "time": "2026-12-10T03:55:13+00:00",
+   "ticker": "TEL",
+   "side": "buy",
+   "qty": 1.1938,
+   "price": 210.02,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "3 down days"
+  },
+  {
+   "time": "2026-12-10T03:55:13+00:00",
+   "ticker": "MCD",
+   "side": "buy",
+   "qty": 0.8881,
+   "price": 282.3,
    "broker": "sim",
    "source": "auto",
    "reason": "3 down days"
@@ -3952,15 +4280,175 @@
    "price": 76.05,
    "source": "auto",
    "result": "filled buy 3.2902 @ 76.05 (3 down days)"
+  },
+  {
+   "time": "2026-12-10T03:55:13+00:00",
+   "ticker": "BLK",
+   "action": "sell",
+   "price": 1139.51,
+   "source": "auto",
+   "result": "filled sell 0.2203 @ 1139.51 (closed above prior high)"
+  },
+  {
+   "time": "2026-12-10T03:55:13+00:00",
+   "ticker": "URI",
+   "action": "sell",
+   "price": 1168.47,
+   "source": "auto",
+   "result": "filled sell 0.222 @ 1168.47 (closed above prior high)"
+  },
+  {
+   "time": "2026-12-10T03:55:13+00:00",
+   "ticker": "PH",
+   "action": "sell",
+   "price": 965.9,
+   "source": "auto",
+   "result": "filled sell 0.2645 @ 965.9 (closed above prior high)"
+  },
+  {
+   "time": "2026-12-10T03:55:13+00:00",
+   "ticker": "DAL",
+   "action": "sell",
+   "price": 82.14,
+   "source": "auto",
+   "result": "filled sell 3.1498 @ 82.14 (closed above prior high)"
+  },
+  {
+   "time": "2026-12-10T03:55:13+00:00",
+   "ticker": "TGT",
+   "action": "sell",
+   "price": 171.77,
+   "source": "auto",
+   "result": "filled sell 1.4564 @ 171.77 (held 7 trading days)"
+  },
+  {
+   "time": "2026-12-10T03:55:13+00:00",
+   "ticker": "KDP",
+   "action": "sell",
+   "price": 34.18,
+   "source": "auto",
+   "result": "filled sell 7.3012 @ 34.18 (held 7 trading days)"
+  },
+  {
+   "time": "2026-12-10T03:55:13+00:00",
+   "ticker": "MSI",
+   "action": "buy",
+   "price": 550.51,
+   "source": "auto",
+   "result": "filled buy 0.4554 @ 550.51 (3 down days)"
+  },
+  {
+   "time": "2026-12-10T03:55:13+00:00",
+   "ticker": "GILD",
+   "action": "buy",
+   "price": 171.57,
+   "source": "auto",
+   "result": "filled buy 1.4613 @ 171.57 (3 down days)"
+  },
+  {
+   "time": "2026-12-10T03:55:13+00:00",
+   "ticker": "MO",
+   "action": "buy",
+   "price": 78.56,
+   "source": "auto",
+   "result": "filled buy 3.1915 @ 78.56 (3 down days)"
+  },
+  {
+   "time": "2026-12-10T03:55:13+00:00",
+   "ticker": "COST",
+   "action": "buy",
+   "price": 1081.25,
+   "source": "auto",
+   "result": "filled buy 0.2318 @ 1081.25 (3 down days)"
+  },
+  {
+   "time": "2026-12-10T03:55:13+00:00",
+   "ticker": "JNJ",
+   "action": "buy",
+   "price": 266.58,
+   "source": "auto",
+   "result": "filled buy 0.9405 @ 266.58 (3 down days)"
+  },
+  {
+   "time": "2026-12-10T03:55:13+00:00",
+   "ticker": "DUK",
+   "action": "buy",
+   "price": 129.78,
+   "source": "auto",
+   "result": "filled buy 1.9319 @ 129.78 (3 down days)"
+  },
+  {
+   "time": "2026-12-10T03:55:13+00:00",
+   "ticker": "UNP",
+   "action": "buy",
+   "price": 293.05,
+   "source": "auto",
+   "result": "filled buy 0.8555 @ 293.05 (3 down days)"
+  },
+  {
+   "time": "2026-12-10T03:55:13+00:00",
+   "ticker": "KDP",
+   "action": "buy",
+   "price": 34.18,
+   "source": "auto",
+   "result": "filled buy 7.3355 @ 34.18 (3 down days)"
+  },
+  {
+   "time": "2026-12-10T03:55:13+00:00",
+   "ticker": "KMB",
+   "action": "buy",
+   "price": 106.94,
+   "source": "auto",
+   "result": "filled buy 2.3445 @ 106.94 (3 down days)"
+  },
+  {
+   "time": "2026-12-10T03:55:13+00:00",
+   "ticker": "PM",
+   "action": "buy",
+   "price": 187.47,
+   "source": "auto",
+   "result": "filled buy 1.3374 @ 187.47 (3 down days)"
+  },
+  {
+   "time": "2026-12-10T03:55:13+00:00",
+   "ticker": "GM",
+   "action": "buy",
+   "price": 83.08,
+   "source": "auto",
+   "result": "filled buy 3.0179 @ 83.08 (3 down days)"
+  },
+  {
+   "time": "2026-12-10T03:55:13+00:00",
+   "ticker": "NOC",
+   "action": "buy",
+   "price": 572.13,
+   "source": "auto",
+   "result": "filled buy 0.4382 @ 572.13 (3 down days)"
+  },
+  {
+   "time": "2026-12-10T03:55:13+00:00",
+   "ticker": "TEL",
+   "action": "buy",
+   "price": 210.02,
+   "source": "auto",
+   "result": "filled buy 1.1938 @ 210.02 (3 down days)"
+  },
+  {
+   "time": "2026-12-10T03:55:13+00:00",
+   "ticker": "MCD",
+   "action": "buy",
+   "price": 282.3,
+   "source": "auto",
+   "result": "filled buy 0.8881 @ 282.3 (3 down days)"
   }
  ],
  "day": {
-  "date": "2026-12-08",
-  "start_equity": 10008.838643400006,
-  "trades": 15
+  "date": "2026-12-09",
+  "start_equity": 10029.225884400006,
+  "trades": 20
  },
  "halted": false,
- "last_daily_run": "2026-12-08",
+ "last_daily_run": "2026-12-09",
  "price_sources": {
   "TMO": "yahoo",
   "MMM": "yahoo",
@@ -4038,86 +4526,111 @@
   "DAL": "yahoo"
  },
  "status": {
-  "note": "next decision after 15:30 ET on trading days",
+  "note": "20 action(s) at today's run",
   "decisions": [
    {
-    "ticker": "AAPL",
-    "info": "354.05",
+    "ticker": "BLK",
+    "info": "1139.51",
     "decision": "CLOSED: closed above prior high"
-   },
-   {
-    "ticker": "MAR",
-    "info": "432.09",
-    "decision": "CLOSED: closed above prior high"
-   },
-   {
-    "ticker": "BNY",
-    "info": "147.08",
-    "decision": "CLOSED: closed above prior high"
-   },
-   {
-    "ticker": "AMZN",
-    "info": "259.43",
-    "decision": "CLOSED: closed above prior high"
-   },
-   {
-    "ticker": "PLTR",
-    "info": "184.42",
-    "decision": "CLOSED: closed above prior high"
-   },
-   {
-    "ticker": "VLO",
-    "info": "346.19",
-    "decision": "BOUGHT: 3 down days"
-   },
-   {
-    "ticker": "CSX",
-    "info": "50.78",
-    "decision": "BOUGHT: 3 down days"
-   },
-   {
-    "ticker": "UPS",
-    "info": "114.55",
-    "decision": "BOUGHT: 3 down days"
-   },
-   {
-    "ticker": "SO",
-    "info": "95.31",
-    "decision": "BOUGHT: 3 down days"
    },
    {
     "ticker": "URI",
-    "info": "1127.06",
-    "decision": "BOUGHT: 3 down days"
-   },
-   {
-    "ticker": "XEL",
-    "info": "79.78",
-    "decision": "BOUGHT: 3 down days"
+    "info": "1168.47",
+    "decision": "CLOSED: closed above prior high"
    },
    {
     "ticker": "PH",
-    "info": "945.82",
-    "decision": "BOUGHT: 3 down days"
+    "info": "965.90",
+    "decision": "CLOSED: closed above prior high"
    },
    {
     "ticker": "DAL",
-    "info": "79.44",
+    "info": "82.14",
+    "decision": "CLOSED: closed above prior high"
+   },
+   {
+    "ticker": "TGT",
+    "info": "171.77",
+    "decision": "CLOSED: held 7 trading days"
+   },
+   {
+    "ticker": "KDP",
+    "info": "34.18",
+    "decision": "CLOSED: held 7 trading days"
+   },
+   {
+    "ticker": "MSI",
+    "info": "550.51",
     "decision": "BOUGHT: 3 down days"
    },
    {
-    "ticker": "NXPI",
-    "info": "255.08",
+    "ticker": "GILD",
+    "info": "171.57",
     "decision": "BOUGHT: 3 down days"
    },
    {
-    "ticker": "SWKS",
-    "info": "76.05",
+    "ticker": "MO",
+    "info": "78.56",
+    "decision": "BOUGHT: 3 down days"
+   },
+   {
+    "ticker": "COST",
+    "info": "1081.25",
+    "decision": "BOUGHT: 3 down days"
+   },
+   {
+    "ticker": "JNJ",
+    "info": "266.58",
+    "decision": "BOUGHT: 3 down days"
+   },
+   {
+    "ticker": "DUK",
+    "info": "129.78",
+    "decision": "BOUGHT: 3 down days"
+   },
+   {
+    "ticker": "UNP",
+    "info": "293.05",
+    "decision": "BOUGHT: 3 down days"
+   },
+   {
+    "ticker": "KDP",
+    "info": "34.18",
+    "decision": "BOUGHT: 3 down days"
+   },
+   {
+    "ticker": "KMB",
+    "info": "106.94",
+    "decision": "BOUGHT: 3 down days"
+   },
+   {
+    "ticker": "PM",
+    "info": "187.47",
+    "decision": "BOUGHT: 3 down days"
+   },
+   {
+    "ticker": "GM",
+    "info": "83.08",
+    "decision": "BOUGHT: 3 down days"
+   },
+   {
+    "ticker": "NOC",
+    "info": "572.13",
+    "decision": "BOUGHT: 3 down days"
+   },
+   {
+    "ticker": "TEL",
+    "info": "210.02",
+    "decision": "BOUGHT: 3 down days"
+   },
+   {
+    "ticker": "MCD",
+    "info": "282.30",
     "decision": "BOUGHT: 3 down days"
    }
   ],
-  "last_run": "2026-12-09T07:04:11+00:00",
+  "last_run": "2026-12-10T03:54:51+00:00",
   "market_open": false,
-  "last_daily": "2026-12-08T23:54:13+00:00"
+  "last_daily": "2026-12-10T03:55:13+00:00"
  }
 }
