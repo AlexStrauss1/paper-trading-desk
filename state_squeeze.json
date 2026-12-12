@@ -87,14 +87,14 @@
   }
  },
  "last_prices": {
-  "PCG": 14.0,
+  "PCG": 13.59,
   "ABBV": 291.1,
-  "SO": 93.93,
-  "WELL": 250.76,
-  "RTX": 204.72,
+  "SO": 92.47,
+  "WELL": 251.32,
+  "RTX": 206.04,
   "XEL": 80.91,
-  "CMCSA": 26.28,
-  "CMG": 39.4
+  "CMCSA": 26.38,
+  "CMG": 40.01
  },
  "trades": [
   {
@@ -300,7 +300,7 @@
     "decision": "BOUGHT: squeeze breakout"
    }
   ],
-  "last_run": "2026-12-11T11:45:57+00:00",
+  "last_run": "2026-12-12T06:20:10+00:00",
   "market_open": false,
   "last_daily": "2026-12-10T03:55:13+00:00"
  },

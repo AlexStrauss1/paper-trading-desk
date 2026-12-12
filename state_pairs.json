@@ -89,11 +89,11 @@
  },
  "last_prices": {
   "NVDA": 166.27,
-  "HD": 345.15,
-  "XOM": 161.01,
-  "FDX": 300.02,
-  "JPM": 303.18,
-  "CL": 98.18,
+  "HD": 346.02,
+  "XOM": 152.54,
+  "FDX": 297.66,
+  "JPM": 302.9,
+  "CL": 96.65,
   "WMT": 125.72
  },
  "trades": [
@@ -346,7 +346,7 @@
  "status": {
   "note": "next decision after 15:30 ET on trading days",
   "decisions": [],
-  "last_run": "2026-12-11T11:45:57+00:00",
+  "last_run": "2026-12-12T06:20:10+00:00",
   "market_open": false,
   "last_daily": "2026-12-10T03:55:15+00:00"
  }
