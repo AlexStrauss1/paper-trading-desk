@@ -1,5 +1,5 @@
 {
- "cash": 3939.1891905,
+ "cash": 4851.568782,
  "positions": {
   "PCG": {
    "qty": 73.0193,
@@ -70,31 +70,17 @@
    "trail": null,
    "tp": null,
    "sl": 25.13
-  },
-  "CMG": {
-   "qty": 24.4967,
-   "avg_price": 40.8,
-   "opened": "2026-12-10T03:55:13+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "squeeze breakout",
-   "entry_date": "2026-12-09",
-   "max_hold": 20,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": 37.54
   }
  },
  "last_prices": {
-  "PCG": 14.43,
+  "PCG": 14.725,
   "ABBV": 291.1,
-  "SO": 92.4,
-  "WELL": 253.83,
-  "RTX": 205.13,
+  "SO": 91.91,
+  "WELL": 254.185,
+  "RTX": 204.07,
   "XEL": 80.91,
-  "CMCSA": 26.11,
-  "CMG": 37.69
+  "CMCSA": 26.01,
+  "CMG": 37.245
  },
  "trades": [
   {
@@ -200,6 +186,18 @@
    "broker": "sim",
    "source": "auto",
    "reason": "squeeze breakout"
+  },
+  {
+   "time": "2026-12-15T16:12:41+00:00",
+   "ticker": "CMG",
+   "side": "sell",
+   "qty": 24.4967,
+   "price": 37.245,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "stop 37.54 [yahoo price]",
+   "pnl": -87.09,
+   "pnl_pct": -8.71
   }
  ],
  "events": [
@@ -282,11 +280,19 @@
    "price": 40.8,
    "source": "auto",
    "result": "filled buy 24.4967 @ 40.8 (squeeze breakout)"
+  },
+  {
+   "time": "2026-12-15T16:12:41+00:00",
+   "ticker": "CMG",
+   "action": "sell",
+   "price": 37.245,
+   "source": "auto",
+   "result": "filled sell 24.4967 @ 37.245 (stop 37.54 [yahoo price])"
   }
  ],
  "day": {
-  "date": "2026-12-09",
-  "start_equity": 9994.6834555,
+  "date": "2026-12-15",
+  "start_equity": 9865.746200500002,
   "trades": 1
  },
  "halted": false,
@@ -300,8 +306,8 @@
     "decision": "BOUGHT: squeeze breakout"
    }
   ],
-  "last_run": "2026-12-15T10:43:14+00:00",
-  "market_open": false,
+  "last_run": "2026-12-15T16:12:41+00:00",
+  "market_open": true,
   "last_daily": "2026-12-10T03:55:13+00:00"
  },
  "price_sources": {

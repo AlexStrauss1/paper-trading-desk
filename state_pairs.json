@@ -1,5 +1,5 @@
 {
- "cash": 0.004943500001900247,
+ "cash": 1900.4667035000018,
  "positions": {
   "HD": {
    "qty": 5.8391,
@@ -52,23 +52,6 @@
    "tp": null,
    "sl": 283.63
   },
-  "JPM": {
-   "qty": 6.5488,
-   "avg_price": 317.1,
-   "opened": "2026-11-24T21:27:50+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "JPM lags WFC",
-   "entry_date": "2026-11-24",
-   "max_hold": 20,
-   "meta": [
-    "JPM",
-    "WFC"
-   ],
-   "trail": null,
-   "tp": null,
-   "sl": 291.73
-  },
   "CL": {
    "qty": 21.1364,
    "avg_price": 98.46,
@@ -89,11 +72,11 @@
  },
  "last_prices": {
   "NVDA": 166.27,
-  "HD": 339.63,
-  "XOM": 151.23,
-  "FDX": 294.15,
-  "JPM": 294.09,
-  "CL": 95.89,
+  "HD": 335.02,
+  "XOM": 148.755,
+  "FDX": 292.64,
+  "JPM": 290.2,
+  "CL": 95.67,
   "WMT": 125.72
  },
  "trades": [
@@ -212,6 +195,18 @@
    "broker": "sim",
    "source": "auto",
    "reason": "CL lags PG"
+  },
+  {
+   "time": "2026-12-15T16:12:41+00:00",
+   "ticker": "JPM",
+   "side": "sell",
+   "qty": 6.5488,
+   "price": 290.2,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "stop 291.73 [yahoo price]",
+   "pnl": -176.16,
+   "pnl_pct": -8.48
   }
  ],
  "events": [
@@ -326,12 +321,20 @@
    "price": 125.72,
    "source": "auto",
    "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-15T16:12:41+00:00",
+   "ticker": "JPM",
+   "action": "sell",
+   "price": 290.2,
+   "source": "auto",
+   "result": "filled sell 6.5488 @ 290.2 (stop 291.73 [yahoo price])"
   }
  ],
  "day": {
-  "date": "2026-12-07",
-  "start_equity": 10421.625218500001,
-  "trades": 0
+  "date": "2026-12-15",
+  "start_equity": 9808.904631000001,
+  "trades": 1
  },
  "halted": false,
  "last_daily_run": "2026-12-09",
@@ -346,8 +349,8 @@
  "status": {
   "note": "next decision after 15:30 ET on trading days",
   "decisions": [],
-  "last_run": "2026-12-15T10:43:14+00:00",
-  "market_open": false,
+  "last_run": "2026-12-15T16:12:41+00:00",
+  "market_open": true,
   "last_daily": "2026-12-10T03:55:15+00:00"
  }
 }

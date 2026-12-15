@@ -35,11 +35,11 @@
   "VEEV": 279.095,
   "TRV": 406.76,
   "ABBV": 300.28,
-  "JNJ": 259.54,
+  "JNJ": 255.11,
   "TMO": 705.92,
   "HLT": 362.3,
   "MAR": 406.64,
-  "KO": 93.43
+  "KO": 93.255
  },
  "trades": [
   {
@@ -352,8 +352,8 @@
  "status": {
   "note": "next decision after 15:30 ET on trading days",
   "decisions": [],
-  "last_run": "2026-12-15T10:43:14+00:00",
-  "market_open": false,
+  "last_run": "2026-12-15T16:12:41+00:00",
+  "market_open": true,
   "last_daily": "2026-12-10T03:55:13+00:00"
  }
 }

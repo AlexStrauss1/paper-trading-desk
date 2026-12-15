@@ -76,7 +76,7 @@
   }
  },
  "last_prices": {
-  "TGT": 162.87,
+  "TGT": 161.487,
   "MRK": 147.23,
   "V": 425.81,
   "MA": 659.7,
@@ -84,15 +84,15 @@
   "COP": 142.215,
   "NVDA": 150.0,
   "ABBV": 295.46,
-  "MU": 739.65,
-  "INTC": 51.86,
-  "AMD": 408.5,
-  "AMAT": 297.27,
-  "CRWD": 227.34,
-  "LRCX": 174.49,
-  "PANW": 430.13,
-  "TXN": 261.85,
-  "FCX": 48.78
+  "MU": 775.05,
+  "INTC": 52.644,
+  "AMD": 413.305,
+  "AMAT": 294.73,
+  "CRWD": 232.268,
+  "LRCX": 174.855,
+  "PANW": 442.0,
+  "TXN": 263.155,
+  "FCX": 48.26
  },
  "trades": [
   {
@@ -916,8 +916,8 @@
  "status": {
   "note": "next decision after 15:30 ET on trading days",
   "decisions": [],
-  "last_run": "2026-12-15T10:43:14+00:00",
-  "market_open": false,
+  "last_run": "2026-12-15T16:12:41+00:00",
+  "market_open": true,
   "last_daily": "2026-12-10T03:55:13+00:00"
  }
 }
