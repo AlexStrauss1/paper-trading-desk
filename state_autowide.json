@@ -74,11 +74,11 @@
   }
  },
  "last_prices": {
-  "MRNA": 235.11,
-  "TRV": 379.68,
-  "TGT": 164.3,
-  "MRK": 139.17,
-  "ABBV": 290.78,
+  "MRNA": 227.175,
+  "TRV": 374.94,
+  "TGT": 162.87,
+  "MRK": 138.99,
+  "ABBV": 286.58,
   "AMGN": 481.12,
   "GILD": 171.57,
   "KDP": 34.78,
@@ -4231,7 +4231,7 @@
     "decision": "more signals, out of cash: OKTA, MSI, GILD, V, PTC, MAR, KO, ABNB\u2026"
    }
   ],
-  "last_run": "2026-12-12T11:57:51+00:00",
+  "last_run": "2026-12-15T10:31:31+00:00",
   "market_open": false,
   "last_daily": "2026-12-10T03:55:13+00:00"
  }
