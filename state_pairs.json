@@ -388,7 +388,8 @@
   "XOM": "yahoo",
   "FDX": "yahoo",
   "JPM": "yahoo",
-  "CL": "yahoo"
+  "CL": "yahoo",
+  "GOOGL": "yahoo"
  },
  "status": {
   "note": "2 action(s) at today's run",
@@ -404,7 +405,7 @@
     "decision": "more signals, out of cash: NVDA"
    }
   ],
-  "last_run": "2026-12-16T21:29:40+00:00",
+  "last_run": "2026-12-16T21:37:43+00:00",
   "market_open": false,
   "last_daily": "2026-12-16T21:30:13+00:00"
  }

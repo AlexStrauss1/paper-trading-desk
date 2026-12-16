@@ -1711,7 +1711,7 @@
     "decision": "BOUGHT: below lower band"
    }
   ],
-  "last_run": "2026-12-16T21:29:40+00:00",
+  "last_run": "2026-12-16T21:37:43+00:00",
   "market_open": false,
   "last_daily": "2026-12-16T21:30:13+00:00"
  },
@@ -1742,6 +1742,20 @@
   "BLK": "yahoo",
   "AMGN": "yahoo",
   "EBAY": "yahoo",
-  "TMO": "yahoo"
+  "TMO": "yahoo",
+  "DUK": "yahoo",
+  "CL": "yahoo",
+  "MAR": "yahoo",
+  "MDLZ": "yahoo",
+  "HLT": "yahoo",
+  "WM": "yahoo",
+  "ALL": "yahoo",
+  "COST": "yahoo",
+  "AAPL": "yahoo",
+  "CB": "yahoo",
+  "GILD": "yahoo",
+  "WMT": "yahoo",
+  "JNJ": "yahoo",
+  "MCK": "yahoo"
  }
 }
