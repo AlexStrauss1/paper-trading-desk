@@ -1,5 +1,5 @@
 {
- "cash": 1900.4667035000018,
+ "cash": 0.003103500001998327,
  "positions": {
   "HD": {
    "qty": 5.8391,
@@ -68,16 +68,34 @@
    "trail": null,
    "tp": null,
    "sl": 90.58
+  },
+  "GOOGL": {
+   "qty": 7.1446,
+   "avg_price": 266.0,
+   "opened": "2026-12-16T21:30:13+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "GOOGL lags META",
+   "entry_date": "2026-12-16",
+   "max_hold": 20,
+   "meta": [
+    "GOOGL",
+    "META"
+   ],
+   "trail": null,
+   "tp": null,
+   "sl": 244.72
   }
  },
  "last_prices": {
-  "NVDA": 166.27,
-  "HD": 330.34,
-  "XOM": 146.63,
-  "FDX": 289.7,
+  "NVDA": 123.28,
+  "HD": 328.54,
+  "XOM": 146.9,
+  "FDX": 292.2,
   "JPM": 290.2,
-  "CL": 94.74,
-  "WMT": 125.72
+  "CL": 94.25,
+  "WMT": 125.72,
+  "GOOGL": 266.0
  },
  "trades": [
   {
@@ -207,6 +225,16 @@
    "reason": "stop 291.73 [yahoo price]",
    "pnl": -176.16,
    "pnl_pct": -8.48
+  },
+  {
+   "time": "2026-12-16T21:30:13+00:00",
+   "ticker": "GOOGL",
+   "side": "buy",
+   "qty": 7.1446,
+   "price": 266.0,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "GOOGL lags META"
   }
  ],
  "events": [
@@ -329,15 +357,31 @@
    "price": 290.2,
    "source": "auto",
    "result": "filled sell 6.5488 @ 290.2 (stop 291.73 [yahoo price])"
+  },
+  {
+   "time": "2026-12-16T21:30:13+00:00",
+   "ticker": "GOOGL",
+   "action": "buy",
+   "price": 266.0,
+   "source": "auto",
+   "result": "filled buy 7.1446 @ 266.0 (GOOGL lags META)"
+  },
+  {
+   "time": "2026-12-16T21:30:13+00:00",
+   "ticker": "NVDA",
+   "action": "buy",
+   "price": 123.28,
+   "source": "auto",
+   "result": "rejected: not enough cash"
   }
  ],
  "day": {
-  "date": "2026-12-15",
-  "start_equity": 9808.904631000001,
+  "date": "2026-12-16",
+  "start_equity": 9713.662167500002,
   "trades": 1
  },
  "halted": false,
- "last_daily_run": "2026-12-09",
+ "last_daily_run": "2026-12-16",
  "price_sources": {
   "NVDA": "yahoo",
   "HD": "yahoo",
@@ -347,10 +391,21 @@
   "CL": "yahoo"
  },
  "status": {
-  "note": "next decision after 15:30 ET on trading days",
-  "decisions": [],
-  "last_run": "2026-12-16T09:56:56+00:00",
+  "note": "2 action(s) at today's run",
+  "decisions": [
+   {
+    "ticker": "GOOGL",
+    "info": "266.00",
+    "decision": "BOUGHT: GOOGL lags META"
+   },
+   {
+    "ticker": "+1",
+    "info": "",
+    "decision": "more signals, out of cash: NVDA"
+   }
+  ],
+  "last_run": "2026-12-16T21:29:40+00:00",
   "market_open": false,
-  "last_daily": "2026-12-10T03:55:15+00:00"
+  "last_daily": "2026-12-16T21:30:13+00:00"
  }
 }

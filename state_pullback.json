@@ -1,20 +1,6 @@
 {
- "cash": 6299.0003961,
+ "cash": 33.13062510000054,
  "positions": {
-  "JNJ": {
-   "qty": 7.0369,
-   "avg_price": 272.72,
-   "opened": "2026-11-18T21:08:29+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "leader pullback",
-   "entry_date": "2026-11-18",
-   "max_hold": 15,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": 253.63
-  },
   "KO": {
    "qty": 21.252,
    "avg_price": 95.94,
@@ -28,6 +14,62 @@
    "trail": null,
    "tp": null,
    "sl": 89.22
+  },
+  "AMGN": {
+   "qty": 4.3101,
+   "avg_price": 466.91,
+   "opened": "2026-12-16T21:30:11+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "leader pullback",
+   "entry_date": "2026-12-16",
+   "max_hold": 15,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": 434.23
+  },
+  "TGT": {
+   "qty": 12.3942,
+   "avg_price": 162.37,
+   "opened": "2026-12-16T21:30:11+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "leader pullback",
+   "entry_date": "2026-12-16",
+   "max_hold": 15,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": 151.0
+  },
+  "V": {
+   "qty": 4.8034,
+   "avg_price": 418.96,
+   "opened": "2026-12-16T21:30:11+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "leader pullback",
+   "entry_date": "2026-12-16",
+   "max_hold": 15,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": 389.63
+  },
+  "MCK": {
+   "qty": 1.9414,
+   "avg_price": 1036.58,
+   "opened": "2026-12-16T21:30:11+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "leader pullback",
+   "entry_date": "2026-12-16",
+   "max_hold": 15,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": 964.02
   }
  },
  "last_prices": {
@@ -35,11 +77,16 @@
   "VEEV": 279.095,
   "TRV": 406.76,
   "ABBV": 300.28,
-  "JNJ": 255.67,
+  "JNJ": 253.5,
   "TMO": 705.92,
   "HLT": 362.3,
   "MAR": 406.64,
-  "KO": 93.33
+  "KO": 93.14,
+  "AMGN": 466.91,
+  "TGT": 162.37,
+  "V": 418.96,
+  "MCK": 1036.58,
+  "CAH": 264.09
  },
  "trades": [
   {
@@ -193,6 +240,58 @@
    "reason": "new 10-day high",
    "pnl": 47.66,
    "pnl_pct": 2.49
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "JNJ",
+   "side": "sell",
+   "qty": 7.0369,
+   "price": 253.5,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "held 15 trading days",
+   "pnl": -135.25,
+   "pnl_pct": -7.05
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "AMGN",
+   "side": "buy",
+   "qty": 4.3101,
+   "price": 466.91,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "leader pullback"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "TGT",
+   "side": "buy",
+   "qty": 12.3942,
+   "price": 162.37,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "leader pullback"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "V",
+   "side": "buy",
+   "qty": 4.8034,
+   "price": 418.96,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "leader pullback"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "MCK",
+   "side": "buy",
+   "qty": 1.9414,
+   "price": 1036.58,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "leader pullback"
   }
  ],
  "events": [
@@ -331,15 +430,63 @@
    "price": 705.92,
    "source": "auto",
    "result": "filled sell 2.7758 @ 705.92 (new 10-day high)"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "JNJ",
+   "action": "sell",
+   "price": 253.5,
+   "source": "auto",
+   "result": "filled sell 7.0369 @ 253.5 (held 15 trading days)"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "AMGN",
+   "action": "buy",
+   "price": 466.91,
+   "source": "auto",
+   "result": "filled buy 4.3101 @ 466.91 (leader pullback)"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "TGT",
+   "action": "buy",
+   "price": 162.37,
+   "source": "auto",
+   "result": "filled buy 12.3942 @ 162.37 (leader pullback)"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "V",
+   "action": "buy",
+   "price": 418.96,
+   "source": "auto",
+   "result": "filled buy 4.8034 @ 418.96 (leader pullback)"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "MCK",
+   "action": "buy",
+   "price": 1036.58,
+   "source": "auto",
+   "result": "filled buy 1.9414 @ 1036.58 (leader pullback)"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "CAH",
+   "action": "buy",
+   "price": 264.09,
+   "source": "auto",
+   "result": "rejected: not enough cash"
   }
  ],
  "day": {
-  "date": "2026-12-04",
-  "start_equity": 10221.1717371,
-  "trades": 1
+  "date": "2026-12-16",
+  "start_equity": 10062.2658261,
+  "trades": 5
  },
  "halted": false,
- "last_daily_run": "2026-12-09",
+ "last_daily_run": "2026-12-16",
  "price_sources": {
   "MRNA": "yahoo",
   "VEEV": "yahoo",
@@ -350,10 +497,41 @@
   "KO": "yahoo"
  },
  "status": {
-  "note": "next decision after 15:30 ET on trading days",
-  "decisions": [],
-  "last_run": "2026-12-16T09:56:56+00:00",
+  "note": "6 action(s) at today's run",
+  "decisions": [
+   {
+    "ticker": "JNJ",
+    "info": "253.50",
+    "decision": "CLOSED: held 15 trading days"
+   },
+   {
+    "ticker": "AMGN",
+    "info": "466.91",
+    "decision": "BOUGHT: leader pullback"
+   },
+   {
+    "ticker": "TGT",
+    "info": "162.37",
+    "decision": "BOUGHT: leader pullback"
+   },
+   {
+    "ticker": "V",
+    "info": "418.96",
+    "decision": "BOUGHT: leader pullback"
+   },
+   {
+    "ticker": "MCK",
+    "info": "1036.58",
+    "decision": "BOUGHT: leader pullback"
+   },
+   {
+    "ticker": "+1",
+    "info": "",
+    "decision": "more signals, out of cash: CAH"
+   }
+  ],
+  "last_run": "2026-12-16T21:29:40+00:00",
   "market_open": false,
-  "last_daily": "2026-12-10T03:55:13+00:00"
+  "last_daily": "2026-12-16T21:30:11+00:00"
  }
 }

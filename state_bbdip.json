@@ -1,5 +1,5 @@
 {
- "cash": 9828.3185233,
+ "cash": 6054.2859653,
  "positions": {
   "MSFT": {
    "qty": 0.5601,
@@ -14,6 +14,216 @@
    "trail": null,
    "tp": null,
    "sl": 414.0
+  },
+  "DUK": {
+   "qty": 2.0305,
+   "avg_price": 123.92,
+   "opened": "2026-12-16T21:30:13+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "below lower band",
+   "entry_date": "2026-12-16",
+   "max_hold": 10,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": 114.01
+  },
+  "CL": {
+   "qty": 2.6697,
+   "avg_price": 94.25,
+   "opened": "2026-12-16T21:30:13+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "below lower band",
+   "entry_date": "2026-12-16",
+   "max_hold": 10,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": 86.71
+  },
+  "MAR": {
+   "qty": 0.6357,
+   "avg_price": 395.77,
+   "opened": "2026-12-16T21:30:13+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "below lower band",
+   "entry_date": "2026-12-16",
+   "max_hold": 10,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": 364.11
+  },
+  "MDLZ": {
+   "qty": 4.0201,
+   "avg_price": 62.59,
+   "opened": "2026-12-16T21:30:13+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "below lower band",
+   "entry_date": "2026-12-16",
+   "max_hold": 10,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": 57.58
+  },
+  "HLT": {
+   "qty": 0.7183,
+   "avg_price": 350.29,
+   "opened": "2026-12-16T21:30:13+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "below lower band",
+   "entry_date": "2026-12-16",
+   "max_hold": 10,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": 322.27
+  },
+  "WM": {
+   "qty": 1.0738,
+   "avg_price": 234.32,
+   "opened": "2026-12-16T21:30:13+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "below lower band",
+   "entry_date": "2026-12-16",
+   "max_hold": 10,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": 215.57
+  },
+  "ALL": {
+   "qty": 1.0275,
+   "avg_price": 244.88,
+   "opened": "2026-12-16T21:30:13+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "below lower band",
+   "entry_date": "2026-12-16",
+   "max_hold": 10,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": 225.29
+  },
+  "COST": {
+   "qty": 0.2482,
+   "avg_price": 1013.51,
+   "opened": "2026-12-16T21:30:13+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "below lower band",
+   "entry_date": "2026-12-16",
+   "max_hold": 10,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": 932.43
+  },
+  "AAPL": {
+   "qty": 0.7704,
+   "avg_price": 326.57,
+   "opened": "2026-12-16T21:30:13+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "below lower band",
+   "entry_date": "2026-12-16",
+   "max_hold": 10,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": 300.44
+  },
+  "CB": {
+   "qty": 0.722,
+   "avg_price": 348.48,
+   "opened": "2026-12-16T21:30:13+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "below lower band",
+   "entry_date": "2026-12-16",
+   "max_hold": 10,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": 320.6
+  },
+  "GILD": {
+   "qty": 1.6208,
+   "avg_price": 155.24,
+   "opened": "2026-12-16T21:30:13+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "below lower band",
+   "entry_date": "2026-12-16",
+   "max_hold": 10,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": 142.82
+  },
+  "UNP": {
+   "qty": 0.9124,
+   "avg_price": 275.75,
+   "opened": "2026-12-16T21:30:13+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "below lower band",
+   "entry_date": "2026-12-16",
+   "max_hold": 10,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": 253.69
+  },
+  "WMT": {
+   "qty": 2.1068,
+   "avg_price": 119.43,
+   "opened": "2026-12-16T21:30:13+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "below lower band",
+   "entry_date": "2026-12-16",
+   "max_hold": 10,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": 109.88
+  },
+  "JNJ": {
+   "qty": 0.9925,
+   "avg_price": 253.5,
+   "opened": "2026-12-16T21:30:13+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "below lower band",
+   "entry_date": "2026-12-16",
+   "max_hold": 10,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": 233.22
+  },
+  "MCK": {
+   "qty": 0.2427,
+   "avg_price": 1036.58,
+   "opened": "2026-12-16T21:30:13+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "below lower band",
+   "entry_date": "2026-12-16",
+   "max_hold": 10,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": 953.65
   }
  },
  "last_prices": {
@@ -33,17 +243,31 @@
   "CI": 269.22,
   "SWKS": 86.66,
   "PM": 190.62,
-  "MSFT": 422.28,
+  "MSFT": 422.29,
   "AMT": 187.78,
   "DE": 658.96,
   "BNY": 149.66,
   "PYPL": 59.14,
-  "UNP": 299.06,
+  "UNP": 275.75,
   "CSX": 51.16,
   "BLK": 1134.03,
   "AMGN": 473.935,
   "EBAY": 104.835,
-  "TMO": 694.51
+  "TMO": 694.51,
+  "DUK": 123.92,
+  "CL": 94.25,
+  "MAR": 395.77,
+  "MDLZ": 62.59,
+  "HLT": 350.29,
+  "WM": 234.32,
+  "ALL": 244.88,
+  "COST": 1013.51,
+  "AAPL": 326.57,
+  "CB": 348.48,
+  "GILD": 155.24,
+  "WMT": 119.43,
+  "JNJ": 253.5,
+  "MCK": 1036.58
  },
  "trades": [
   {
@@ -671,6 +895,156 @@
    "reason": "held 10 trading days",
    "pnl": 7.89,
    "pnl_pct": 3.21
+  },
+  {
+   "time": "2026-12-16T21:30:13+00:00",
+   "ticker": "DUK",
+   "side": "buy",
+   "qty": 2.0305,
+   "price": 123.92,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "below lower band"
+  },
+  {
+   "time": "2026-12-16T21:30:13+00:00",
+   "ticker": "CL",
+   "side": "buy",
+   "qty": 2.6697,
+   "price": 94.25,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "below lower band"
+  },
+  {
+   "time": "2026-12-16T21:30:13+00:00",
+   "ticker": "MAR",
+   "side": "buy",
+   "qty": 0.6357,
+   "price": 395.77,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "below lower band"
+  },
+  {
+   "time": "2026-12-16T21:30:13+00:00",
+   "ticker": "MDLZ",
+   "side": "buy",
+   "qty": 4.0201,
+   "price": 62.59,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "below lower band"
+  },
+  {
+   "time": "2026-12-16T21:30:13+00:00",
+   "ticker": "HLT",
+   "side": "buy",
+   "qty": 0.7183,
+   "price": 350.29,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "below lower band"
+  },
+  {
+   "time": "2026-12-16T21:30:13+00:00",
+   "ticker": "WM",
+   "side": "buy",
+   "qty": 1.0738,
+   "price": 234.32,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "below lower band"
+  },
+  {
+   "time": "2026-12-16T21:30:13+00:00",
+   "ticker": "ALL",
+   "side": "buy",
+   "qty": 1.0275,
+   "price": 244.88,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "below lower band"
+  },
+  {
+   "time": "2026-12-16T21:30:13+00:00",
+   "ticker": "COST",
+   "side": "buy",
+   "qty": 0.2482,
+   "price": 1013.51,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "below lower band"
+  },
+  {
+   "time": "2026-12-16T21:30:13+00:00",
+   "ticker": "AAPL",
+   "side": "buy",
+   "qty": 0.7704,
+   "price": 326.57,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "below lower band"
+  },
+  {
+   "time": "2026-12-16T21:30:13+00:00",
+   "ticker": "CB",
+   "side": "buy",
+   "qty": 0.722,
+   "price": 348.48,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "below lower band"
+  },
+  {
+   "time": "2026-12-16T21:30:13+00:00",
+   "ticker": "GILD",
+   "side": "buy",
+   "qty": 1.6208,
+   "price": 155.24,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "below lower band"
+  },
+  {
+   "time": "2026-12-16T21:30:13+00:00",
+   "ticker": "UNP",
+   "side": "buy",
+   "qty": 0.9124,
+   "price": 275.75,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "below lower band"
+  },
+  {
+   "time": "2026-12-16T21:30:13+00:00",
+   "ticker": "WMT",
+   "side": "buy",
+   "qty": 2.1068,
+   "price": 119.43,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "below lower band"
+  },
+  {
+   "time": "2026-12-16T21:30:13+00:00",
+   "ticker": "JNJ",
+   "side": "buy",
+   "qty": 0.9925,
+   "price": 253.5,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "below lower band"
+  },
+  {
+   "time": "2026-12-16T21:30:13+00:00",
+   "ticker": "MCK",
+   "side": "buy",
+   "qty": 0.2427,
+   "price": 1036.58,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "below lower band"
   }
  ],
  "events": [
@@ -1129,21 +1503,217 @@
    "price": 1134.03,
    "source": "auto",
    "result": "filled sell 0.2237 @ 1134.03 (held 10 trading days)"
+  },
+  {
+   "time": "2026-12-16T21:30:13+00:00",
+   "ticker": "DUK",
+   "action": "buy",
+   "price": 123.92,
+   "source": "auto",
+   "result": "filled buy 2.0305 @ 123.92 (below lower band)"
+  },
+  {
+   "time": "2026-12-16T21:30:13+00:00",
+   "ticker": "CL",
+   "action": "buy",
+   "price": 94.25,
+   "source": "auto",
+   "result": "filled buy 2.6697 @ 94.25 (below lower band)"
+  },
+  {
+   "time": "2026-12-16T21:30:13+00:00",
+   "ticker": "MAR",
+   "action": "buy",
+   "price": 395.77,
+   "source": "auto",
+   "result": "filled buy 0.6357 @ 395.77 (below lower band)"
+  },
+  {
+   "time": "2026-12-16T21:30:13+00:00",
+   "ticker": "MDLZ",
+   "action": "buy",
+   "price": 62.59,
+   "source": "auto",
+   "result": "filled buy 4.0201 @ 62.59 (below lower band)"
+  },
+  {
+   "time": "2026-12-16T21:30:13+00:00",
+   "ticker": "HLT",
+   "action": "buy",
+   "price": 350.29,
+   "source": "auto",
+   "result": "filled buy 0.7183 @ 350.29 (below lower band)"
+  },
+  {
+   "time": "2026-12-16T21:30:13+00:00",
+   "ticker": "WM",
+   "action": "buy",
+   "price": 234.32,
+   "source": "auto",
+   "result": "filled buy 1.0738 @ 234.32 (below lower band)"
+  },
+  {
+   "time": "2026-12-16T21:30:13+00:00",
+   "ticker": "ALL",
+   "action": "buy",
+   "price": 244.88,
+   "source": "auto",
+   "result": "filled buy 1.0275 @ 244.88 (below lower band)"
+  },
+  {
+   "time": "2026-12-16T21:30:13+00:00",
+   "ticker": "COST",
+   "action": "buy",
+   "price": 1013.51,
+   "source": "auto",
+   "result": "filled buy 0.2482 @ 1013.51 (below lower band)"
+  },
+  {
+   "time": "2026-12-16T21:30:13+00:00",
+   "ticker": "AAPL",
+   "action": "buy",
+   "price": 326.57,
+   "source": "auto",
+   "result": "filled buy 0.7704 @ 326.57 (below lower band)"
+  },
+  {
+   "time": "2026-12-16T21:30:13+00:00",
+   "ticker": "CB",
+   "action": "buy",
+   "price": 348.48,
+   "source": "auto",
+   "result": "filled buy 0.722 @ 348.48 (below lower band)"
+  },
+  {
+   "time": "2026-12-16T21:30:13+00:00",
+   "ticker": "GILD",
+   "action": "buy",
+   "price": 155.24,
+   "source": "auto",
+   "result": "filled buy 1.6208 @ 155.24 (below lower band)"
+  },
+  {
+   "time": "2026-12-16T21:30:13+00:00",
+   "ticker": "UNP",
+   "action": "buy",
+   "price": 275.75,
+   "source": "auto",
+   "result": "filled buy 0.9124 @ 275.75 (below lower band)"
+  },
+  {
+   "time": "2026-12-16T21:30:13+00:00",
+   "ticker": "WMT",
+   "action": "buy",
+   "price": 119.43,
+   "source": "auto",
+   "result": "filled buy 2.1068 @ 119.43 (below lower band)"
+  },
+  {
+   "time": "2026-12-16T21:30:13+00:00",
+   "ticker": "JNJ",
+   "action": "buy",
+   "price": 253.5,
+   "source": "auto",
+   "result": "filled buy 0.9925 @ 253.5 (below lower band)"
+  },
+  {
+   "time": "2026-12-16T21:30:13+00:00",
+   "ticker": "MCK",
+   "action": "buy",
+   "price": 1036.58,
+   "source": "auto",
+   "result": "filled buy 0.2427 @ 1036.58 (below lower band)"
   }
  ],
  "day": {
-  "date": "2026-12-07",
-  "start_equity": 10085.163580299999,
-  "trades": 1
+  "date": "2026-12-16",
+  "start_equity": 10064.8431523,
+  "trades": 15
  },
  "halted": false,
- "last_daily_run": "2026-12-09",
+ "last_daily_run": "2026-12-16",
  "status": {
-  "note": "next decision after 15:30 ET on trading days",
-  "decisions": [],
-  "last_run": "2026-12-16T09:56:56+00:00",
+  "note": "15 action(s) at today's run",
+  "decisions": [
+   {
+    "ticker": "DUK",
+    "info": "123.92",
+    "decision": "BOUGHT: below lower band"
+   },
+   {
+    "ticker": "CL",
+    "info": "94.25",
+    "decision": "BOUGHT: below lower band"
+   },
+   {
+    "ticker": "MAR",
+    "info": "395.77",
+    "decision": "BOUGHT: below lower band"
+   },
+   {
+    "ticker": "MDLZ",
+    "info": "62.59",
+    "decision": "BOUGHT: below lower band"
+   },
+   {
+    "ticker": "HLT",
+    "info": "350.29",
+    "decision": "BOUGHT: below lower band"
+   },
+   {
+    "ticker": "WM",
+    "info": "234.32",
+    "decision": "BOUGHT: below lower band"
+   },
+   {
+    "ticker": "ALL",
+    "info": "244.88",
+    "decision": "BOUGHT: below lower band"
+   },
+   {
+    "ticker": "COST",
+    "info": "1013.51",
+    "decision": "BOUGHT: below lower band"
+   },
+   {
+    "ticker": "AAPL",
+    "info": "326.57",
+    "decision": "BOUGHT: below lower band"
+   },
+   {
+    "ticker": "CB",
+    "info": "348.48",
+    "decision": "BOUGHT: below lower band"
+   },
+   {
+    "ticker": "GILD",
+    "info": "155.24",
+    "decision": "BOUGHT: below lower band"
+   },
+   {
+    "ticker": "UNP",
+    "info": "275.75",
+    "decision": "BOUGHT: below lower band"
+   },
+   {
+    "ticker": "WMT",
+    "info": "119.43",
+    "decision": "BOUGHT: below lower band"
+   },
+   {
+    "ticker": "JNJ",
+    "info": "253.50",
+    "decision": "BOUGHT: below lower band"
+   },
+   {
+    "ticker": "MCK",
+    "info": "1036.58",
+    "decision": "BOUGHT: below lower band"
+   }
+  ],
+  "last_run": "2026-12-16T21:29:40+00:00",
   "market_open": false,
-  "last_daily": "2026-12-10T03:55:15+00:00"
+  "last_daily": "2026-12-16T21:30:13+00:00"
  },
  "price_sources": {
   "VEEV": "yahoo",

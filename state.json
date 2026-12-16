@@ -1,29 +1,12 @@
 {
- "cash": 442.4707245000013,
+ "cash": 32.18711950000045,
  "positions": {
-  "TGT": {
-   "qty": 6,
-   "avg_price": 160.9,
-   "opened": "2026-11-13T18:44:02+00:00",
-   "source": "auto",
-   "reason": "rank #2, score 1.28, uptrend, RSI 66",
-   "tp": null,
-   "sl": null,
-   "sigma": 0.0906
-  },
   "MU": {
    "qty": 1.2999,
    "avg_price": 769.6247,
    "opened": "2026-11-13T19:17:23+00:00",
    "source": "auto",
    "reason": "top 10 12-1 momentum (#1, +293%) [yahoo price]"
-  },
-  "INTC": {
-   "qty": 16,
-   "avg_price": 59.415,
-   "opened": "2026-11-13T19:17:23+00:00",
-   "source": "auto",
-   "reason": "top 10 12-1 momentum (#2, +166%) [yahoo price]"
   },
   "AMD": {
    "qty": 1.8743,
@@ -32,51 +15,121 @@
    "source": "auto",
    "reason": "top 10 12-1 momentum (#3, +127%) [yahoo price]"
   },
-  "AMAT": {
-   "qty": 2.7092,
-   "avg_price": 368.8574,
-   "opened": "2026-11-13T19:17:23+00:00",
+  "MRNA": {
+   "qty": 4.361,
+   "avg_price": 220.83,
+   "opened": "2026-12-16T21:30:11+00:00",
+   "side": "long",
    "source": "auto",
-   "reason": "top 10 12-1 momentum (#4, +94%) [yahoo price]"
+   "reason": "top 10 momentum",
+   "entry_date": "2026-12-16",
+   "max_hold": null,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": null
   },
-  "CRWD": {
-   "qty": 4,
-   "avg_price": 227.71,
-   "opened": "2026-11-13T19:17:23+00:00",
+  "DELL": {
+   "qty": 2.9843,
+   "avg_price": 322.7,
+   "opened": "2026-12-16T21:30:11+00:00",
+   "side": "long",
    "source": "auto",
-   "reason": "top 10 12-1 momentum (#5, +85%) [yahoo price]"
+   "reason": "top 10 momentum",
+   "entry_date": "2026-12-16",
+   "max_hold": null,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": null
   },
-  "LRCX": {
-   "qty": 4,
-   "avg_price": 225.78,
-   "opened": "2026-11-13T19:17:23+00:00",
+  "VLO": {
+   "qty": 2.8878,
+   "avg_price": 333.48,
+   "opened": "2026-12-16T21:30:11+00:00",
+   "side": "long",
    "source": "auto",
-   "reason": "top 10 12-1 momentum (#6, +82%) [yahoo price]"
+   "reason": "top 10 momentum",
+   "entry_date": "2026-12-16",
+   "max_hold": null,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": null
   },
-  "PANW": {
-   "qty": 3,
-   "avg_price": 322.58,
-   "opened": "2026-11-13T19:17:23+00:00",
+  "MPC": {
+   "qty": 2.8285,
+   "avg_price": 340.47,
+   "opened": "2026-12-16T21:30:11+00:00",
+   "side": "long",
    "source": "auto",
-   "reason": "top 10 12-1 momentum (#7, +81%) [yahoo price]"
+   "reason": "top 10 momentum",
+   "entry_date": "2026-12-16",
+   "max_hold": null,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": null
   },
-  "TXN": {
-   "qty": 3,
-   "avg_price": 303.47,
-   "opened": "2026-11-13T19:17:23+00:00",
+  "OKTA": {
+   "qty": 4.596,
+   "avg_price": 209.54,
+   "opened": "2026-12-16T21:30:11+00:00",
+   "side": "long",
    "source": "auto",
-   "reason": "top 10 12-1 momentum (#9, +75%) [yahoo price]"
+   "reason": "top 10 momentum",
+   "entry_date": "2026-12-16",
+   "max_hold": null,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": null
   },
-  "FCX": {
-   "qty": 16,
-   "avg_price": 59.36,
-   "opened": "2026-11-13T19:17:23+00:00",
+  "BE": {
+   "qty": 5.0153,
+   "avg_price": 192.02,
+   "opened": "2026-12-16T21:30:11+00:00",
+   "side": "long",
    "source": "auto",
-   "reason": "top 10 12-1 momentum (#10, +74%) [yahoo price]"
+   "reason": "top 10 momentum",
+   "entry_date": "2026-12-16",
+   "max_hold": null,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": null
+  },
+  "HPE": {
+   "qty": 21.7098,
+   "avg_price": 44.36,
+   "opened": "2026-12-16T21:30:11+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "top 10 momentum",
+   "entry_date": "2026-12-16",
+   "max_hold": null,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": null
+  },
+  "PSX": {
+   "qty": 4.0984,
+   "avg_price": 234.98,
+   "opened": "2026-12-16T21:30:11+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "top 10 momentum",
+   "entry_date": "2026-12-16",
+   "max_hold": null,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": null
   }
  },
  "last_prices": {
-  "TGT": 158.61,
+  "TGT": 162.37,
   "MRK": 147.23,
   "V": 425.81,
   "MA": 659.7,
@@ -84,15 +137,23 @@
   "COP": 142.215,
   "NVDA": 150.0,
   "ABBV": 295.46,
-  "MU": 743.26,
-  "INTC": 51.32,
-  "AMD": 415.79,
-  "AMAT": 290.13,
-  "CRWD": 231.75,
-  "LRCX": 171.27,
-  "PANW": 439.64,
-  "TXN": 259.04,
-  "FCX": 47.79
+  "MU": 801.79,
+  "INTC": 53.65,
+  "AMD": 454.45,
+  "AMAT": 304.9,
+  "CRWD": 235.13,
+  "LRCX": 184.87,
+  "PANW": 455.27,
+  "TXN": 273.26,
+  "FCX": 48.11,
+  "MRNA": 220.83,
+  "DELL": 322.7,
+  "VLO": 333.48,
+  "MPC": 340.47,
+  "OKTA": 209.54,
+  "BE": 192.02,
+  "HPE": 44.36,
+  "PSX": 234.98
  },
  "trades": [
   {
@@ -312,6 +373,182 @@
    "broker": "sim",
    "source": "auto",
    "reason": "top-up to full slot"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "TGT",
+   "side": "sell",
+   "qty": 6,
+   "price": 162.37,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "rotated out",
+   "pnl": 8.82,
+   "pnl_pct": 0.91
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "INTC",
+   "side": "sell",
+   "qty": 16,
+   "price": 53.65,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "rotated out",
+   "pnl": -92.24,
+   "pnl_pct": -9.7
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "AMAT",
+   "side": "sell",
+   "qty": 2.7092,
+   "price": 304.9,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "rotated out",
+   "pnl": -173.27,
+   "pnl_pct": -17.34
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "CRWD",
+   "side": "sell",
+   "qty": 4,
+   "price": 235.13,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "rotated out",
+   "pnl": 29.68,
+   "pnl_pct": 3.26
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "LRCX",
+   "side": "sell",
+   "qty": 4,
+   "price": 184.87,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "rotated out",
+   "pnl": -163.64,
+   "pnl_pct": -18.12
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "PANW",
+   "side": "sell",
+   "qty": 3,
+   "price": 455.27,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "rotated out",
+   "pnl": 398.07,
+   "pnl_pct": 41.13
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "TXN",
+   "side": "sell",
+   "qty": 3,
+   "price": 273.26,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "rotated out",
+   "pnl": -90.63,
+   "pnl_pct": -9.95
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "FCX",
+   "side": "sell",
+   "qty": 16,
+   "price": 48.11,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "rotated out",
+   "pnl": -180.0,
+   "pnl_pct": -18.95
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "MRNA",
+   "side": "buy",
+   "qty": 4.361,
+   "price": 220.83,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "top 10 momentum"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "DELL",
+   "side": "buy",
+   "qty": 2.9843,
+   "price": 322.7,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "top 10 momentum"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "VLO",
+   "side": "buy",
+   "qty": 2.8878,
+   "price": 333.48,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "top 10 momentum"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "MPC",
+   "side": "buy",
+   "qty": 2.8285,
+   "price": 340.47,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "top 10 momentum"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "OKTA",
+   "side": "buy",
+   "qty": 4.596,
+   "price": 209.54,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "top 10 momentum"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "BE",
+   "side": "buy",
+   "qty": 5.0153,
+   "price": 192.02,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "top 10 momentum"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "HPE",
+   "side": "buy",
+   "qty": 21.7098,
+   "price": 44.36,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "top 10 momentum"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "PSX",
+   "side": "buy",
+   "qty": 4.0984,
+   "price": 234.98,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "top 10 momentum"
   }
  ],
  "events": [
@@ -874,12 +1111,140 @@
    "price": 768.04,
    "source": "auto",
    "result": "filled buy 0.2999 @ 768.04 (top-up to full slot)"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "TGT",
+   "action": "sell",
+   "price": 162.37,
+   "source": "auto",
+   "result": "filled sell 6 @ 162.37 (rotated out)"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "INTC",
+   "action": "sell",
+   "price": 53.65,
+   "source": "auto",
+   "result": "filled sell 16 @ 53.65 (rotated out)"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "AMAT",
+   "action": "sell",
+   "price": 304.9,
+   "source": "auto",
+   "result": "filled sell 2.7092 @ 304.9 (rotated out)"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "CRWD",
+   "action": "sell",
+   "price": 235.13,
+   "source": "auto",
+   "result": "filled sell 4 @ 235.13 (rotated out)"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "LRCX",
+   "action": "sell",
+   "price": 184.87,
+   "source": "auto",
+   "result": "filled sell 4 @ 184.87 (rotated out)"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "PANW",
+   "action": "sell",
+   "price": 455.27,
+   "source": "auto",
+   "result": "filled sell 3 @ 455.27 (rotated out)"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "TXN",
+   "action": "sell",
+   "price": 273.26,
+   "source": "auto",
+   "result": "filled sell 3 @ 273.26 (rotated out)"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "FCX",
+   "action": "sell",
+   "price": 48.11,
+   "source": "auto",
+   "result": "filled sell 16 @ 48.11 (rotated out)"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "MRNA",
+   "action": "buy",
+   "price": 220.83,
+   "source": "auto",
+   "result": "filled buy 4.361 @ 220.83 (top 10 momentum)"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "DELL",
+   "action": "buy",
+   "price": 322.7,
+   "source": "auto",
+   "result": "filled buy 2.9843 @ 322.7 (top 10 momentum)"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "VLO",
+   "action": "buy",
+   "price": 333.48,
+   "source": "auto",
+   "result": "filled buy 2.8878 @ 333.48 (top 10 momentum)"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "MPC",
+   "action": "buy",
+   "price": 340.47,
+   "source": "auto",
+   "result": "filled buy 2.8285 @ 340.47 (top 10 momentum)"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "OKTA",
+   "action": "buy",
+   "price": 209.54,
+   "source": "auto",
+   "result": "filled buy 4.596 @ 209.54 (top 10 momentum)"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "BE",
+   "action": "buy",
+   "price": 192.02,
+   "source": "auto",
+   "result": "filled buy 5.0153 @ 192.02 (top 10 momentum)"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "HPE",
+   "action": "buy",
+   "price": 44.36,
+   "source": "auto",
+   "result": "filled buy 21.7098 @ 44.36 (top 10 momentum)"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "PSX",
+   "action": "buy",
+   "price": 234.98,
+   "source": "auto",
+   "result": "filled buy 4.0984 @ 234.98 (top 10 momentum)"
   }
  ],
  "day": {
-  "date": "2026-11-13",
-  "start_equity": 10000.0,
-  "trades": 21
+  "date": "2026-12-16",
+  "start_equity": 9630.4982605,
+  "trades": 16
  },
  "halted": false,
  "price_sources": {
@@ -911,13 +1276,94 @@
   "TGT",
   "TXN"
  ],
- "last_rebalance_date": "2026-11-13",
- "last_daily_run": "2026-12-09",
+ "last_rebalance_date": "2026-12-16",
+ "last_daily_run": "2026-12-16",
  "status": {
-  "note": "next decision after 15:30 ET on trading days",
-  "decisions": [],
-  "last_run": "2026-12-16T09:56:56+00:00",
+  "note": "16 action(s) at today's run \u00b7 next rebalance in 21 trading days",
+  "decisions": [
+   {
+    "ticker": "TGT",
+    "info": "162.37",
+    "decision": "CLOSED: rotated out"
+   },
+   {
+    "ticker": "INTC",
+    "info": "53.65",
+    "decision": "CLOSED: rotated out"
+   },
+   {
+    "ticker": "AMAT",
+    "info": "304.90",
+    "decision": "CLOSED: rotated out"
+   },
+   {
+    "ticker": "CRWD",
+    "info": "235.13",
+    "decision": "CLOSED: rotated out"
+   },
+   {
+    "ticker": "LRCX",
+    "info": "184.87",
+    "decision": "CLOSED: rotated out"
+   },
+   {
+    "ticker": "PANW",
+    "info": "455.27",
+    "decision": "CLOSED: rotated out"
+   },
+   {
+    "ticker": "TXN",
+    "info": "273.26",
+    "decision": "CLOSED: rotated out"
+   },
+   {
+    "ticker": "FCX",
+    "info": "48.11",
+    "decision": "CLOSED: rotated out"
+   },
+   {
+    "ticker": "MRNA",
+    "info": "220.83",
+    "decision": "BOUGHT: top 10 momentum"
+   },
+   {
+    "ticker": "DELL",
+    "info": "322.70",
+    "decision": "BOUGHT: top 10 momentum"
+   },
+   {
+    "ticker": "VLO",
+    "info": "333.48",
+    "decision": "BOUGHT: top 10 momentum"
+   },
+   {
+    "ticker": "MPC",
+    "info": "340.47",
+    "decision": "BOUGHT: top 10 momentum"
+   },
+   {
+    "ticker": "OKTA",
+    "info": "209.54",
+    "decision": "BOUGHT: top 10 momentum"
+   },
+   {
+    "ticker": "BE",
+    "info": "192.02",
+    "decision": "BOUGHT: top 10 momentum"
+   },
+   {
+    "ticker": "HPE",
+    "info": "44.36",
+    "decision": "BOUGHT: top 10 momentum"
+   },
+   {
+    "ticker": "PSX",
+    "info": "234.98",
+    "decision": "BOUGHT: top 10 momentum"
+   }
+  ],
+  "last_run": "2026-12-16T21:29:40+00:00",
   "market_open": false,
-  "last_daily": "2026-12-10T03:55:13+00:00"
+  "last_daily": "2026-12-16T21:30:11+00:00"
  }
 }

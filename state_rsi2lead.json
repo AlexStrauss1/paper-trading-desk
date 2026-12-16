@@ -1,5 +1,5 @@
 {
- "cash": 7235.405068199997,
+ "cash": 6500.897898199996,
  "positions": {
   "MPC": {
    "qty": 0.6603,
@@ -154,47 +154,89 @@
    "trail": null,
    "tp": null,
    "sl": null
+  },
+  "KO": {
+   "qty": 2.6287,
+   "avg_price": 93.14,
+   "opened": "2026-12-16T21:30:11+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "leader dip",
+   "entry_date": "2026-12-16",
+   "max_hold": 10,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": null
+  },
+  "MCK": {
+   "qty": 0.2362,
+   "avg_price": 1036.58,
+   "opened": "2026-12-16T21:30:11+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "leader dip",
+   "entry_date": "2026-12-16",
+   "max_hold": 10,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": null
+  },
+  "DIS": {
+   "qty": 1.9394,
+   "avg_price": 126.24,
+   "opened": "2026-12-16T21:30:11+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "leader dip",
+   "entry_date": "2026-12-16",
+   "max_hold": 10,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": null
   }
  },
  "last_prices": {
-  "MRNA": 218.63,
-  "TGT": 158.61,
+  "MRNA": 220.83,
+  "TGT": 162.37,
   "AMGN": 481.92,
-  "MSI": 542.11,
+  "MSI": 542.24,
   "VEEV": 273.62,
   "MAR": 425.82,
   "TMO": 689.42,
   "HLT": 364.32,
   "CSX": 50.08,
   "OKTA": 223.47,
-  "MPC": 335.3,
-  "PSX": 229.95,
-  "TRV": 372.69,
+  "MPC": 340.47,
+  "PSX": 234.98,
+  "TRV": 371.97,
   "VLO": 329.39,
   "ABBV": 289.55,
   "JNJ": 276.46,
   "BRK-B": 577.21,
-  "LLY": 1347.48,
+  "LLY": 1331.11,
   "MRK": 141.57,
   "KDP": 35.46,
   "V": 410.06,
   "CAH": 269.39,
-  "KO": 95.72,
-  "MCK": 1076.64,
+  "KO": 93.14,
+  "MCK": 1036.58,
   "PG": 170.08,
-  "MO": 73.63,
+  "MO": 74.72,
   "MA": 637.058,
   "CB": 375.37,
-  "GILD": 154.43,
+  "GILD": 155.24,
   "REGN": 942.75,
   "ADP": 310.79,
   "ALL": 270.39,
   "AAPL": 350.935,
   "PTC": 196.9,
-  "DIS": 132.94,
+  "DIS": 126.24,
   "CRWD": 257.23,
-  "COST": 1011.81,
-  "MRSH": 205.82
+  "COST": 1013.51,
+  "MRSH": 206.74
  },
  "trades": [
   {
@@ -1362,6 +1404,36 @@
    "broker": "sim",
    "source": "auto",
    "reason": "leader dip"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "KO",
+   "side": "buy",
+   "qty": 2.6287,
+   "price": 93.14,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "leader dip"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "MCK",
+   "side": "buy",
+   "qty": 0.2362,
+   "price": 1036.58,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "leader dip"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "DIS",
+   "side": "buy",
+   "qty": 1.9394,
+   "price": 126.24,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "leader dip"
   }
  ],
  "events": [
@@ -2220,15 +2292,39 @@
    "price": 213.17,
    "source": "auto",
    "result": "filled buy 1.1687 @ 213.17 (leader dip)"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "KO",
+   "action": "buy",
+   "price": 93.14,
+   "source": "auto",
+   "result": "filled buy 2.6287 @ 93.14 (leader dip)"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "MCK",
+   "action": "buy",
+   "price": 1036.58,
+   "source": "auto",
+   "result": "filled buy 0.2362 @ 1036.58 (leader dip)"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "DIS",
+   "action": "buy",
+   "price": 126.24,
+   "source": "auto",
+   "result": "filled buy 1.9394 @ 126.24 (leader dip)"
   }
  ],
  "day": {
-  "date": "2026-12-09",
-  "start_equity": 9965.345621199996,
-  "trades": 6
+  "date": "2026-12-16",
+  "start_equity": 9793.660126199997,
+  "trades": 3
  },
  "halted": false,
- "last_daily_run": "2026-12-09",
+ "last_daily_run": "2026-12-16",
  "price_sources": {
   "MRNA": "yahoo",
   "TGT": "yahoo",
@@ -2270,41 +2366,26 @@
   "MRSH": "yahoo"
  },
  "status": {
-  "note": "next decision after 15:30 ET on trading days",
+  "note": "3 action(s) at today's run",
   "decisions": [
    {
-    "ticker": "AMGN",
-    "info": "481.92",
-    "decision": "CLOSED: bounced"
-   },
-   {
-    "ticker": "MRNA",
-    "info": "250.36",
+    "ticker": "KO",
+    "info": "93.14",
     "decision": "BOUGHT: leader dip"
    },
    {
-    "ticker": "TGT",
-    "info": "171.77",
+    "ticker": "MCK",
+    "info": "1036.58",
     "decision": "BOUGHT: leader dip"
    },
    {
-    "ticker": "TRV",
-    "info": "406.16",
-    "decision": "BOUGHT: leader dip"
-   },
-   {
-    "ticker": "LLY",
-    "info": "1407.69",
-    "decision": "BOUGHT: leader dip"
-   },
-   {
-    "ticker": "MRSH",
-    "info": "213.17",
+    "ticker": "DIS",
+    "info": "126.24",
     "decision": "BOUGHT: leader dip"
    }
   ],
-  "last_run": "2026-12-16T09:56:56+00:00",
+  "last_run": "2026-12-16T21:29:40+00:00",
   "market_open": false,
-  "last_daily": "2026-12-10T03:55:13+00:00"
+  "last_daily": "2026-12-16T21:30:11+00:00"
  }
 }

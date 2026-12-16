@@ -1,20 +1,6 @@
 {
- "cash": 156.15193459999875,
+ "cash": 171.3706175999987,
  "positions": {
-  "MDT": {
-   "qty": 10.2451,
-   "avg_price": 96.05,
-   "opened": "2026-11-25T21:13:29+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "7-day low",
-   "entry_date": "2026-11-25",
-   "max_hold": 15,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": null
-  },
   "EBAY": {
    "qty": 8.7981,
    "avg_price": 113.33,
@@ -140,20 +126,34 @@
    "trail": null,
    "tp": null,
    "sl": null
+  },
+  "KO": {
+   "qty": 10.2258,
+   "avg_price": 93.14,
+   "opened": "2026-12-16T21:30:11+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "7-day low",
+   "entry_date": "2026-12-16",
+   "max_hold": 15,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": null
   }
  },
  "last_prices": {
   "PFE": 28.52,
   "MRNA": 227.38,
-  "MRK": 142.16,
+  "MRK": 134.27,
   "TMO": 695.62,
   "VEEV": 274.73,
   "ILMN": 212.99,
   "DE": 654.24,
-  "ACN": 240.44,
-  "VRTX": 539.385,
+  "ACN": 220.9,
+  "VRTX": 516.94,
   "DHR": 220.44,
-  "RCL": 296.17,
+  "RCL": 306.17,
   "GM": 81.58,
   "MMM": 177.98,
   "MSFT": 450.0,
@@ -166,28 +166,28 @@
   "OKTA": 174.54,
   "TGT": 159.5,
   "ABBV": 283.54,
-  "JNJ": 255.67,
+  "JNJ": 253.5,
   "MSI": 519.29,
   "AMGN": 435.64,
   "V": 401.81,
-  "HLT": 356.25,
-  "KDP": 32.3,
+  "HLT": 350.29,
+  "KDP": 32.33,
   "MA": 624.94,
   "CRWD": 208.33,
-  "EBAY": 100.27,
+  "EBAY": 101.2,
   "PTC": 196.12,
   "ABNB": 170.36,
-  "DAL": 79.44,
-  "LIN": 487.88,
-  "BNY": 132.85,
+  "DAL": 79.4,
+  "LIN": 487.91,
+  "BNY": 135.38,
   "NTAP": 157.65,
   "USB": 58.27,
   "AMD": 489.19,
-  "DIS": 116.96,
+  "DIS": 126.24,
   "HPE": 45.49,
   "BMY": 59.56,
   "EQIX": 1018.05,
-  "ICE": 181.1,
+  "ICE": 173.59,
   "BLK": 1134.03,
   "CI": 285.38,
   "URI": 1059.56,
@@ -195,7 +195,7 @@
   "MNST": 43.69,
   "JPM": 324.13,
   "AMT": 181.78,
-  "SHW": 354.73,
+  "SHW": 334.95,
   "UNH": 389.76,
   "SPGI": 438.98,
   "SHOP": 131.97,
@@ -205,19 +205,19 @@
   "TEL": 210.02,
   "WFC": 82.71,
   "PYPL": 56.81,
-  "GD": 355.65,
-  "HD": 348.43,
-  "WDAY": 170.55,
-  "ADSK": 216.88,
+  "GD": 358.98,
+  "HD": 328.54,
+  "WDAY": 160.31,
+  "ADSK": 216.81,
   "ABT": 102.11,
   "PLTR": 156.56,
   "PATH": 12.395,
-  "MPC": 335.3,
-  "TRV": 390.61,
+  "MPC": 340.47,
+  "TRV": 371.97,
   "PSX": 245.92,
   "VLO": 339.65,
   "BRK-B": 571.49,
-  "LLY": 1344.71,
+  "LLY": 1331.11,
   "MO": 73.95,
   "MRSH": 204.66,
   "TXN": 274.31,
@@ -226,46 +226,50 @@
   "CVX": 205.745,
   "SWKS": 76.05,
   "EOG": 145.185,
-  "MDT": 94.28,
+  "MDT": 94.45,
   "ADI": 377.44,
   "HUM": 380.0,
   "XOM": 156.79,
   "PM": 182.635,
   "PGR": 228.44,
   "HCA": 460.33,
-  "LMT": 564.32,
+  "LMT": 578.3,
   "ELV": 382.21,
   "AON": 332.96,
   "CAH": 272.33,
-  "KO": 95.82,
-  "MCK": 1051.625,
-  "MAR": 406.64,
-  "GILD": 154.43,
+  "KO": 93.14,
+  "MCK": 1036.58,
+  "MAR": 395.77,
+  "GILD": 155.24,
   "REGN": 920.69,
-  "AAPL": 354.05,
-  "CB": 372.12,
-  "CSX": 47.01,
+  "AAPL": 326.57,
+  "CB": 348.48,
+  "CSX": 46.82,
   "ADP": 301.19,
   "WELL": 240.25,
-  "CL": 96.88,
-  "UNP": 293.05,
-  "MDLZ": 67.01,
-  "WM": 242.12,
+  "CL": 94.25,
+  "UNP": 275.75,
+  "MDLZ": 62.59,
+  "WM": 234.32,
   "SBUX": 108.08,
   "HPQ": 27.82,
-  "CME": 303.9,
+  "CME": 307.04,
   "KR": 70.3,
-  "COR": 338.83,
-  "KMB": 105.25,
+  "COR": 349.42,
+  "KMB": 102.38,
   "XEL": 79.29,
   "UPS": 113.8,
   "AZO": 3251.885,
-  "ALL": 265.405,
+  "ALL": 244.88,
   "COST": 1091.71,
-  "WMT": 125.72,
+  "WMT": 119.43,
   "ORLY": 90.07,
   "LOW": 230.36,
-  "DUK": 129.78
+  "DUK": 123.92,
+  "CMCSA": 25.59,
+  "RTX": 196.61,
+  "CMG": 35.46,
+  "MCD": 279.0
  },
  "trades": [
   {
@@ -716,6 +720,28 @@
    "side": "buy",
    "qty": 1.9657,
    "price": 517.4,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "7-day low"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "MDT",
+   "side": "sell",
+   "qty": 10.2451,
+   "price": 94.45,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "7-day high",
+   "pnl": -16.39,
+   "pnl_pct": -1.67
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "KO",
+   "side": "buy",
+   "qty": 10.2258,
+   "price": 93.14,
    "broker": "sim",
    "source": "auto",
    "reason": "7-day low"
@@ -3577,15 +3603,295 @@
    "price": 332.96,
    "source": "auto",
    "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "MDT",
+   "action": "sell",
+   "price": 94.45,
+   "source": "auto",
+   "result": "filled sell 10.2451 @ 94.45 (7-day high)"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "KO",
+   "action": "buy",
+   "price": 93.14,
+   "source": "auto",
+   "result": "filled buy 10.2258 @ 93.14 (7-day low)"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "MCK",
+   "action": "buy",
+   "price": 1036.58,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "DIS",
+   "action": "buy",
+   "price": 126.24,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "TRV",
+   "action": "buy",
+   "price": 371.97,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "LLY",
+   "action": "buy",
+   "price": 1331.11,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "MAR",
+   "action": "buy",
+   "price": 395.77,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "HLT",
+   "action": "buy",
+   "price": 350.29,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "CME",
+   "action": "buy",
+   "price": 307.04,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "ICE",
+   "action": "buy",
+   "price": 173.59,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "MRK",
+   "action": "buy",
+   "price": 134.27,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "CL",
+   "action": "buy",
+   "price": 94.25,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "WM",
+   "action": "buy",
+   "price": 234.32,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "CB",
+   "action": "buy",
+   "price": 348.48,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "MDLZ",
+   "action": "buy",
+   "price": 62.59,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "AAPL",
+   "action": "buy",
+   "price": 326.57,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "LMT",
+   "action": "buy",
+   "price": 578.3,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "COR",
+   "action": "buy",
+   "price": 349.42,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "UNP",
+   "action": "buy",
+   "price": 275.75,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "DUK",
+   "action": "buy",
+   "price": 123.92,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "VRTX",
+   "action": "buy",
+   "price": 516.94,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "ALL",
+   "action": "buy",
+   "price": 244.88,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "RCL",
+   "action": "buy",
+   "price": 306.17,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "ACN",
+   "action": "buy",
+   "price": 220.9,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "CMCSA",
+   "action": "buy",
+   "price": 25.59,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "KMB",
+   "action": "buy",
+   "price": 102.38,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "WMT",
+   "action": "buy",
+   "price": 119.43,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "RTX",
+   "action": "buy",
+   "price": 196.61,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "SHW",
+   "action": "buy",
+   "price": 334.95,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "GD",
+   "action": "buy",
+   "price": 358.98,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "CMG",
+   "action": "buy",
+   "price": 35.46,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "DAL",
+   "action": "buy",
+   "price": 79.4,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "HD",
+   "action": "buy",
+   "price": 328.54,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "MCD",
+   "action": "buy",
+   "price": 279.0,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "WDAY",
+   "action": "buy",
+   "price": 160.31,
+   "source": "auto",
+   "result": "rejected: not enough cash"
   }
  ],
  "day": {
-  "date": "2026-12-09",
-  "start_equity": 10082.772119599998,
-  "trades": 0
+  "date": "2026-12-16",
+  "start_equity": 9524.373348599998,
+  "trades": 2
  },
  "halted": false,
- "last_daily_run": "2026-12-09",
+ "last_daily_run": "2026-12-16",
  "price_sources": {
   "PFE": "yahoo",
   "MRNA": "yahoo",
@@ -3614,16 +3920,26 @@
   "LIN": "yahoo"
  },
  "status": {
-  "note": "next decision after 15:30 ET on trading days",
+  "note": "3 action(s) at today's run",
   "decisions": [
    {
-    "ticker": "+10",
+    "ticker": "MDT",
+    "info": "94.45",
+    "decision": "CLOSED: 7-day high"
+   },
+   {
+    "ticker": "KO",
+    "info": "93.14",
+    "decision": "BOUGHT: 7-day low"
+   },
+   {
+    "ticker": "+33",
     "info": "",
-    "decision": "more signals, out of cash: BRK-B, CB, SBUX, UPS, DUK, UNP, XEL, PYPL\u2026"
+    "decision": "more signals, out of cash: MCK, DIS, TRV, LLY, MAR, HLT, CME, ICE\u2026"
    }
   ],
-  "last_run": "2026-12-16T09:56:56+00:00",
+  "last_run": "2026-12-16T21:29:40+00:00",
   "market_open": false,
-  "last_daily": "2026-12-10T03:55:13+00:00"
+  "last_daily": "2026-12-16T21:30:11+00:00"
  }
 }

@@ -1,5 +1,5 @@
 {
- "cash": 0.004107500000543496,
+ "cash": 651.0743555000005,
  "positions": {
   "ABBV": {
    "qty": 3.3849,
@@ -30,19 +30,6 @@
   "KO": {
    "qty": 10.0897,
    "avg_price": 99.11,
-   "opened": "2026-11-13T19:32:39+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "new 52w high",
-   "entry_date": "2026-11-13",
-   "max_hold": 60,
-   "meta": null,
-   "tp": null,
-   "sl": null
-  },
-  "JNJ": {
-   "qty": 3.4929,
-   "avg_price": 286.29,
    "opened": "2026-11-13T19:32:39+00:00",
    "side": "long",
    "source": "auto",
@@ -173,22 +160,36 @@
    "trail": null,
    "tp": null,
    "sl": null
+  },
+  "AMT": {
+   "qty": 1.1982,
+   "avg_price": 195.61,
+   "opened": "2026-12-16T21:30:11+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "new 52w high",
+   "entry_date": "2026-12-16",
+   "max_hold": 60,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": null
   }
  },
  "last_prices": {
-  "ABBV": 280.53,
-  "LLY": 1347.48,
-  "KO": 93.33,
-  "JNJ": 255.67,
-  "MO": 73.63,
-  "AAPL": 327.68,
-  "PG": 171.84,
-  "CL": 94.74,
-  "COST": 1011.81,
-  "CAH": 263.89,
+  "ABBV": 284.5,
+  "LLY": 1331.11,
+  "KO": 93.14,
+  "JNJ": 253.5,
+  "MO": 74.72,
+  "AAPL": 326.57,
+  "PG": 172.78,
+  "CL": 94.25,
+  "COST": 1013.51,
+  "CAH": 264.09,
   "HUM": 385.55,
-  "MCK": 1043.31,
-  "BRK-B": 554.25,
+  "MCK": 1036.58,
+  "BRK-B": 558.17,
   "CB": 381.39,
   "ADP": 321.89,
   "WM": 247.22,
@@ -196,7 +197,7 @@
   "ELV": 446.47,
   "DUK": 132.17,
   "CME": 319.37,
-  "DIS": 129.72,
+  "DIS": 126.24,
   "TGT": 178.7,
   "GILD": 178.29,
   "REGN": 1060.48,
@@ -214,7 +215,8 @@
   "MA": 677.43,
   "V": 439.72,
   "MAR": 432.09,
-  "ICE": 184.09
+  "ICE": 184.09,
+  "AMT": 195.61
  },
  "trades": [
   {
@@ -365,6 +367,28 @@
    "side": "buy",
    "qty": 1.7105,
    "price": 122.37,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "new 52w high"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "JNJ",
+   "side": "sell",
+   "qty": 3.4929,
+   "price": 253.5,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "trailing stop",
+   "pnl": -114.53,
+   "pnl_pct": -11.45
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "AMT",
+   "side": "buy",
+   "qty": 1.1982,
+   "price": 195.61,
    "broker": "sim",
    "source": "auto",
    "reason": "new 52w high"
@@ -986,15 +1010,31 @@
    "price": 184.09,
    "source": "auto",
    "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "JNJ",
+   "action": "sell",
+   "price": 253.5,
+   "source": "auto",
+   "result": "filled sell 3.4929 @ 253.5 (trailing stop)"
+  },
+  {
+   "time": "2026-12-16T21:30:11+00:00",
+   "ticker": "AMT",
+   "action": "buy",
+   "price": 195.61,
+   "source": "auto",
+   "result": "filled buy 1.1982 @ 195.61 (new 52w high)"
   }
  ],
  "day": {
-  "date": "2026-12-09",
-  "start_equity": 9812.997703500001,
-  "trades": 0
+  "date": "2026-12-16",
+  "start_equity": 9375.3384145,
+  "trades": 2
  },
  "halted": false,
- "last_daily_run": "2026-12-09",
+ "last_daily_run": "2026-12-16",
  "price_sources": {
   "ABBV": "yahoo",
   "LLY": "yahoo",
@@ -1012,16 +1052,21 @@
   "DIS": "yahoo"
  },
  "status": {
-  "note": "next decision after 15:30 ET on trading days",
+  "note": "2 action(s) at today's run",
   "decisions": [
    {
-    "ticker": "+3",
-    "info": "",
-    "decision": "more signals, out of cash: V, ADP, ICE"
+    "ticker": "JNJ",
+    "info": "253.50",
+    "decision": "CLOSED: trailing stop"
+   },
+   {
+    "ticker": "AMT",
+    "info": "195.61",
+    "decision": "BOUGHT: new 52w high"
    }
   ],
-  "last_run": "2026-12-16T09:56:56+00:00",
+  "last_run": "2026-12-16T21:29:40+00:00",
   "market_open": false,
-  "last_daily": "2026-12-10T03:55:13+00:00"
+  "last_daily": "2026-12-16T21:30:11+00:00"
  }
 }
