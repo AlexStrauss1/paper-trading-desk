@@ -199,44 +199,44 @@
   }
  },
  "last_prices": {
-  "MRNA": 220.83,
-  "TGT": 162.37,
+  "MRNA": 268.25,
+  "TGT": 162.025,
   "AMGN": 481.92,
-  "MSI": 542.24,
+  "MSI": 550.415,
   "VEEV": 273.62,
   "MAR": 425.82,
   "TMO": 689.42,
   "HLT": 364.32,
   "CSX": 50.08,
   "OKTA": 223.47,
-  "MPC": 340.47,
-  "PSX": 234.98,
-  "TRV": 371.97,
+  "MPC": 351.675,
+  "PSX": 240.61,
+  "TRV": 375.11,
   "VLO": 329.39,
   "ABBV": 289.55,
   "JNJ": 276.46,
   "BRK-B": 577.21,
-  "LLY": 1331.11,
+  "LLY": 1324.345,
   "MRK": 141.57,
   "KDP": 35.46,
   "V": 410.06,
   "CAH": 269.39,
-  "KO": 93.14,
-  "MCK": 1036.58,
+  "KO": 92.795,
+  "MCK": 1024.325,
   "PG": 170.08,
-  "MO": 74.72,
+  "MO": 75.37,
   "MA": 637.058,
   "CB": 375.37,
-  "GILD": 155.24,
+  "GILD": 154.33,
   "REGN": 942.75,
   "ADP": 310.79,
   "ALL": 270.39,
   "AAPL": 350.935,
   "PTC": 196.9,
-  "DIS": 126.24,
+  "DIS": 126.32,
   "CRWD": 257.23,
-  "COST": 1013.51,
-  "MRSH": 206.74
+  "COST": 1017.54,
+  "MRSH": 205.54
  },
  "trades": [
   {
@@ -2366,7 +2366,7 @@
   "MRSH": "yahoo"
  },
  "status": {
-  "note": "3 action(s) at today's run",
+  "note": "next decision after 15:30 ET on trading days",
   "decisions": [
    {
     "ticker": "KO",
@@ -2384,8 +2384,8 @@
     "decision": "BOUGHT: leader dip"
    }
   ],
-  "last_run": "2026-12-17T02:45:05+00:00",
-  "market_open": false,
+  "last_run": "2026-12-17T18:12:10+00:00",
+  "market_open": true,
   "last_daily": "2026-12-16T21:30:11+00:00"
  }
 }

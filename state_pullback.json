@@ -81,11 +81,11 @@
   "TMO": 705.92,
   "HLT": 362.3,
   "MAR": 406.64,
-  "KO": 93.14,
-  "AMGN": 466.91,
-  "TGT": 162.37,
-  "V": 418.96,
-  "MCK": 1036.58,
+  "KO": 92.795,
+  "AMGN": 471.76,
+  "TGT": 162.025,
+  "V": 422.57,
+  "MCK": 1024.325,
   "CAH": 264.09
  },
  "trades": [
@@ -501,7 +501,7 @@
   "MCK": "yahoo"
  },
  "status": {
-  "note": "6 action(s) at today's run",
+  "note": "next decision after 15:30 ET on trading days",
   "decisions": [
    {
     "ticker": "JNJ",
@@ -534,8 +534,8 @@
     "decision": "more signals, out of cash: CAH"
    }
   ],
-  "last_run": "2026-12-17T02:45:05+00:00",
-  "market_open": false,
+  "last_run": "2026-12-17T18:12:10+00:00",
+  "market_open": true,
   "last_daily": "2026-12-16T21:30:11+00:00"
  }
 }

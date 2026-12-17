@@ -177,19 +177,19 @@
   }
  },
  "last_prices": {
-  "ABBV": 284.5,
-  "LLY": 1331.11,
-  "KO": 93.14,
+  "ABBV": 283.695,
+  "LLY": 1324.345,
+  "KO": 92.795,
   "JNJ": 253.5,
-  "MO": 74.72,
-  "AAPL": 326.57,
-  "PG": 172.78,
-  "CL": 94.25,
-  "COST": 1013.51,
-  "CAH": 264.09,
+  "MO": 75.37,
+  "AAPL": 329.77,
+  "PG": 171.755,
+  "CL": 94.11,
+  "COST": 1017.54,
+  "CAH": 264.47,
   "HUM": 385.55,
-  "MCK": 1036.58,
-  "BRK-B": 558.17,
+  "MCK": 1024.325,
+  "BRK-B": 563.51,
   "CB": 381.39,
   "ADP": 321.89,
   "WM": 247.22,
@@ -197,7 +197,7 @@
   "ELV": 446.47,
   "DUK": 132.17,
   "CME": 319.37,
-  "DIS": 126.24,
+  "DIS": 126.32,
   "TGT": 178.7,
   "GILD": 178.29,
   "REGN": 1060.48,
@@ -216,7 +216,7 @@
   "V": 439.72,
   "MAR": 432.09,
   "ICE": 184.09,
-  "AMT": 195.61
+  "AMT": 195.23
  },
  "trades": [
   {
@@ -1053,7 +1053,7 @@
   "AMT": "yahoo"
  },
  "status": {
-  "note": "2 action(s) at today's run",
+  "note": "next decision after 15:30 ET on trading days",
   "decisions": [
    {
     "ticker": "JNJ",
@@ -1066,8 +1066,8 @@
     "decision": "BOUGHT: new 52w high"
    }
   ],
-  "last_run": "2026-12-17T02:45:05+00:00",
-  "market_open": false,
+  "last_run": "2026-12-17T18:12:10+00:00",
+  "market_open": true,
   "last_daily": "2026-12-16T21:30:11+00:00"
  }
 }

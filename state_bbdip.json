@@ -243,31 +243,31 @@
   "CI": 269.22,
   "SWKS": 86.66,
   "PM": 190.62,
-  "MSFT": 422.29,
+  "MSFT": 441.125,
   "AMT": 187.78,
   "DE": 658.96,
   "BNY": 149.66,
   "PYPL": 59.14,
-  "UNP": 275.75,
+  "UNP": 277.325,
   "CSX": 51.16,
   "BLK": 1134.03,
   "AMGN": 473.935,
   "EBAY": 104.835,
   "TMO": 694.51,
-  "DUK": 123.92,
-  "CL": 94.25,
-  "MAR": 395.77,
-  "MDLZ": 62.59,
-  "HLT": 350.29,
-  "WM": 234.32,
-  "ALL": 244.88,
-  "COST": 1013.51,
-  "AAPL": 326.57,
-  "CB": 348.48,
-  "GILD": 155.24,
-  "WMT": 119.43,
-  "JNJ": 253.5,
-  "MCK": 1036.58
+  "DUK": 124.63,
+  "CL": 94.11,
+  "MAR": 396.305,
+  "MDLZ": 62.475,
+  "HLT": 350.18,
+  "WM": 235.33,
+  "ALL": 252.02,
+  "COST": 1017.54,
+  "AAPL": 329.77,
+  "CB": 350.87,
+  "GILD": 154.33,
+  "WMT": 119.525,
+  "JNJ": 252.18,
+  "MCK": 1024.325
  },
  "trades": [
   {
@@ -1633,7 +1633,7 @@
  "halted": false,
  "last_daily_run": "2026-12-16",
  "status": {
-  "note": "15 action(s) at today's run",
+  "note": "next decision after 15:30 ET on trading days",
   "decisions": [
    {
     "ticker": "DUK",
@@ -1711,8 +1711,8 @@
     "decision": "BOUGHT: below lower band"
    }
   ],
-  "last_run": "2026-12-17T02:45:05+00:00",
-  "market_open": false,
+  "last_run": "2026-12-17T18:12:10+00:00",
+  "market_open": true,
   "last_daily": "2026-12-16T21:30:13+00:00"
  },
  "price_sources": {

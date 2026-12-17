@@ -133,16 +133,16 @@
   }
  },
  "last_prices": {
-  "TMO": 698.45,
-  "ACN": 220.9,
-  "LLY": 1331.11,
-  "AMGN": 466.91,
-  "ABBV": 284.5,
-  "ABNB": 182.21,
-  "MDT": 94.45,
-  "TGT": 162.37,
-  "PYPL": 53.67,
-  "MRK": 134.27,
+  "TMO": 704.02,
+  "ACN": 214.13,
+  "LLY": 1324.345,
+  "AMGN": 471.76,
+  "ABBV": 283.695,
+  "ABNB": 182.535,
+  "MDT": 94.19,
+  "TGT": 162.025,
+  "PYPL": 54.131,
+  "MRK": 137.985,
   "MA": 642.64,
   "GILD": 171.57,
   "V": 418.96,
@@ -4383,7 +4383,7 @@
   "MRK": "yahoo"
  },
  "status": {
-  "note": "1 action(s) at today's run",
+  "note": "next decision after 15:30 ET on trading days",
   "decisions": [
    {
     "ticker": "+39",
@@ -4391,8 +4391,8 @@
     "decision": "more signals, out of cash: OKTA, REGN, PTC, P, PANW, SHOP, ADP, PLTR\u2026"
    }
   ],
-  "last_run": "2026-12-17T02:45:05+00:00",
-  "market_open": false,
+  "last_run": "2026-12-17T18:12:10+00:00",
+  "market_open": true,
   "last_daily": "2026-12-16T21:30:11+00:00"
  }
 }

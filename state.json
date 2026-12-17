@@ -137,23 +137,23 @@
   "COP": 142.215,
   "NVDA": 150.0,
   "ABBV": 295.46,
-  "MU": 801.79,
+  "MU": 836.38,
   "INTC": 53.65,
-  "AMD": 454.45,
+  "AMD": 499.335,
   "AMAT": 304.9,
   "CRWD": 235.13,
   "LRCX": 184.87,
   "PANW": 455.27,
   "TXN": 273.26,
   "FCX": 48.11,
-  "MRNA": 220.83,
-  "DELL": 322.7,
-  "VLO": 333.48,
-  "MPC": 340.47,
-  "OKTA": 209.54,
-  "BE": 192.02,
-  "HPE": 44.36,
-  "PSX": 234.98
+  "MRNA": 268.25,
+  "DELL": 348.5,
+  "VLO": 346.487,
+  "MPC": 351.675,
+  "OKTA": 213.98,
+  "BE": 212.765,
+  "HPE": 47.09,
+  "PSX": 240.61
  },
  "trades": [
   {
@@ -1287,7 +1287,7 @@
  "last_rebalance_date": "2026-12-16",
  "last_daily_run": "2026-12-16",
  "status": {
-  "note": "16 action(s) at today's run \u00b7 next rebalance in 21 trading days",
+  "note": "next decision after 15:30 ET on trading days",
   "decisions": [
    {
     "ticker": "TGT",
@@ -1370,8 +1370,8 @@
     "decision": "BOUGHT: top 10 momentum"
    }
   ],
-  "last_run": "2026-12-17T02:45:05+00:00",
-  "market_open": false,
+  "last_run": "2026-12-17T18:12:10+00:00",
+  "market_open": true,
   "last_daily": "2026-12-16T21:30:11+00:00"
  }
 }

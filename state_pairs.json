@@ -89,13 +89,13 @@
  },
  "last_prices": {
   "NVDA": 123.28,
-  "HD": 328.54,
-  "XOM": 146.9,
-  "FDX": 292.2,
+  "HD": 328.5,
+  "XOM": 149.87,
+  "FDX": 300.81,
   "JPM": 290.2,
-  "CL": 94.25,
+  "CL": 94.11,
   "WMT": 125.72,
-  "GOOGL": 266.0
+  "GOOGL": 278.175
  },
  "trades": [
   {
@@ -392,7 +392,7 @@
   "GOOGL": "yahoo"
  },
  "status": {
-  "note": "2 action(s) at today's run",
+  "note": "next decision after 15:30 ET on trading days",
   "decisions": [
    {
     "ticker": "GOOGL",
@@ -405,8 +405,8 @@
     "decision": "more signals, out of cash: NVDA"
    }
   ],
-  "last_run": "2026-12-17T02:45:05+00:00",
-  "market_open": false,
+  "last_run": "2026-12-17T18:12:10+00:00",
+  "market_open": true,
   "last_daily": "2026-12-16T21:30:13+00:00"
  }
 }
