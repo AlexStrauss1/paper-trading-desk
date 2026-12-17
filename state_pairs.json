@@ -89,13 +89,13 @@
  },
  "last_prices": {
   "NVDA": 123.28,
-  "HD": 328.5,
-  "XOM": 149.87,
-  "FDX": 300.81,
+  "HD": 328.185,
+  "XOM": 149.97,
+  "FDX": 300.54,
   "JPM": 290.2,
-  "CL": 94.11,
+  "CL": 94.1,
   "WMT": 125.72,
-  "GOOGL": 278.175
+  "GOOGL": 278.495
  },
  "trades": [
   {
@@ -405,7 +405,7 @@
     "decision": "more signals, out of cash: NVDA"
    }
   ],
-  "last_run": "2026-12-17T18:12:10+00:00",
+  "last_run": "2026-12-17T18:17:27+00:00",
   "market_open": true,
   "last_daily": "2026-12-16T21:30:13+00:00"
  }
