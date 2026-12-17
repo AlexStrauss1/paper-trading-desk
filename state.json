@@ -137,23 +137,23 @@
   "COP": 142.215,
   "NVDA": 150.0,
   "ABBV": 295.46,
-  "MU": 836.841,
+  "MU": 859.81,
   "INTC": 53.65,
-  "AMD": 499.765,
+  "AMD": 507.18,
   "AMAT": 304.9,
   "CRWD": 235.13,
   "LRCX": 184.87,
   "PANW": 455.27,
   "TXN": 273.26,
   "FCX": 48.11,
-  "MRNA": 268.41,
-  "DELL": 348.805,
-  "VLO": 346.66,
-  "MPC": 351.68,
-  "OKTA": 213.61,
-  "BE": 213.245,
-  "HPE": 47.05,
-  "PSX": 240.78
+  "MRNA": 242.05,
+  "DELL": 349.76,
+  "VLO": 347.49,
+  "MPC": 353.0,
+  "OKTA": 212.77,
+  "BE": 212.21,
+  "HPE": 47.15,
+  "PSX": 241.44
  },
  "trades": [
   {
@@ -1285,93 +1285,12 @@
   "TXN"
  ],
  "last_rebalance_date": "2026-12-16",
- "last_daily_run": "2026-12-16",
+ "last_daily_run": "2026-12-17",
  "status": {
-  "note": "next decision after 15:30 ET on trading days",
-  "decisions": [
-   {
-    "ticker": "TGT",
-    "info": "162.37",
-    "decision": "CLOSED: rotated out"
-   },
-   {
-    "ticker": "INTC",
-    "info": "53.65",
-    "decision": "CLOSED: rotated out"
-   },
-   {
-    "ticker": "AMAT",
-    "info": "304.90",
-    "decision": "CLOSED: rotated out"
-   },
-   {
-    "ticker": "CRWD",
-    "info": "235.13",
-    "decision": "CLOSED: rotated out"
-   },
-   {
-    "ticker": "LRCX",
-    "info": "184.87",
-    "decision": "CLOSED: rotated out"
-   },
-   {
-    "ticker": "PANW",
-    "info": "455.27",
-    "decision": "CLOSED: rotated out"
-   },
-   {
-    "ticker": "TXN",
-    "info": "273.26",
-    "decision": "CLOSED: rotated out"
-   },
-   {
-    "ticker": "FCX",
-    "info": "48.11",
-    "decision": "CLOSED: rotated out"
-   },
-   {
-    "ticker": "MRNA",
-    "info": "220.83",
-    "decision": "BOUGHT: top 10 momentum"
-   },
-   {
-    "ticker": "DELL",
-    "info": "322.70",
-    "decision": "BOUGHT: top 10 momentum"
-   },
-   {
-    "ticker": "VLO",
-    "info": "333.48",
-    "decision": "BOUGHT: top 10 momentum"
-   },
-   {
-    "ticker": "MPC",
-    "info": "340.47",
-    "decision": "BOUGHT: top 10 momentum"
-   },
-   {
-    "ticker": "OKTA",
-    "info": "209.54",
-    "decision": "BOUGHT: top 10 momentum"
-   },
-   {
-    "ticker": "BE",
-    "info": "192.02",
-    "decision": "BOUGHT: top 10 momentum"
-   },
-   {
-    "ticker": "HPE",
-    "info": "44.36",
-    "decision": "BOUGHT: top 10 momentum"
-   },
-   {
-    "ticker": "PSX",
-    "info": "234.98",
-    "decision": "BOUGHT: top 10 momentum"
-   }
-  ],
-  "last_run": "2026-12-17T18:17:27+00:00",
-  "market_open": true,
-  "last_daily": "2026-12-16T21:30:11+00:00"
+  "note": "no signals today \u00b7 next rebalance in 20 trading days",
+  "decisions": [],
+  "last_run": "2026-12-17T22:10:51+00:00",
+  "market_open": false,
+  "last_daily": "2026-12-17T22:11:16+00:00"
  }
 }
