@@ -1,5 +1,5 @@
 {
- "cash": 8761.171253999999,
+ "cash": 6805.746646,
  "positions": {
   "WELL": {
    "qty": 4.0082,
@@ -14,17 +14,47 @@
    "trail": null,
    "tp": null,
    "sl": 230.68
+  },
+  "CCL": {
+   "qty": 31.2868,
+   "avg_price": 31.25,
+   "opened": "2026-12-18T21:49:33+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "squeeze breakout",
+   "entry_date": "2026-12-18",
+   "max_hold": 20,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": 28.75
+  },
+  "T": {
+   "qty": 41.3934,
+   "avg_price": 23.62,
+   "opened": "2026-12-18T21:49:33+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "squeeze breakout",
+   "entry_date": "2026-12-18",
+   "max_hold": 20,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": 21.73
   }
  },
  "last_prices": {
   "PCG": 14.43,
   "ABBV": 291.1,
   "SO": 90.74,
-  "WELL": 256.595,
+  "WELL": 253.47,
   "RTX": 196.61,
   "XEL": 80.91,
   "CMCSA": 25.59,
-  "CMG": 37.245
+  "CMG": 37.245,
+  "CCL": 31.25,
+  "T": 23.62
  },
  "trades": [
   {
@@ -190,6 +220,26 @@
    "reason": "held 20 trading days",
    "pnl": 53.67,
    "pnl_pct": 5.37
+  },
+  {
+   "time": "2026-12-18T21:49:33+00:00",
+   "ticker": "CCL",
+   "side": "buy",
+   "qty": 31.2868,
+   "price": 31.25,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "squeeze breakout"
+  },
+  {
+   "time": "2026-12-18T21:49:33+00:00",
+   "ticker": "T",
+   "side": "buy",
+   "qty": 41.3934,
+   "price": 23.62,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "squeeze breakout"
   }
  ],
  "events": [
@@ -312,21 +362,48 @@
    "price": 14.43,
    "source": "auto",
    "result": "filled sell 73.0193 @ 14.43 (held 20 trading days)"
+  },
+  {
+   "time": "2026-12-18T21:49:33+00:00",
+   "ticker": "CCL",
+   "action": "buy",
+   "price": 31.25,
+   "source": "auto",
+   "result": "filled buy 31.2868 @ 31.25 (squeeze breakout)"
+  },
+  {
+   "time": "2026-12-18T21:49:33+00:00",
+   "ticker": "T",
+   "action": "buy",
+   "price": 23.62,
+   "source": "auto",
+   "result": "filled buy 41.3934 @ 23.62 (squeeze breakout)"
   }
  ],
  "day": {
-  "date": "2026-12-16",
-  "start_equity": 9775.887166,
-  "trades": 4
+  "date": "2026-12-18",
+  "start_equity": 9777.129707999999,
+  "trades": 2
  },
  "halted": false,
- "last_daily_run": "2026-12-17",
+ "last_daily_run": "2026-12-18",
  "status": {
-  "note": "next decision after 15:30 ET on trading days",
-  "decisions": [],
-  "last_run": "2026-12-18T18:01:44+00:00",
-  "market_open": true,
-  "last_daily": "2026-12-17T22:11:16+00:00"
+  "note": "2 action(s) at today's run",
+  "decisions": [
+   {
+    "ticker": "CCL",
+    "info": "31.25",
+    "decision": "BOUGHT: squeeze breakout"
+   },
+   {
+    "ticker": "T",
+    "info": "23.62",
+    "decision": "BOUGHT: squeeze breakout"
+   }
+  ],
+  "last_run": "2026-12-18T21:49:04+00:00",
+  "market_open": false,
+  "last_daily": "2026-12-18T21:49:33+00:00"
  },
  "price_sources": {
   "PCG": "yahoo",

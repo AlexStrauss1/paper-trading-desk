@@ -81,12 +81,13 @@
   "TMO": 705.92,
   "HLT": 362.3,
   "MAR": 406.64,
-  "KO": 93.525,
-  "AMGN": 475.11,
-  "TGT": 167.28,
-  "V": 429.77,
-  "MCK": 1061.71,
-  "CAH": 264.35
+  "KO": 93.38,
+  "AMGN": 475.54,
+  "TGT": 166.83,
+  "V": 428.21,
+  "MCK": 1058.97,
+  "CAH": 264.35,
+  "PTC": 195.9
  },
  "trades": [
   {
@@ -486,15 +487,23 @@
    "price": 264.35,
    "source": "auto",
    "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-18T21:49:33+00:00",
+   "ticker": "PTC",
+   "action": "buy",
+   "price": 195.9,
+   "source": "auto",
+   "result": "rejected: not enough cash"
   }
  ],
  "day": {
-  "date": "2026-12-17",
-  "start_equity": 10098.1471201,
+  "date": "2026-12-18",
+  "start_equity": 10247.739997100001,
   "trades": 0
  },
  "halted": false,
- "last_daily_run": "2026-12-17",
+ "last_daily_run": "2026-12-18",
  "price_sources": {
   "MRNA": "yahoo",
   "VEEV": "yahoo",
@@ -509,16 +518,16 @@
   "MCK": "yahoo"
  },
  "status": {
-  "note": "next decision after 15:30 ET on trading days",
+  "note": "1 action(s) at today's run",
   "decisions": [
    {
     "ticker": "+1",
     "info": "",
-    "decision": "more signals, out of cash: CAH"
+    "decision": "more signals, out of cash: PTC"
    }
   ],
-  "last_run": "2026-12-18T18:01:44+00:00",
-  "market_open": true,
-  "last_daily": "2026-12-17T22:11:16+00:00"
+  "last_run": "2026-12-18T21:49:03+00:00",
+  "market_open": false,
+  "last_daily": "2026-12-18T21:49:33+00:00"
  }
 }

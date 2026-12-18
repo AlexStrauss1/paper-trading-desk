@@ -1,34 +1,6 @@
 {
- "cash": 7927.117499199995,
+ "cash": 9381.419276199995,
  "positions": {
-  "GILD": {
-   "qty": 1.4505,
-   "avg_price": 171.72,
-   "opened": "2026-12-08T23:54:13+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "leader dip",
-   "entry_date": "2026-12-08",
-   "max_hold": 10,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": null
-  },
-  "COST": {
-   "qty": 0.2293,
-   "avg_price": 1085.86,
-   "opened": "2026-12-08T23:54:13+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "leader dip",
-   "entry_date": "2026-12-08",
-   "max_hold": 10,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": null
-  },
   "LLY": {
    "qty": 0.1769,
    "avg_price": 1407.69,
@@ -37,62 +9,6 @@
    "source": "auto",
    "reason": "leader dip",
    "entry_date": "2026-12-09",
-   "max_hold": 10,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": null
-  },
-  "MRSH": {
-   "qty": 1.1687,
-   "avg_price": 213.17,
-   "opened": "2026-12-10T03:55:13+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "leader dip",
-   "entry_date": "2026-12-09",
-   "max_hold": 10,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": null
-  },
-  "KO": {
-   "qty": 2.6287,
-   "avg_price": 93.14,
-   "opened": "2026-12-16T21:30:11+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "leader dip",
-   "entry_date": "2026-12-16",
-   "max_hold": 10,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": null
-  },
-  "MCK": {
-   "qty": 0.2362,
-   "avg_price": 1036.58,
-   "opened": "2026-12-16T21:30:11+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "leader dip",
-   "entry_date": "2026-12-16",
-   "max_hold": 10,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": null
-  },
-  "DIS": {
-   "qty": 1.9394,
-   "avg_price": 126.24,
-   "opened": "2026-12-16T21:30:11+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "leader dip",
-   "entry_date": "2026-12-16",
    "max_hold": 10,
    "meta": null,
    "trail": null,
@@ -132,28 +48,28 @@
   "ABBV": 289.55,
   "JNJ": 276.46,
   "BRK-B": 577.21,
-  "LLY": 1311.65,
+  "LLY": 1315.0,
   "MRK": 141.57,
   "KDP": 35.46,
   "V": 410.06,
   "CAH": 269.39,
-  "KO": 93.525,
-  "MCK": 1061.71,
+  "KO": 93.38,
+  "MCK": 1058.97,
   "PG": 170.08,
   "MO": 75.76,
   "MA": 637.058,
   "CB": 375.37,
-  "GILD": 155.875,
+  "GILD": 156.56,
   "REGN": 942.75,
   "ADP": 310.79,
   "ALL": 270.39,
   "AAPL": 350.935,
   "PTC": 196.9,
-  "DIS": 129.3,
+  "DIS": 129.12,
   "CRWD": 257.23,
-  "COST": 1037.985,
-  "MRSH": 208.5,
-  "SHOP": 167.06
+  "COST": 1041.02,
+  "MRSH": 207.49,
+  "SHOP": 165.71
  },
  "trades": [
   {
@@ -1445,6 +1361,78 @@
    "broker": "sim",
    "source": "auto",
    "reason": "leader dip"
+  },
+  {
+   "time": "2026-12-18T21:49:33+00:00",
+   "ticker": "GILD",
+   "side": "sell",
+   "qty": 1.4505,
+   "price": 156.56,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "bounced",
+   "pnl": -21.99,
+   "pnl_pct": -8.83
+  },
+  {
+   "time": "2026-12-18T21:49:33+00:00",
+   "ticker": "COST",
+   "side": "sell",
+   "qty": 0.2293,
+   "price": 1041.02,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "bounced",
+   "pnl": -10.28,
+   "pnl_pct": -4.13
+  },
+  {
+   "time": "2026-12-18T21:49:33+00:00",
+   "ticker": "MRSH",
+   "side": "sell",
+   "qty": 1.1687,
+   "price": 207.49,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "bounced",
+   "pnl": -6.64,
+   "pnl_pct": -2.66
+  },
+  {
+   "time": "2026-12-18T21:49:33+00:00",
+   "ticker": "KO",
+   "side": "sell",
+   "qty": 2.6287,
+   "price": 93.38,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "bounced",
+   "pnl": 0.63,
+   "pnl_pct": 0.26
+  },
+  {
+   "time": "2026-12-18T21:49:33+00:00",
+   "ticker": "MCK",
+   "side": "sell",
+   "qty": 0.2362,
+   "price": 1058.97,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "bounced",
+   "pnl": 5.29,
+   "pnl_pct": 2.16
+  },
+  {
+   "time": "2026-12-18T21:49:33+00:00",
+   "ticker": "DIS",
+   "side": "sell",
+   "qty": 1.9394,
+   "price": 129.12,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "bounced",
+   "pnl": 5.59,
+   "pnl_pct": 2.28
   }
  ],
  "events": [
@@ -2391,15 +2379,63 @@
    "price": 166.63,
    "source": "auto",
    "result": "filled buy 1.476 @ 166.63 (leader dip)"
+  },
+  {
+   "time": "2026-12-18T21:49:33+00:00",
+   "ticker": "GILD",
+   "action": "sell",
+   "price": 156.56,
+   "source": "auto",
+   "result": "filled sell 1.4505 @ 156.56 (bounced)"
+  },
+  {
+   "time": "2026-12-18T21:49:33+00:00",
+   "ticker": "COST",
+   "action": "sell",
+   "price": 1041.02,
+   "source": "auto",
+   "result": "filled sell 0.2293 @ 1041.02 (bounced)"
+  },
+  {
+   "time": "2026-12-18T21:49:33+00:00",
+   "ticker": "MRSH",
+   "action": "sell",
+   "price": 207.49,
+   "source": "auto",
+   "result": "filled sell 1.1687 @ 207.49 (bounced)"
+  },
+  {
+   "time": "2026-12-18T21:49:33+00:00",
+   "ticker": "KO",
+   "action": "sell",
+   "price": 93.38,
+   "source": "auto",
+   "result": "filled sell 2.6287 @ 93.38 (bounced)"
+  },
+  {
+   "time": "2026-12-18T21:49:33+00:00",
+   "ticker": "MCK",
+   "action": "sell",
+   "price": 1058.97,
+   "source": "auto",
+   "result": "filled sell 0.2362 @ 1058.97 (bounced)"
+  },
+  {
+   "time": "2026-12-18T21:49:33+00:00",
+   "ticker": "DIS",
+   "action": "sell",
+   "price": 129.12,
+   "source": "auto",
+   "result": "filled sell 1.9394 @ 129.12 (bounced)"
   }
  ],
  "day": {
-  "date": "2026-12-17",
-  "start_equity": 9838.300793199996,
-  "trades": 8
+  "date": "2026-12-18",
+  "start_equity": 9858.630736199995,
+  "trades": 6
  },
  "halted": false,
- "last_daily_run": "2026-12-17",
+ "last_daily_run": "2026-12-18",
  "price_sources": {
   "MRNA": "yahoo",
   "TGT": "yahoo",
@@ -2442,51 +2478,41 @@
   "SHOP": "yahoo"
  },
  "status": {
-  "note": "next decision after 15:30 ET on trading days",
+  "note": "6 action(s) at today's run",
   "decisions": [
    {
-    "ticker": "MPC",
-    "info": "353.00",
+    "ticker": "GILD",
+    "info": "156.56",
     "decision": "CLOSED: bounced"
    },
    {
-    "ticker": "MSI",
-    "info": "552.97",
+    "ticker": "COST",
+    "info": "1041.02",
     "decision": "CLOSED: bounced"
    },
    {
-    "ticker": "PSX",
-    "info": "241.44",
+    "ticker": "MRSH",
+    "info": "207.49",
     "decision": "CLOSED: bounced"
    },
    {
-    "ticker": "MO",
-    "info": "75.76",
+    "ticker": "KO",
+    "info": "93.38",
     "decision": "CLOSED: bounced"
    },
    {
-    "ticker": "MRNA",
-    "info": "242.05",
+    "ticker": "MCK",
+    "info": "1058.97",
     "decision": "CLOSED: bounced"
    },
    {
-    "ticker": "TGT",
-    "info": "163.19",
+    "ticker": "DIS",
+    "info": "129.12",
     "decision": "CLOSED: bounced"
-   },
-   {
-    "ticker": "TRV",
-    "info": "377.51",
-    "decision": "CLOSED: bounced"
-   },
-   {
-    "ticker": "SHOP",
-    "info": "166.63",
-    "decision": "BOUGHT: leader dip"
    }
   ],
-  "last_run": "2026-12-18T18:01:44+00:00",
-  "market_open": true,
-  "last_daily": "2026-12-17T22:11:16+00:00"
+  "last_run": "2026-12-18T21:49:03+00:00",
+  "market_open": false,
+  "last_daily": "2026-12-18T21:49:33+00:00"
  }
 }

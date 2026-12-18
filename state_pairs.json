@@ -90,13 +90,13 @@
  "last_prices": {
   "NVDA": 137.77,
   "HD": 330.11,
-  "XOM": 153.45,
-  "FDX": 302.58,
+  "XOM": 154.31,
+  "FDX": 301.16,
   "JPM": 290.2,
-  "CL": 95.285,
+  "CL": 95.2,
   "WMT": 125.72,
-  "GOOGL": 282.78,
-  "PFE": 25.869
+  "GOOGL": 282.49,
+  "PFE": 25.79
  },
  "trades": [
   {
@@ -428,7 +428,7 @@
   "trades": 2
  },
  "halted": false,
- "last_daily_run": "2026-12-17",
+ "last_daily_run": "2026-12-18",
  "price_sources": {
   "NVDA": "yahoo",
   "HD": "yahoo",
@@ -440,26 +440,10 @@
   "PFE": "yahoo"
  },
  "status": {
-  "note": "next decision after 15:30 ET on trading days",
-  "decisions": [
-   {
-    "ticker": "HD",
-    "info": "330.11",
-    "decision": "CLOSED: gap closed"
-   },
-   {
-    "ticker": "PFE",
-    "info": "26.01",
-    "decision": "BOUGHT: PFE lags MRK"
-   },
-   {
-    "ticker": "+1",
-    "info": "",
-    "decision": "more signals, out of cash: NVDA"
-   }
-  ],
-  "last_run": "2026-12-18T18:01:44+00:00",
-  "market_open": true,
-  "last_daily": "2026-12-17T22:11:18+00:00"
+  "note": "no signals today",
+  "decisions": [],
+  "last_run": "2026-12-18T21:49:04+00:00",
+  "market_open": false,
+  "last_daily": "2026-12-18T21:49:35+00:00"
  }
 }

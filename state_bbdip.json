@@ -1,20 +1,6 @@
 {
- "cash": 5801.9207842999995,
+ "cash": 6055.169999299999,
  "positions": {
-  "MSFT": {
-   "qty": 0.5601,
-   "avg_price": 450.0,
-   "opened": "2026-12-04T21:21:19+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "below lower band",
-   "entry_date": "2026-12-04",
-   "max_hold": 10,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": 414.0
-  },
   "DUK": {
    "qty": 2.0305,
    "avg_price": 123.92,
@@ -257,32 +243,32 @@
   "CI": 269.22,
   "SWKS": 86.66,
   "PM": 190.62,
-  "MSFT": 448.51,
+  "MSFT": 452.15,
   "AMT": 187.78,
   "DE": 658.96,
   "BNY": 149.66,
   "PYPL": 59.14,
-  "UNP": 282.5,
+  "UNP": 281.92,
   "CSX": 51.16,
   "BLK": 1134.03,
   "AMGN": 473.935,
   "EBAY": 104.835,
   "TMO": 694.51,
-  "DUK": 125.655,
-  "CL": 95.285,
-  "MAR": 403.4,
-  "MDLZ": 62.99,
-  "HLT": 353.245,
-  "WM": 236.545,
-  "ALL": 257.42,
-  "COST": 1037.985,
-  "AAPL": 337.39,
-  "CB": 356.615,
-  "GILD": 155.875,
-  "WMT": 122.06,
-  "JNJ": 254.765,
-  "MCK": 1061.71,
-  "CMG": 35.975
+  "DUK": 125.48,
+  "CL": 95.2,
+  "MAR": 402.97,
+  "MDLZ": 63.11,
+  "HLT": 350.59,
+  "WM": 236.37,
+  "ALL": 256.24,
+  "COST": 1041.02,
+  "AAPL": 337.76,
+  "CB": 354.56,
+  "GILD": 156.56,
+  "WMT": 121.78,
+  "JNJ": 254.11,
+  "MCK": 1058.97,
+  "CMG": 35.73
  },
  "trades": [
   {
@@ -1070,6 +1056,18 @@
    "broker": "sim",
    "source": "auto",
    "reason": "below lower band"
+  },
+  {
+   "time": "2026-12-18T21:49:35+00:00",
+   "ticker": "MSFT",
+   "side": "sell",
+   "qty": 0.5601,
+   "price": 452.15,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "held 10 trading days",
+   "pnl": 1.2,
+   "pnl_pct": 0.48
   }
  ],
  "events": [
@@ -1656,27 +1654,35 @@
    "price": 34.59,
    "source": "auto",
    "result": "filled buy 7.2959 @ 34.59 (below lower band)"
+  },
+  {
+   "time": "2026-12-18T21:49:35+00:00",
+   "ticker": "MSFT",
+   "action": "sell",
+   "price": 452.15,
+   "source": "auto",
+   "result": "filled sell 0.5601 @ 452.15 (held 10 trading days)"
   }
  ],
  "day": {
-  "date": "2026-12-17",
-  "start_equity": 10094.6353453,
+  "date": "2026-12-18",
+  "start_equity": 10154.943471300001,
   "trades": 1
  },
  "halted": false,
- "last_daily_run": "2026-12-17",
+ "last_daily_run": "2026-12-18",
  "status": {
-  "note": "next decision after 15:30 ET on trading days",
+  "note": "1 action(s) at today's run",
   "decisions": [
    {
-    "ticker": "CMG",
-    "info": "34.59",
-    "decision": "BOUGHT: below lower band"
+    "ticker": "MSFT",
+    "info": "452.15",
+    "decision": "CLOSED: held 10 trading days"
    }
   ],
-  "last_run": "2026-12-18T18:01:44+00:00",
-  "market_open": true,
-  "last_daily": "2026-12-17T22:11:18+00:00"
+  "last_run": "2026-12-18T21:49:04+00:00",
+  "market_open": false,
+  "last_daily": "2026-12-18T21:49:35+00:00"
  },
  "price_sources": {
   "VEEV": "yahoo",
