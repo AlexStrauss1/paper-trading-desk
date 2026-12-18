@@ -20,7 +20,7 @@
   "PCG": 14.43,
   "ABBV": 291.1,
   "SO": 90.74,
-  "WELL": 256.45,
+  "WELL": 256.595,
   "RTX": 196.61,
   "XEL": 80.91,
   "CMCSA": 25.59,
@@ -324,7 +324,7 @@
  "status": {
   "note": "next decision after 15:30 ET on trading days",
   "decisions": [],
-  "last_run": "2026-12-18T17:57:58+00:00",
+  "last_run": "2026-12-18T18:01:44+00:00",
   "market_open": true,
   "last_daily": "2026-12-17T22:11:16+00:00"
  },
