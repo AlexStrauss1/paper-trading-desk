@@ -191,19 +191,19 @@
   }
  },
  "last_prices": {
-  "ABBV": 284.88,
-  "LLY": 1325.0,
-  "KO": 92.79,
+  "ABBV": 285.71,
+  "LLY": 1309.005,
+  "KO": 93.555,
   "JNJ": 253.5,
-  "MO": 75.76,
-  "AAPL": 328.73,
-  "PG": 171.9,
-  "CL": 94.25,
-  "COST": 1019.7,
-  "CAH": 264.35,
+  "MO": 76.37,
+  "AAPL": 337.11,
+  "PG": 174.05,
+  "CL": 95.18,
+  "COST": 1037.614,
+  "CAH": 270.078,
   "HUM": 385.55,
-  "MCK": 1030.89,
-  "BRK-B": 566.62,
+  "MCK": 1062.12,
+  "BRK-B": 573.58,
   "CB": 381.39,
   "ADP": 321.89,
   "WM": 247.22,
@@ -211,7 +211,7 @@
   "ELV": 446.47,
   "DUK": 132.17,
   "CME": 319.37,
-  "DIS": 126.37,
+  "DIS": 129.15,
   "TGT": 178.7,
   "GILD": 178.29,
   "REGN": 1060.48,
@@ -230,8 +230,8 @@
   "V": 439.72,
   "MAR": 432.09,
   "ICE": 184.09,
-  "AMT": 196.13,
-  "ANET": 219.67
+  "AMT": 198.095,
+  "ANET": 226.07
  },
  "trades": [
   {
@@ -1087,7 +1087,7 @@
   "ANET": "yahoo"
  },
  "status": {
-  "note": "1 action(s) at today's run",
+  "note": "next decision after 15:30 ET on trading days",
   "decisions": [
    {
     "ticker": "ANET",
@@ -1095,8 +1095,8 @@
     "decision": "BOUGHT: new 52w high"
    }
   ],
-  "last_run": "2026-12-18T01:42:58+00:00",
-  "market_open": false,
+  "last_run": "2026-12-18T17:57:58+00:00",
+  "market_open": true,
   "last_daily": "2026-12-17T22:11:16+00:00"
  }
 }

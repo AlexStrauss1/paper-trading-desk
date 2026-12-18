@@ -257,32 +257,32 @@
   "CI": 269.22,
   "SWKS": 86.66,
   "PM": 190.62,
-  "MSFT": 439.2,
+  "MSFT": 448.22,
   "AMT": 187.78,
   "DE": 658.96,
   "BNY": 149.66,
   "PYPL": 59.14,
-  "UNP": 278.78,
+  "UNP": 282.16,
   "CSX": 51.16,
   "BLK": 1134.03,
   "AMGN": 473.935,
   "EBAY": 104.835,
   "TMO": 694.51,
-  "DUK": 125.28,
-  "CL": 94.25,
-  "MAR": 398.22,
-  "MDLZ": 62.62,
-  "HLT": 350.51,
-  "WM": 235.2,
-  "ALL": 251.97,
-  "COST": 1019.7,
-  "AAPL": 328.73,
-  "CB": 352.82,
-  "GILD": 154.56,
-  "WMT": 120.12,
-  "JNJ": 252.92,
-  "MCK": 1030.89,
-  "CMG": 34.59
+  "DUK": 125.655,
+  "CL": 95.18,
+  "MAR": 403.4,
+  "MDLZ": 63.005,
+  "HLT": 353.1,
+  "WM": 236.3,
+  "ALL": 257.42,
+  "COST": 1037.614,
+  "AAPL": 337.11,
+  "CB": 356.19,
+  "GILD": 155.425,
+  "WMT": 122.015,
+  "JNJ": 254.42,
+  "MCK": 1062.12,
+  "CMG": 35.985
  },
  "trades": [
   {
@@ -1666,7 +1666,7 @@
  "halted": false,
  "last_daily_run": "2026-12-17",
  "status": {
-  "note": "1 action(s) at today's run",
+  "note": "next decision after 15:30 ET on trading days",
   "decisions": [
    {
     "ticker": "CMG",
@@ -1674,8 +1674,8 @@
     "decision": "BOUGHT: below lower band"
    }
   ],
-  "last_run": "2026-12-18T01:42:58+00:00",
-  "market_open": false,
+  "last_run": "2026-12-18T17:57:58+00:00",
+  "market_open": true,
   "last_daily": "2026-12-17T22:11:18+00:00"
  },
  "price_sources": {

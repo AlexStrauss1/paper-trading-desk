@@ -81,11 +81,11 @@
   "TMO": 705.92,
   "HLT": 362.3,
   "MAR": 406.64,
-  "KO": 92.79,
-  "AMGN": 471.95,
-  "TGT": 163.19,
-  "V": 423.64,
-  "MCK": 1030.89,
+  "KO": 93.555,
+  "AMGN": 474.71,
+  "TGT": 167.345,
+  "V": 430.095,
+  "MCK": 1062.12,
   "CAH": 264.35
  },
  "trades": [
@@ -509,7 +509,7 @@
   "MCK": "yahoo"
  },
  "status": {
-  "note": "1 action(s) at today's run",
+  "note": "next decision after 15:30 ET on trading days",
   "decisions": [
    {
     "ticker": "+1",
@@ -517,8 +517,8 @@
     "decision": "more signals, out of cash: CAH"
    }
   ],
-  "last_run": "2026-12-18T01:42:58+00:00",
-  "market_open": false,
+  "last_run": "2026-12-18T17:57:58+00:00",
+  "market_open": true,
   "last_daily": "2026-12-17T22:11:16+00:00"
  }
 }
