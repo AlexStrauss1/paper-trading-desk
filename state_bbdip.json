@@ -1674,7 +1674,7 @@
     "decision": "BOUGHT: below lower band"
    }
   ],
-  "last_run": "2026-12-17T22:10:51+00:00",
+  "last_run": "2026-12-18T01:42:58+00:00",
   "market_open": false,
   "last_daily": "2026-12-17T22:11:18+00:00"
  },
@@ -1719,6 +1719,7 @@
   "GILD": "yahoo",
   "WMT": "yahoo",
   "JNJ": "yahoo",
-  "MCK": "yahoo"
+  "MCK": "yahoo",
+  "CMG": "yahoo"
  }
 }
