@@ -4094,7 +4094,9 @@
   "BNY": "yahoo",
   "CSX": "yahoo",
   "LIN": "yahoo",
-  "KO": "yahoo"
+  "KO": "yahoo",
+  "PTC": "yahoo",
+  "LLY": "yahoo"
  },
  "status": {
   "note": "6 action(s) at today's run",
@@ -4130,7 +4132,7 @@
     "decision": "BOUGHT: 7-day low"
    }
   ],
-  "last_run": "2026-12-18T21:49:03+00:00",
+  "last_run": "2026-12-19T00:54:53+00:00",
   "market_open": false,
   "last_daily": "2026-12-18T21:49:33+00:00"
  }

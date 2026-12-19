@@ -5639,7 +5639,8 @@
   "RTX": "yahoo",
   "SHW": "yahoo",
   "CMG": "yahoo",
-  "CME": "yahoo"
+  "CME": "yahoo",
+  "SHOP": "yahoo"
  },
  "status": {
   "note": "22 action(s) at today's run",
@@ -5755,7 +5756,7 @@
     "decision": "BOUGHT: 3 down days"
    }
   ],
-  "last_run": "2026-12-18T21:49:03+00:00",
+  "last_run": "2026-12-19T00:54:53+00:00",
   "market_open": false,
   "last_daily": "2026-12-18T21:49:33+00:00"
  }

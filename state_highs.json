@@ -1149,7 +1149,9 @@
   "BRK-B": "yahoo",
   "DIS": "yahoo",
   "AMT": "yahoo",
-  "ANET": "yahoo"
+  "ANET": "yahoo",
+  "PANW": "yahoo",
+  "CSCO": "yahoo"
  },
  "status": {
   "note": "2 action(s) at today's run",
@@ -1165,7 +1167,7 @@
     "decision": "BOUGHT: new 52w high"
    }
   ],
-  "last_run": "2026-12-18T21:49:03+00:00",
+  "last_run": "2026-12-19T00:54:53+00:00",
   "market_open": false,
   "last_daily": "2026-12-18T21:49:33+00:00"
  }
