@@ -429,7 +429,7 @@
     "decision": "BOUGHT: squeeze breakout"
    }
   ],
-  "last_run": "2026-12-21T21:25:30+00:00",
+  "last_run": "2026-12-21T21:37:36+00:00",
   "market_open": false,
   "last_daily": "2026-12-21T21:25:54+00:00"
  },
@@ -443,6 +443,7 @@
   "CMCSA": "yahoo",
   "CMG": "yahoo",
   "CCL": "yahoo",
-  "T": "yahoo"
+  "T": "yahoo",
+  "NFLX": "yahoo"
  }
 }
