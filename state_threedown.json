@@ -1,5 +1,5 @@
 {
- "cash": 8892.687048400006,
+ "cash": 8904.287608400007,
  "positions": {
   "LLY": {
    "qty": 0.1823,
@@ -43,19 +43,19 @@
    "tp": null,
    "sl": 203.23
   },
-  "SHOP": {
-   "qty": 1.4884,
-   "avg_price": 165.71,
-   "opened": "2026-12-18T21:49:33+00:00",
+  "MDT": {
+   "qty": 2.663,
+   "avg_price": 92.7,
+   "opened": "2026-12-21T21:25:54+00:00",
    "side": "long",
    "source": "auto",
    "reason": "3 down days",
-   "entry_date": "2026-12-18",
+   "entry_date": "2026-12-21",
    "max_hold": 7,
    "meta": null,
    "trail": null,
    "tp": null,
-   "sl": 152.45
+   "sl": 85.28
   }
  },
  "last_prices": {
@@ -96,7 +96,7 @@
   "ABBV": 289.55,
   "JNJ": 254.11,
   "BRK-B": 577.21,
-  "LLY": 1315.0,
+  "LLY": 1314.47,
   "MRK": 137.89,
   "ABNB": 184.18,
   "COP": 124.77,
@@ -110,7 +110,7 @@
   "ICE": 176.31,
   "BLK": 1139.51,
   "COR": 351.93,
-  "ACN": 222.15,
+  "ACN": 218.71,
   "BMY": 59.56,
   "JPM": 324.13,
   "XEL": 77.56,
@@ -136,13 +136,13 @@
   "FDX": 314.64,
   "MDLZ": 65.69,
   "WM": 236.37,
-  "MDT": 92.97,
+  "MDT": 92.7,
   "HUM": 425.89,
   "CME": 312.28,
   "KMB": 102.83,
   "HCA": 460.33,
   "ELV": 390.16,
-  "SHOP": 165.71,
+  "SHOP": 173.65,
   "AON": 331.02,
   "ADSK": 243.45,
   "REGN": 987.09,
@@ -163,7 +163,7 @@
   "UNP": 281.92,
   "NOC": 560.67,
   "MCD": 282.6,
-  "HLT": 350.59,
+  "HLT": 351.77,
   "ALL": 251.97,
   "RCL": 325.23,
   "CMCSA": 26.62,
@@ -2918,6 +2918,28 @@
    "broker": "sim",
    "source": "auto",
    "reason": "3 down days"
+  },
+  {
+   "time": "2026-12-21T21:25:54+00:00",
+   "ticker": "SHOP",
+   "side": "sell",
+   "qty": 1.4884,
+   "price": 173.65,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "closed above prior high",
+   "pnl": 11.82,
+   "pnl_pct": 4.79
+  },
+  {
+   "time": "2026-12-21T21:25:54+00:00",
+   "ticker": "MDT",
+   "side": "buy",
+   "qty": 2.663,
+   "price": 92.7,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "3 down days"
   }
  ],
  "events": [
@@ -5536,15 +5558,31 @@
    "price": 165.71,
    "source": "auto",
    "result": "filled buy 1.4884 @ 165.71 (3 down days)"
+  },
+  {
+   "time": "2026-12-21T21:25:54+00:00",
+   "ticker": "SHOP",
+   "action": "sell",
+   "price": 173.65,
+   "source": "auto",
+   "result": "filled sell 1.4884 @ 173.65 (closed above prior high)"
+  },
+  {
+   "time": "2026-12-21T21:25:54+00:00",
+   "ticker": "MDT",
+   "action": "buy",
+   "price": 92.7,
+   "source": "auto",
+   "result": "filled buy 2.663 @ 92.7 (3 down days)"
   }
  ],
  "day": {
-  "date": "2026-12-18",
-  "start_equity": 9865.997054400006,
-  "trades": 22
+  "date": "2026-12-21",
+  "start_equity": 9874.756651400006,
+  "trades": 2
  },
  "halted": false,
- "last_daily_run": "2026-12-18",
+ "last_daily_run": "2026-12-21",
  "price_sources": {
   "TMO": "yahoo",
   "MMM": "yahoo",
@@ -5643,121 +5681,21 @@
   "SHOP": "yahoo"
  },
  "status": {
-  "note": "22 action(s) at today's run",
+  "note": "2 action(s) at today's run",
   "decisions": [
    {
-    "ticker": "COST",
-    "info": "1041.02",
-    "decision": "CLOSED: closed above prior high"
-   },
-   {
-    "ticker": "JNJ",
-    "info": "254.11",
-    "decision": "CLOSED: closed above prior high"
-   },
-   {
-    "ticker": "DUK",
-    "info": "125.48",
-    "decision": "CLOSED: closed above prior high"
-   },
-   {
-    "ticker": "UNP",
-    "info": "281.92",
-    "decision": "CLOSED: closed above prior high"
-   },
-   {
-    "ticker": "PM",
-    "info": "180.94",
-    "decision": "CLOSED: closed above prior high"
-   },
-   {
-    "ticker": "NOC",
-    "info": "560.67",
-    "decision": "CLOSED: closed above prior high"
-   },
-   {
-    "ticker": "MCD",
-    "info": "282.60",
-    "decision": "CLOSED: closed above prior high"
-   },
-   {
-    "ticker": "KO",
-    "info": "93.38",
-    "decision": "CLOSED: closed above prior high"
-   },
-   {
-    "ticker": "MCK",
-    "info": "1058.97",
-    "decision": "CLOSED: closed above prior high"
-   },
-   {
-    "ticker": "ICE",
-    "info": "176.31",
-    "decision": "CLOSED: closed above prior high"
-   },
-   {
-    "ticker": "CL",
-    "info": "95.20",
-    "decision": "CLOSED: closed above prior high"
-   },
-   {
-    "ticker": "WM",
-    "info": "236.37",
-    "decision": "CLOSED: closed above prior high"
-   },
-   {
-    "ticker": "COR",
-    "info": "351.93",
-    "decision": "CLOSED: closed above prior high"
-   },
-   {
-    "ticker": "RCL",
-    "info": "325.23",
-    "decision": "CLOSED: closed above prior high"
-   },
-   {
-    "ticker": "CMCSA",
-    "info": "26.62",
-    "decision": "CLOSED: closed above prior high"
-   },
-   {
-    "ticker": "WMT",
-    "info": "121.78",
-    "decision": "CLOSED: closed above prior high"
-   },
-   {
-    "ticker": "RTX",
-    "info": "201.70",
-    "decision": "CLOSED: closed above prior high"
-   },
-   {
-    "ticker": "SHW",
-    "info": "340.77",
-    "decision": "CLOSED: closed above prior high"
-   },
-   {
-    "ticker": "CMG",
-    "info": "35.73",
-    "decision": "CLOSED: closed above prior high"
-   },
-   {
-    "ticker": "CME",
-    "info": "312.28",
-    "decision": "CLOSED: closed above prior high"
-   },
-   {
-    "ticker": "KMB",
-    "info": "102.83",
-    "decision": "CLOSED: held 7 trading days"
-   },
-   {
     "ticker": "SHOP",
-    "info": "165.71",
+    "info": "173.65",
+    "decision": "CLOSED: closed above prior high"
+   },
+   {
+    "ticker": "MDT",
+    "info": "92.70",
     "decision": "BOUGHT: 3 down days"
    }
   ],
-  "last_run": "2026-12-19T01:37:37+00:00",
+  "last_run": "2026-12-21T21:25:30+00:00",
   "market_open": false,
-  "last_daily": "2026-12-18T21:49:33+00:00"
+  "last_daily": "2026-12-21T21:25:54+00:00"
  }
 }

@@ -1,20 +1,6 @@
 {
- "cash": 2084.2061485999993,
+ "cash": 2011.283077599999,
  "positions": {
-  "ADSK": {
-   "qty": 4.1513,
-   "avg_price": 241.56,
-   "opened": "2026-11-30T23:35:08+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "7-day low",
-   "entry_date": "2026-11-30",
-   "max_hold": 15,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": null
-  },
   "GILD": {
    "qty": 5.8315,
    "avg_price": 171.8,
@@ -112,6 +98,20 @@
    "trail": null,
    "tp": null,
    "sl": null
+  },
+  "HD": {
+   "qty": 2.9597,
+   "avg_price": 327.56,
+   "opened": "2026-12-21T21:25:54+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "7-day low",
+   "entry_date": "2026-12-21",
+   "max_hold": 15,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": null
   }
  },
  "last_prices": {
@@ -138,7 +138,7 @@
   "OKTA": 174.54,
   "TGT": 159.5,
   "ABBV": 283.54,
-  "JNJ": 254.11,
+  "JNJ": 254.43,
   "MSI": 519.29,
   "AMGN": 435.64,
   "V": 401.81,
@@ -147,10 +147,10 @@
   "MA": 624.94,
   "CRWD": 208.33,
   "EBAY": 101.08,
-  "PTC": 195.9,
+  "PTC": 196.57,
   "ABNB": 170.36,
   "DAL": 79.4,
-  "LIN": 494.15,
+  "LIN": 500.5,
   "BNY": 140.61,
   "NTAP": 157.65,
   "USB": 58.27,
@@ -178,9 +178,9 @@
   "WFC": 82.71,
   "PYPL": 56.81,
   "GD": 358.98,
-  "HD": 328.54,
+  "HD": 327.56,
   "WDAY": 160.31,
-  "ADSK": 222.76,
+  "ADSK": 215.97,
   "ABT": 102.11,
   "PLTR": 156.56,
   "PATH": 12.395,
@@ -189,7 +189,7 @@
   "PSX": 245.92,
   "VLO": 339.65,
   "BRK-B": 571.49,
-  "LLY": 1315.0,
+  "LLY": 1314.47,
   "MO": 73.95,
   "MRSH": 205.65,
   "TXN": 274.31,
@@ -209,14 +209,14 @@
   "ELV": 382.21,
   "AON": 332.96,
   "CAH": 272.33,
-  "KO": 93.38,
+  "KO": 92.78,
   "MCK": 1030.89,
   "MAR": 395.77,
-  "GILD": 156.56,
+  "GILD": 155.66,
   "REGN": 920.69,
   "AAPL": 326.57,
   "CB": 348.48,
-  "CSX": 48.13,
+  "CSX": 48.095,
   "ADP": 301.19,
   "WELL": 240.25,
   "CL": 94.25,
@@ -782,6 +782,28 @@
    "side": "buy",
    "qty": 0.739,
    "price": 1315.0,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "7-day low"
+  },
+  {
+   "time": "2026-12-21T21:25:54+00:00",
+   "ticker": "ADSK",
+   "side": "sell",
+   "qty": 4.1513,
+   "price": 215.97,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "held 15 trading days",
+   "pnl": -106.23,
+   "pnl_pct": -10.59
+  },
+  {
+   "time": "2026-12-21T21:25:54+00:00",
+   "ticker": "HD",
+   "side": "buy",
+   "qty": 2.9597,
+   "price": 327.56,
    "broker": "sim",
    "source": "auto",
    "reason": "7-day low"
@@ -4059,15 +4081,31 @@
    "price": 1315.0,
    "source": "auto",
    "result": "filled buy 0.739 @ 1315.0 (7-day low)"
+  },
+  {
+   "time": "2026-12-21T21:25:54+00:00",
+   "ticker": "ADSK",
+   "action": "sell",
+   "price": 215.97,
+   "source": "auto",
+   "result": "filled sell 4.1513 @ 215.97 (held 15 trading days)"
+  },
+  {
+   "time": "2026-12-21T21:25:54+00:00",
+   "ticker": "HD",
+   "action": "buy",
+   "price": 327.56,
+   "source": "auto",
+   "result": "filled buy 2.9597 @ 327.56 (7-day low)"
   }
  ],
  "day": {
-  "date": "2026-12-18",
-  "start_equity": 9718.750937599998,
-  "trades": 6
+  "date": "2026-12-21",
+  "start_equity": 9695.1058041,
+  "trades": 2
  },
  "halted": false,
- "last_daily_run": "2026-12-18",
+ "last_daily_run": "2026-12-21",
  "price_sources": {
   "PFE": "yahoo",
   "MRNA": "yahoo",
@@ -4099,41 +4137,21 @@
   "LLY": "yahoo"
  },
  "status": {
-  "note": "6 action(s) at today's run",
+  "note": "2 action(s) at today's run",
   "decisions": [
    {
-    "ticker": "KDP",
-    "info": "33.32",
-    "decision": "CLOSED: 7-day high"
-   },
-   {
-    "ticker": "BNY",
-    "info": "140.61",
-    "decision": "CLOSED: 7-day high"
-   },
-   {
-    "ticker": "MPC",
-    "info": "359.81",
-    "decision": "CLOSED: 7-day high"
-   },
-   {
-    "ticker": "EBAY",
-    "info": "101.08",
+    "ticker": "ADSK",
+    "info": "215.97",
     "decision": "CLOSED: held 15 trading days"
    },
    {
-    "ticker": "PTC",
-    "info": "195.90",
-    "decision": "BOUGHT: 7-day low"
-   },
-   {
-    "ticker": "LLY",
-    "info": "1315.00",
+    "ticker": "HD",
+    "info": "327.56",
     "decision": "BOUGHT: 7-day low"
    }
   ],
-  "last_run": "2026-12-19T01:37:37+00:00",
+  "last_run": "2026-12-21T21:25:30+00:00",
   "market_open": false,
-  "last_daily": "2026-12-18T21:49:33+00:00"
+  "last_daily": "2026-12-21T21:25:54+00:00"
  }
 }

@@ -137,23 +137,23 @@
   "COP": 142.215,
   "NVDA": 150.0,
   "ABBV": 295.46,
-  "MU": 806.37,
+  "MU": 800.0,
   "INTC": 53.65,
-  "AMD": 512.84,
+  "AMD": 504.94,
   "AMAT": 304.9,
   "CRWD": 235.13,
   "LRCX": 184.87,
   "PANW": 455.27,
   "TXN": 273.26,
   "FCX": 48.11,
-  "MRNA": 240.76,
-  "DELL": 354.25,
-  "VLO": 357.36,
-  "MPC": 359.81,
-  "OKTA": 223.88,
-  "BE": 212.87,
-  "HPE": 48.32,
-  "PSX": 246.47
+  "MRNA": 245.66,
+  "DELL": 355.68,
+  "VLO": 360.98,
+  "MPC": 362.5,
+  "OKTA": 224.23,
+  "BE": 210.72,
+  "HPE": 48.46,
+  "PSX": 248.6
  },
  "trades": [
   {
@@ -1285,12 +1285,12 @@
   "TXN"
  ],
  "last_rebalance_date": "2026-12-16",
- "last_daily_run": "2026-12-18",
+ "last_daily_run": "2026-12-21",
  "status": {
-  "note": "no signals today \u00b7 next rebalance in 19 trading days",
+  "note": "no signals today \u00b7 next rebalance in 18 trading days",
   "decisions": [],
-  "last_run": "2026-12-19T01:37:37+00:00",
+  "last_run": "2026-12-21T21:25:30+00:00",
   "market_open": false,
-  "last_daily": "2026-12-18T21:49:32+00:00"
+  "last_daily": "2026-12-21T21:25:53+00:00"
  }
 }

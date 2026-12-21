@@ -219,19 +219,19 @@
   }
  },
  "last_prices": {
-  "ABBV": 285.17,
-  "LLY": 1315.0,
-  "KO": 93.38,
+  "ABBV": 287.33,
+  "LLY": 1314.47,
+  "KO": 92.78,
   "JNJ": 253.5,
-  "MO": 76.39,
-  "AAPL": 337.76,
-  "PG": 174.28,
-  "CL": 95.2,
-  "COST": 1041.02,
-  "CAH": 268.2,
+  "MO": 75.8,
+  "AAPL": 342.01,
+  "PG": 173.06,
+  "CL": 94.53,
+  "COST": 1030.56,
+  "CAH": 270.18,
   "HUM": 385.55,
-  "MCK": 1058.97,
-  "BRK-B": 576.17,
+  "MCK": 1059.04,
+  "BRK-B": 577.74,
   "CB": 381.39,
   "ADP": 321.89,
   "WM": 247.22,
@@ -239,7 +239,7 @@
   "ELV": 446.47,
   "DUK": 132.17,
   "CME": 319.37,
-  "DIS": 129.12,
+  "DIS": 130.73,
   "TGT": 178.7,
   "GILD": 178.29,
   "REGN": 1060.48,
@@ -249,8 +249,8 @@
   "MDLZ": 67.81,
   "PTC": 196.9,
   "OKTA": 232.17,
-  "PANW": 487.45,
-  "WELL": 254.49,
+  "PANW": 493.26,
+  "WELL": 255.56,
   "UPS": 119.13,
   "XEL": 82.41,
   "AMGN": 485.35,
@@ -258,9 +258,11 @@
   "V": 439.72,
   "MAR": 432.09,
   "ICE": 184.09,
-  "AMT": 198.26,
-  "ANET": 226.2,
-  "CSCO": 130.97
+  "AMT": 199.07,
+  "ANET": 230.67,
+  "CSCO": 131.5,
+  "FTNT": 195.13,
+  "TMO": 721.57
  },
  "trades": [
   {
@@ -1124,15 +1126,39 @@
    "price": 130.97,
    "source": "auto",
    "result": "filled buy 1.3659 @ 130.97 (new 52w high)"
+  },
+  {
+   "time": "2026-12-21T21:25:54+00:00",
+   "ticker": "WELL",
+   "action": "buy",
+   "price": 255.56,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-21T21:25:54+00:00",
+   "ticker": "FTNT",
+   "action": "buy",
+   "price": 195.13,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-21T21:25:54+00:00",
+   "ticker": "TMO",
+   "action": "buy",
+   "price": 721.57,
+   "source": "auto",
+   "result": "rejected: not enough cash"
   }
  ],
  "day": {
-  "date": "2026-12-18",
-  "start_equity": 9496.1122895,
-  "trades": 2
+  "date": "2026-12-21",
+  "start_equity": 9492.434373500002,
+  "trades": 0
  },
  "halted": false,
- "last_daily_run": "2026-12-18",
+ "last_daily_run": "2026-12-21",
  "price_sources": {
   "ABBV": "yahoo",
   "LLY": "yahoo",
@@ -1154,21 +1180,16 @@
   "CSCO": "yahoo"
  },
  "status": {
-  "note": "2 action(s) at today's run",
+  "note": "1 action(s) at today's run",
   "decisions": [
    {
-    "ticker": "PANW",
-    "info": "487.45",
-    "decision": "BOUGHT: new 52w high"
-   },
-   {
-    "ticker": "CSCO",
-    "info": "130.97",
-    "decision": "BOUGHT: new 52w high"
+    "ticker": "+3",
+    "info": "",
+    "decision": "more signals, out of cash: WELL, FTNT, TMO"
    }
   ],
-  "last_run": "2026-12-19T01:37:37+00:00",
+  "last_run": "2026-12-21T21:25:30+00:00",
   "market_open": false,
-  "last_daily": "2026-12-18T21:49:33+00:00"
+  "last_daily": "2026-12-21T21:25:54+00:00"
  }
 }

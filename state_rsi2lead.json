@@ -1,5 +1,5 @@
 {
- "cash": 9381.419276199995,
+ "cash": 9637.726676199994,
  "positions": {
   "LLY": {
    "qty": 0.1769,
@@ -9,20 +9,6 @@
    "source": "auto",
    "reason": "leader dip",
    "entry_date": "2026-12-09",
-   "max_hold": 10,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": null
-  },
-  "SHOP": {
-   "qty": 1.476,
-   "avg_price": 166.63,
-   "opened": "2026-12-17T22:11:16+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "leader dip",
-   "entry_date": "2026-12-17",
    "max_hold": 10,
    "meta": null,
    "trail": null,
@@ -48,7 +34,7 @@
   "ABBV": 289.55,
   "JNJ": 276.46,
   "BRK-B": 577.21,
-  "LLY": 1315.0,
+  "LLY": 1314.47,
   "MRK": 141.57,
   "KDP": 35.46,
   "V": 410.06,
@@ -69,7 +55,7 @@
   "CRWD": 257.23,
   "COST": 1041.02,
   "MRSH": 207.49,
-  "SHOP": 165.71
+  "SHOP": 173.65
  },
  "trades": [
   {
@@ -1433,6 +1419,18 @@
    "reason": "bounced",
    "pnl": 5.59,
    "pnl_pct": 2.28
+  },
+  {
+   "time": "2026-12-21T21:25:54+00:00",
+   "ticker": "SHOP",
+   "side": "sell",
+   "qty": 1.476,
+   "price": 173.65,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "bounced",
+   "pnl": 10.36,
+   "pnl_pct": 4.21
   }
  ],
  "events": [
@@ -2427,15 +2425,23 @@
    "price": 129.12,
    "source": "auto",
    "result": "filled sell 1.9394 @ 129.12 (bounced)"
+  },
+  {
+   "time": "2026-12-21T21:25:54+00:00",
+   "ticker": "SHOP",
+   "action": "sell",
+   "price": 173.65,
+   "source": "auto",
+   "result": "filled sell 1.476 @ 173.65 (bounced)"
   }
  ],
  "day": {
-  "date": "2026-12-18",
-  "start_equity": 9858.630736199995,
-  "trades": 6
+  "date": "2026-12-21",
+  "start_equity": 9870.256419199995,
+  "trades": 1
  },
  "halted": false,
- "last_daily_run": "2026-12-18",
+ "last_daily_run": "2026-12-21",
  "price_sources": {
   "MRNA": "yahoo",
   "TGT": "yahoo",
@@ -2478,41 +2484,16 @@
   "SHOP": "yahoo"
  },
  "status": {
-  "note": "6 action(s) at today's run",
+  "note": "1 action(s) at today's run",
   "decisions": [
    {
-    "ticker": "GILD",
-    "info": "156.56",
-    "decision": "CLOSED: bounced"
-   },
-   {
-    "ticker": "COST",
-    "info": "1041.02",
-    "decision": "CLOSED: bounced"
-   },
-   {
-    "ticker": "MRSH",
-    "info": "207.49",
-    "decision": "CLOSED: bounced"
-   },
-   {
-    "ticker": "KO",
-    "info": "93.38",
-    "decision": "CLOSED: bounced"
-   },
-   {
-    "ticker": "MCK",
-    "info": "1058.97",
-    "decision": "CLOSED: bounced"
-   },
-   {
-    "ticker": "DIS",
-    "info": "129.12",
+    "ticker": "SHOP",
+    "info": "173.65",
     "decision": "CLOSED: bounced"
    }
   ],
-  "last_run": "2026-12-19T01:37:37+00:00",
+  "last_run": "2026-12-21T21:25:30+00:00",
   "market_open": false,
-  "last_daily": "2026-12-18T21:49:33+00:00"
+  "last_daily": "2026-12-21T21:25:54+00:00"
  }
 }
