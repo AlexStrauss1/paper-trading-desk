@@ -96,7 +96,7 @@
   "ABBV": 289.55,
   "JNJ": 254.11,
   "BRK-B": 577.21,
-  "LLY": 1314.47,
+  "LLY": 1320.171,
   "MRK": 137.89,
   "ABNB": 184.18,
   "COP": 124.77,
@@ -110,7 +110,7 @@
   "ICE": 176.31,
   "BLK": 1139.51,
   "COR": 351.93,
-  "ACN": 218.71,
+  "ACN": 219.86,
   "BMY": 59.56,
   "JPM": 324.13,
   "XEL": 77.56,
@@ -136,7 +136,7 @@
   "FDX": 314.64,
   "MDLZ": 65.69,
   "WM": 236.37,
-  "MDT": 92.7,
+  "MDT": 93.2,
   "HUM": 425.89,
   "CME": 312.28,
   "KMB": 102.83,
@@ -163,7 +163,7 @@
   "UNP": 281.92,
   "NOC": 560.67,
   "MCD": 282.6,
-  "HLT": 351.77,
+  "HLT": 349.9,
   "ALL": 251.97,
   "RCL": 325.23,
   "CMCSA": 26.62,
@@ -5681,7 +5681,7 @@
   "SHOP": "yahoo"
  },
  "status": {
-  "note": "2 action(s) at today's run",
+  "note": "next decision after 15:30 ET on trading days",
   "decisions": [
    {
     "ticker": "SHOP",
@@ -5694,8 +5694,8 @@
     "decision": "BOUGHT: 3 down days"
    }
   ],
-  "last_run": "2026-12-22T03:29:08+00:00",
-  "market_open": false,
+  "last_run": "2026-12-22T19:47:45+00:00",
+  "market_open": true,
   "last_daily": "2026-12-21T21:25:54+00:00"
  }
 }

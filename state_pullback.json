@@ -68,10 +68,10 @@
   "HLT": 362.3,
   "MAR": 406.64,
   "KO": 92.78,
-  "AMGN": 470.13,
-  "TGT": 159.19,
-  "V": 432.7,
-  "MCK": 1059.04,
+  "AMGN": 466.97,
+  "TGT": 159.705,
+  "V": 436.76,
+  "MCK": 1076.71,
   "CAH": 264.35,
   "PTC": 195.9
  },
@@ -524,7 +524,7 @@
   "MCK": "yahoo"
  },
  "status": {
-  "note": "1 action(s) at today's run",
+  "note": "next decision after 15:30 ET on trading days",
   "decisions": [
    {
     "ticker": "KO",
@@ -532,8 +532,8 @@
     "decision": "CLOSED: held 15 trading days"
    }
   ],
-  "last_run": "2026-12-22T03:29:08+00:00",
-  "market_open": false,
+  "last_run": "2026-12-22T19:47:45+00:00",
+  "market_open": true,
   "last_daily": "2026-12-21T21:25:54+00:00"
  }
 }

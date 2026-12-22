@@ -34,7 +34,7 @@
   "ABBV": 289.55,
   "JNJ": 276.46,
   "BRK-B": 577.21,
-  "LLY": 1314.47,
+  "LLY": 1320.171,
   "MRK": 141.57,
   "KDP": 35.46,
   "V": 410.06,
@@ -2484,7 +2484,7 @@
   "SHOP": "yahoo"
  },
  "status": {
-  "note": "1 action(s) at today's run",
+  "note": "next decision after 15:30 ET on trading days",
   "decisions": [
    {
     "ticker": "SHOP",
@@ -2492,8 +2492,8 @@
     "decision": "CLOSED: bounced"
    }
   ],
-  "last_run": "2026-12-22T03:29:08+00:00",
-  "market_open": false,
+  "last_run": "2026-12-22T19:47:45+00:00",
+  "market_open": true,
   "last_daily": "2026-12-21T21:25:54+00:00"
  }
 }
