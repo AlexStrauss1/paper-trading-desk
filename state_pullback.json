@@ -68,10 +68,10 @@
   "HLT": 362.3,
   "MAR": 406.64,
   "KO": 92.78,
-  "AMGN": 467.065,
-  "TGT": 159.94,
-  "V": 437.155,
-  "MCK": 1075.81,
+  "AMGN": 466.96,
+  "TGT": 160.64,
+  "V": 438.72,
+  "MCK": 1080.21,
   "CAH": 264.35,
   "PTC": 195.9
  },
@@ -509,7 +509,7 @@
   "trades": 1
  },
  "halted": false,
- "last_daily_run": "2026-12-21",
+ "last_daily_run": "2026-12-22",
  "price_sources": {
   "MRNA": "yahoo",
   "VEEV": "yahoo",
@@ -524,16 +524,10 @@
   "MCK": "yahoo"
  },
  "status": {
-  "note": "next decision after 15:30 ET on trading days",
-  "decisions": [
-   {
-    "ticker": "KO",
-    "info": "92.78",
-    "decision": "CLOSED: held 15 trading days"
-   }
-  ],
-  "last_run": "2026-12-22T19:52:08+00:00",
-  "market_open": true,
-  "last_daily": "2026-12-21T21:25:54+00:00"
+  "note": "no signals today",
+  "decisions": [],
+  "last_run": "2026-12-22T23:58:37+00:00",
+  "market_open": false,
+  "last_daily": "2026-12-22T23:59:05+00:00"
  }
 }

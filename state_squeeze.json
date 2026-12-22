@@ -62,14 +62,14 @@
   "PCG": 14.43,
   "ABBV": 291.1,
   "SO": 90.74,
-  "WELL": 257.965,
+  "WELL": 258.65,
   "RTX": 196.61,
   "XEL": 80.91,
   "CMCSA": 25.59,
   "CMG": 37.245,
-  "CCL": 30.775,
-  "T": 23.875,
-  "NFLX": 63.376
+  "CCL": 30.54,
+  "T": 23.95,
+  "NFLX": 63.2
  },
  "trades": [
   {
@@ -419,19 +419,13 @@
   "trades": 1
  },
  "halted": false,
- "last_daily_run": "2026-12-21",
+ "last_daily_run": "2026-12-22",
  "status": {
-  "note": "next decision after 15:30 ET on trading days",
-  "decisions": [
-   {
-    "ticker": "NFLX",
-    "info": "63.07",
-    "decision": "BOUGHT: squeeze breakout"
-   }
-  ],
-  "last_run": "2026-12-22T19:52:08+00:00",
-  "market_open": true,
-  "last_daily": "2026-12-21T21:25:54+00:00"
+  "note": "no signals today",
+  "decisions": [],
+  "last_run": "2026-12-22T23:58:38+00:00",
+  "market_open": false,
+  "last_daily": "2026-12-22T23:59:05+00:00"
  },
  "price_sources": {
   "PCG": "yahoo",

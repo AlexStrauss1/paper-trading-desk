@@ -1,5 +1,5 @@
 {
- "cash": 6055.169999299999,
+ "cash": 6317.336966299999,
  "positions": {
   "DUK": {
    "qty": 2.0305,
@@ -197,20 +197,6 @@
    "tp": null,
    "sl": 233.22
   },
-  "MCK": {
-   "qty": 0.2427,
-   "avg_price": 1036.58,
-   "opened": "2026-12-16T21:30:13+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "below lower band",
-   "entry_date": "2026-12-16",
-   "max_hold": 10,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": 953.65
-  },
   "CMG": {
    "qty": 7.2959,
    "avg_price": 34.59,
@@ -248,27 +234,27 @@
   "DE": 658.96,
   "BNY": 149.66,
   "PYPL": 59.14,
-  "UNP": 284.685,
+  "UNP": 284.78,
   "CSX": 51.16,
   "BLK": 1134.03,
   "AMGN": 473.935,
   "EBAY": 104.835,
   "TMO": 694.51,
-  "DUK": 126.235,
-  "CL": 95.44,
-  "MAR": 399.39,
-  "MDLZ": 62.62,
-  "HLT": 350.315,
-  "WM": 237.63,
-  "ALL": 258.57,
-  "COST": 1044.175,
-  "AAPL": 341.56,
-  "CB": 359.28,
-  "GILD": 161.53,
-  "WMT": 122.4,
-  "JNJ": 254.56,
-  "MCK": 1075.81,
-  "CMG": 36.932
+  "DUK": 126.88,
+  "CL": 95.11,
+  "MAR": 400.42,
+  "MDLZ": 62.66,
+  "HLT": 351.15,
+  "WM": 237.75,
+  "ALL": 259.43,
+  "COST": 1047.7,
+  "AAPL": 341.54,
+  "CB": 359.12,
+  "GILD": 161.51,
+  "WMT": 122.94,
+  "JNJ": 254.42,
+  "MCK": 1080.21,
+  "CMG": 36.81
  },
  "trades": [
   {
@@ -1068,6 +1054,18 @@
    "reason": "held 10 trading days",
    "pnl": 1.2,
    "pnl_pct": 0.48
+  },
+  {
+   "time": "2026-12-22T23:59:07+00:00",
+   "ticker": "MCK",
+   "side": "sell",
+   "qty": 0.2427,
+   "price": 1080.21,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "back to average",
+   "pnl": 10.59,
+   "pnl_pct": 4.21
   }
  ],
  "events": [
@@ -1662,21 +1660,35 @@
    "price": 452.15,
    "source": "auto",
    "result": "filled sell 0.5601 @ 452.15 (held 10 trading days)"
+  },
+  {
+   "time": "2026-12-22T23:59:07+00:00",
+   "ticker": "MCK",
+   "action": "sell",
+   "price": 1080.21,
+   "source": "auto",
+   "result": "filled sell 0.2427 @ 1080.21 (back to average)"
   }
  ],
  "day": {
-  "date": "2026-12-18",
-  "start_equity": 10154.943471300001,
+  "date": "2026-12-22",
+  "start_equity": 10193.5585503,
   "trades": 1
  },
  "halted": false,
- "last_daily_run": "2026-12-21",
+ "last_daily_run": "2026-12-22",
  "status": {
-  "note": "next decision after 15:30 ET on trading days",
-  "decisions": [],
-  "last_run": "2026-12-22T19:52:08+00:00",
-  "market_open": true,
-  "last_daily": "2026-12-21T21:25:56+00:00"
+  "note": "1 action(s) at today's run",
+  "decisions": [
+   {
+    "ticker": "MCK",
+    "info": "1080.21",
+    "decision": "CLOSED: back to average"
+   }
+  ],
+  "last_run": "2026-12-22T23:58:38+00:00",
+  "market_open": false,
+  "last_daily": "2026-12-22T23:59:07+00:00"
  },
  "price_sources": {
   "VEEV": "yahoo",

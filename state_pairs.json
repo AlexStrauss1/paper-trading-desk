@@ -1,23 +1,6 @@
 {
- "cash": 0.0019255000020166335,
+ "cash": 2089.447820500002,
  "positions": {
-  "XOM": {
-   "qty": 13.1685,
-   "avg_price": 156.79,
-   "opened": "2026-11-23T20:33:50+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "XOM lags CVX",
-   "entry_date": "2026-11-23",
-   "max_hold": 20,
-   "meta": [
-    "XOM",
-    "CVX"
-   ],
-   "trail": null,
-   "tp": null,
-   "sl": 144.25
-  },
   "FDX": {
    "qty": 6.736,
    "avg_price": 308.29,
@@ -90,12 +73,12 @@
  "last_prices": {
   "NVDA": 137.77,
   "HD": 330.11,
-  "XOM": 158.86,
-  "FDX": 304.305,
+  "XOM": 158.67,
+  "FDX": 305.6,
   "JPM": 290.2,
-  "CL": 95.44,
+  "CL": 95.11,
   "WMT": 125.72,
-  "GOOGL": 289.25,
+  "GOOGL": 289.92,
   "PFE": 26.27
  },
  "trades": [
@@ -258,6 +241,18 @@
    "broker": "sim",
    "source": "auto",
    "reason": "PFE lags MRK"
+  },
+  {
+   "time": "2026-12-22T23:59:07+00:00",
+   "ticker": "XOM",
+   "side": "sell",
+   "qty": 13.1685,
+   "price": 158.67,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "held 20 trading days",
+   "pnl": 24.76,
+   "pnl_pct": 1.2
   }
  ],
  "events": [
@@ -420,15 +415,23 @@
    "price": 137.77,
    "source": "auto",
    "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-22T23:59:07+00:00",
+   "ticker": "XOM",
+   "action": "sell",
+   "price": 158.67,
+   "source": "auto",
+   "result": "filled sell 13.1685 @ 158.67 (held 20 trading days)"
   }
  ],
  "day": {
-  "date": "2026-12-17",
-  "start_equity": 9914.999841500001,
-  "trades": 2
+  "date": "2026-12-22",
+  "start_equity": 10176.429389500003,
+  "trades": 1
  },
  "halted": false,
- "last_daily_run": "2026-12-21",
+ "last_daily_run": "2026-12-22",
  "price_sources": {
   "NVDA": "yahoo",
   "HD": "yahoo",
@@ -440,10 +443,16 @@
   "PFE": "yahoo"
  },
  "status": {
-  "note": "next decision after 15:30 ET on trading days",
-  "decisions": [],
-  "last_run": "2026-12-22T19:52:08+00:00",
-  "market_open": true,
-  "last_daily": "2026-12-21T21:25:56+00:00"
+  "note": "1 action(s) at today's run",
+  "decisions": [
+   {
+    "ticker": "XOM",
+    "info": "158.67",
+    "decision": "CLOSED: held 20 trading days"
+   }
+  ],
+  "last_run": "2026-12-22T23:58:38+00:00",
+  "market_open": false,
+  "last_daily": "2026-12-22T23:59:07+00:00"
  }
 }
