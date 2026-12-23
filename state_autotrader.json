@@ -78,7 +78,7 @@
   "TGT": 162.37,
   "MRK": 144.56,
   "ABBV": 284.5,
-  "AMGN": 466.96,
+  "AMGN": 473.63,
   "GILD": 156.48,
   "KDP": 34.78,
   "MO": 76.4,
@@ -103,7 +103,7 @@
   "MRSH": 209.09,
   "CL": 99.47,
   "EBAY": 118.06,
-  "PTC": 196.26,
+  "PTC": 196.4,
   "WELL": 253.47,
   "ALL": 259.43,
   "XOM": 169.955,
@@ -124,16 +124,16 @@
   "HCA": 500.97,
   "MDT": 100.99,
   "PGR": 239.14,
-  "REGN": 1032.19,
+  "REGN": 1042.81,
   "BRK-B": 584.17,
   "ANET": 226.3,
   "WMT": 130.03,
   "RCL": 318.11,
   "SBUX": 104.88,
-  "OKTA": 225.95,
+  "OKTA": 230.71,
   "KO": 96.08,
   "MCK": 1080.21,
-  "MSI": 566.35,
+  "MSI": 565.83,
   "MAR": 426.33,
   "PG": 173.94,
   "DIS": 132.15,
@@ -4370,7 +4370,7 @@
   "MSI": "yahoo"
  },
  "status": {
-  "note": "1 action(s) at today's run",
+  "note": "next decision after 15:30 ET on trading days",
   "decisions": [
    {
     "ticker": "+28",
@@ -4378,8 +4378,8 @@
     "decision": "more signals, out of cash: MRNA, P, V, MCK, DIS, CAH, ADP, MA\u2026"
    }
   ],
-  "last_run": "2026-12-23T02:51:43+00:00",
-  "market_open": false,
+  "last_run": "2026-12-23T19:26:43+00:00",
+  "market_open": true,
   "last_daily": "2026-12-22T23:59:05+00:00"
  }
 }

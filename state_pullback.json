@@ -68,10 +68,10 @@
   "HLT": 362.3,
   "MAR": 406.64,
   "KO": 92.78,
-  "AMGN": 466.96,
-  "TGT": 160.64,
-  "V": 438.72,
-  "MCK": 1080.21,
+  "AMGN": 473.63,
+  "TGT": 159.16,
+  "V": 440.769,
+  "MCK": 1088.985,
   "CAH": 264.35,
   "PTC": 195.9
  },
@@ -524,10 +524,10 @@
   "MCK": "yahoo"
  },
  "status": {
-  "note": "no signals today",
+  "note": "next decision after 15:30 ET on trading days",
   "decisions": [],
-  "last_run": "2026-12-23T02:51:43+00:00",
-  "market_open": false,
+  "last_run": "2026-12-23T19:26:43+00:00",
+  "market_open": true,
   "last_daily": "2026-12-22T23:59:05+00:00"
  }
 }

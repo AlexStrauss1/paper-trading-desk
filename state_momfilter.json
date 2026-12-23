@@ -418,10 +418,10 @@
   "OKTA": "yahoo"
  },
  "status": {
-  "note": "no signals today \u00b7 next rebalance in 17 trading days",
+  "note": "next decision after 15:30 ET on trading days",
   "decisions": [],
-  "last_run": "2026-12-23T02:51:43+00:00",
-  "market_open": false,
+  "last_run": "2026-12-23T19:26:43+00:00",
+  "market_open": true,
   "last_daily": "2026-12-22T23:59:04+00:00"
  }
 }

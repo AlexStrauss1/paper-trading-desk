@@ -19,7 +19,7 @@
  "last_prices": {
   "MRNA": 242.05,
   "TGT": 163.19,
-  "AMGN": 466.96,
+  "AMGN": 473.63,
   "MSI": 552.97,
   "VEEV": 273.62,
   "MAR": 425.82,
@@ -2522,7 +2522,7 @@
   "SHOP": "yahoo"
  },
  "status": {
-  "note": "2 action(s) at today's run",
+  "note": "next decision after 15:30 ET on trading days",
   "decisions": [
    {
     "ticker": "LLY",
@@ -2535,8 +2535,8 @@
     "decision": "BOUGHT: leader dip"
    }
   ],
-  "last_run": "2026-12-23T02:51:43+00:00",
-  "market_open": false,
+  "last_run": "2026-12-23T19:26:43+00:00",
+  "market_open": true,
   "last_daily": "2026-12-22T23:59:05+00:00"
  }
 }

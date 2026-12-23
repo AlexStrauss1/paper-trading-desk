@@ -234,27 +234,27 @@
   "DE": 658.96,
   "BNY": 149.66,
   "PYPL": 59.14,
-  "UNP": 284.78,
+  "UNP": 288.31,
   "CSX": 51.16,
   "BLK": 1134.03,
   "AMGN": 473.935,
   "EBAY": 104.835,
   "TMO": 694.51,
-  "DUK": 126.88,
-  "CL": 95.11,
-  "MAR": 400.42,
-  "MDLZ": 62.66,
-  "HLT": 351.15,
-  "WM": 237.75,
-  "ALL": 259.43,
-  "COST": 1047.7,
-  "AAPL": 341.54,
-  "CB": 359.12,
-  "GILD": 161.51,
-  "WMT": 122.94,
-  "JNJ": 254.42,
+  "DUK": 127.555,
+  "CL": 95.74,
+  "MAR": 399.195,
+  "MDLZ": 63.095,
+  "HLT": 351.1,
+  "WM": 238.96,
+  "ALL": 260.78,
+  "COST": 1047.895,
+  "AAPL": 342.915,
+  "CB": 360.1,
+  "GILD": 162.195,
+  "WMT": 123.26,
+  "JNJ": 255.656,
   "MCK": 1080.21,
-  "CMG": 36.81
+  "CMG": 36.93
  },
  "trades": [
   {
@@ -1678,7 +1678,7 @@
  "halted": false,
  "last_daily_run": "2026-12-22",
  "status": {
-  "note": "1 action(s) at today's run",
+  "note": "next decision after 15:30 ET on trading days",
   "decisions": [
    {
     "ticker": "MCK",
@@ -1686,8 +1686,8 @@
     "decision": "CLOSED: back to average"
    }
   ],
-  "last_run": "2026-12-23T02:51:43+00:00",
-  "market_open": false,
+  "last_run": "2026-12-23T19:26:43+00:00",
+  "market_open": true,
   "last_daily": "2026-12-22T23:59:07+00:00"
  },
  "price_sources": {
