@@ -219,19 +219,19 @@
   }
  },
  "last_prices": {
-  "ABBV": 290.92,
-  "LLY": 1331.8,
-  "KO": 93.48,
+  "ABBV": 290.74,
+  "LLY": 1329.23,
+  "KO": 93.59,
   "JNJ": 253.5,
-  "MO": 76.995,
-  "AAPL": 342.92,
-  "PG": 175.12,
-  "CL": 95.7,
-  "COST": 1047.38,
-  "CAH": 278.37,
+  "MO": 76.83,
+  "AAPL": 342.43,
+  "PG": 175.13,
+  "CL": 95.81,
+  "COST": 1046.57,
+  "CAH": 278.11,
   "HUM": 385.55,
-  "MCK": 1089.21,
-  "BRK-B": 586.275,
+  "MCK": 1086.48,
+  "BRK-B": 585.42,
   "CB": 381.39,
   "ADP": 321.89,
   "WM": 247.22,
@@ -239,7 +239,7 @@
   "ELV": 446.47,
   "DUK": 132.17,
   "CME": 319.37,
-  "DIS": 134.665,
+  "DIS": 134.94,
   "TGT": 178.7,
   "GILD": 178.29,
   "REGN": 1060.48,
@@ -249,20 +249,21 @@
   "MDLZ": 67.81,
   "PTC": 196.9,
   "OKTA": 232.17,
-  "PANW": 495.815,
-  "WELL": 258.65,
+  "PANW": 496.6,
+  "WELL": 262.81,
   "UPS": 119.13,
   "XEL": 82.41,
   "AMGN": 485.35,
   "MA": 677.43,
-  "V": 439.72,
+  "V": 440.76,
   "MAR": 432.09,
   "ICE": 184.09,
-  "AMT": 201.34,
-  "ANET": 230.46,
-  "CSCO": 131.45,
-  "FTNT": 196.73,
-  "TMO": 721.57
+  "AMT": 201.18,
+  "ANET": 231.83,
+  "CSCO": 131.09,
+  "FTNT": 199.41,
+  "TMO": 721.57,
+  "VZ": 50.86
  },
  "trades": [
   {
@@ -1174,15 +1175,47 @@
    "price": 196.73,
    "source": "auto",
    "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-23T23:50:16+00:00",
+   "ticker": "V",
+   "action": "buy",
+   "price": 440.76,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-23T23:50:16+00:00",
+   "ticker": "WELL",
+   "action": "buy",
+   "price": 262.81,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-23T23:50:16+00:00",
+   "ticker": "FTNT",
+   "action": "buy",
+   "price": 199.41,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-23T23:50:16+00:00",
+   "ticker": "VZ",
+   "action": "buy",
+   "price": 50.86,
+   "source": "auto",
+   "result": "rejected: not enough cash"
   }
  ],
  "day": {
-  "date": "2026-12-22",
-  "start_equity": 9548.604564500001,
+  "date": "2026-12-23",
+  "start_equity": 9604.700892500001,
   "trades": 0
  },
  "halted": false,
- "last_daily_run": "2026-12-22",
+ "last_daily_run": "2026-12-23",
  "price_sources": {
   "ABBV": "yahoo",
   "LLY": "yahoo",
@@ -1204,16 +1237,16 @@
   "CSCO": "yahoo"
  },
  "status": {
-  "note": "next decision after 15:30 ET on trading days",
+  "note": "1 action(s) at today's run",
   "decisions": [
    {
-    "ticker": "+3",
+    "ticker": "+4",
     "info": "",
-    "decision": "more signals, out of cash: MSI, WELL, FTNT"
+    "decision": "more signals, out of cash: V, WELL, FTNT, VZ"
    }
   ],
-  "last_run": "2026-12-23T19:31:34+00:00",
-  "market_open": true,
-  "last_daily": "2026-12-22T23:59:04+00:00"
+  "last_run": "2026-12-23T23:49:57+00:00",
+  "market_open": false,
+  "last_daily": "2026-12-23T23:50:16+00:00"
  }
 }

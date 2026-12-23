@@ -74,12 +74,12 @@
   "NVDA": 137.77,
   "HD": 330.11,
   "XOM": 158.67,
-  "FDX": 308.045,
+  "FDX": 309.44,
   "JPM": 290.2,
-  "CL": 95.7,
+  "CL": 95.81,
   "WMT": 125.72,
-  "GOOGL": 289.34,
-  "PFE": 26.425
+  "GOOGL": 289.42,
+  "PFE": 26.45
  },
  "trades": [
   {
@@ -431,7 +431,7 @@
   "trades": 1
  },
  "halted": false,
- "last_daily_run": "2026-12-22",
+ "last_daily_run": "2026-12-23",
  "price_sources": {
   "NVDA": "yahoo",
   "HD": "yahoo",
@@ -443,16 +443,10 @@
   "PFE": "yahoo"
  },
  "status": {
-  "note": "next decision after 15:30 ET on trading days",
-  "decisions": [
-   {
-    "ticker": "XOM",
-    "info": "158.67",
-    "decision": "CLOSED: held 20 trading days"
-   }
-  ],
-  "last_run": "2026-12-23T19:31:34+00:00",
-  "market_open": true,
-  "last_daily": "2026-12-22T23:59:07+00:00"
+  "note": "no signals today",
+  "decisions": [],
+  "last_run": "2026-12-23T23:49:57+00:00",
+  "market_open": false,
+  "last_daily": "2026-12-23T23:50:18+00:00"
  }
 }

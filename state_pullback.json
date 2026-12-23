@@ -1,5 +1,5 @@
 {
- "cash": 2004.8911851000005,
+ "cash": 6231.3300411,
  "positions": {
   "AMGN": {
    "qty": 4.3101,
@@ -28,34 +28,6 @@
    "trail": null,
    "tp": null,
    "sl": 151.0
-  },
-  "V": {
-   "qty": 4.8034,
-   "avg_price": 418.96,
-   "opened": "2026-12-16T21:30:11+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "leader pullback",
-   "entry_date": "2026-12-16",
-   "max_hold": 15,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": 389.63
-  },
-  "MCK": {
-   "qty": 1.9414,
-   "avg_price": 1036.58,
-   "opened": "2026-12-16T21:30:11+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "leader pullback",
-   "entry_date": "2026-12-16",
-   "max_hold": 15,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": 964.02
   }
  },
  "last_prices": {
@@ -68,10 +40,10 @@
   "HLT": 362.3,
   "MAR": 406.64,
   "KO": 92.78,
-  "AMGN": 473.69,
-  "TGT": 159.08,
-  "V": 440.6,
-  "MCK": 1089.21,
+  "AMGN": 473.88,
+  "TGT": 160.39,
+  "V": 440.76,
+  "MCK": 1086.48,
   "CAH": 264.35,
   "PTC": 195.9
  },
@@ -291,6 +263,30 @@
    "reason": "held 15 trading days",
    "pnl": -67.16,
    "pnl_pct": -3.29
+  },
+  {
+   "time": "2026-12-23T23:50:17+00:00",
+   "ticker": "V",
+   "side": "sell",
+   "qty": 4.8034,
+   "price": 440.76,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "new 10-day high",
+   "pnl": 104.71,
+   "pnl_pct": 5.2
+  },
+  {
+   "time": "2026-12-23T23:50:17+00:00",
+   "ticker": "MCK",
+   "side": "sell",
+   "qty": 1.9414,
+   "price": 1086.48,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "new 10-day high",
+   "pnl": 96.88,
+   "pnl_pct": 4.81
   }
  ],
  "events": [
@@ -501,15 +497,31 @@
    "price": 92.78,
    "source": "auto",
    "result": "filled sell 21.252 @ 92.78 (held 15 trading days)"
+  },
+  {
+   "time": "2026-12-23T23:50:17+00:00",
+   "ticker": "V",
+   "action": "sell",
+   "price": 440.76,
+   "source": "auto",
+   "result": "filled sell 4.8034 @ 440.76 (new 10-day high)"
+  },
+  {
+   "time": "2026-12-23T23:50:17+00:00",
+   "ticker": "MCK",
+   "action": "sell",
+   "price": 1086.48,
+   "source": "auto",
+   "result": "filled sell 1.9414 @ 1086.48 (new 10-day high)"
   }
  ],
  "day": {
-  "date": "2026-12-21",
-  "start_equity": 10138.6826321,
-  "trades": 1
+  "date": "2026-12-23",
+  "start_equity": 10261.7059671,
+  "trades": 2
  },
  "halted": false,
- "last_daily_run": "2026-12-22",
+ "last_daily_run": "2026-12-23",
  "price_sources": {
   "MRNA": "yahoo",
   "VEEV": "yahoo",
@@ -524,10 +536,21 @@
   "MCK": "yahoo"
  },
  "status": {
-  "note": "next decision after 15:30 ET on trading days",
-  "decisions": [],
-  "last_run": "2026-12-23T19:31:34+00:00",
-  "market_open": true,
-  "last_daily": "2026-12-22T23:59:05+00:00"
+  "note": "2 action(s) at today's run",
+  "decisions": [
+   {
+    "ticker": "V",
+    "info": "440.76",
+    "decision": "CLOSED: new 10-day high"
+   },
+   {
+    "ticker": "MCK",
+    "info": "1086.48",
+    "decision": "CLOSED: new 10-day high"
+   }
+  ],
+  "last_run": "2026-12-23T23:49:57+00:00",
+  "market_open": false,
+  "last_daily": "2026-12-23T23:50:17+00:00"
  }
 }

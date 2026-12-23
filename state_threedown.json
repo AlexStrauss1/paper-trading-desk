@@ -82,7 +82,7 @@
   "VEEV": 274.73,
   "ILMN": 210.01,
   "DE": 633.227,
-  "VRTX": 523.06,
+  "VRTX": 522.31,
   "HPE": 42.445,
   "GM": 83.37,
   "LMT": 582.65,
@@ -124,7 +124,7 @@
   "ICE": 176.31,
   "BLK": 1139.51,
   "COR": 351.93,
-  "ACN": 224.715,
+  "ACN": 223.89,
   "BMY": 59.56,
   "JPM": 324.13,
   "XEL": 77.56,
@@ -150,7 +150,7 @@
   "FDX": 314.64,
   "MDLZ": 65.69,
   "WM": 236.37,
-  "MDT": 92.945,
+  "MDT": 93.34,
   "HUM": 425.89,
   "CME": 312.28,
   "KMB": 102.83,
@@ -177,7 +177,7 @@
   "UNP": 281.92,
   "NOC": 560.67,
   "MCD": 282.6,
-  "HLT": 350.88,
+  "HLT": 351.93,
   "ALL": 251.97,
   "RCL": 325.23,
   "CMCSA": 26.62,
@@ -185,7 +185,7 @@
   "SHW": 340.77,
   "CMG": 35.73,
   "TDG": 1236.03,
-  "MPWR": 1426.39
+  "MPWR": 1449.62
  },
  "trades": [
   {
@@ -5653,7 +5653,7 @@
   "trades": 3
  },
  "halted": false,
- "last_daily_run": "2026-12-22",
+ "last_daily_run": "2026-12-23",
  "price_sources": {
   "TMO": "yahoo",
   "MMM": "yahoo",
@@ -5753,26 +5753,10 @@
   "MPWR": "yahoo"
  },
  "status": {
-  "note": "next decision after 15:30 ET on trading days",
-  "decisions": [
-   {
-    "ticker": "LLY",
-    "info": "1321.72",
-    "decision": "CLOSED: closed above prior high"
-   },
-   {
-    "ticker": "VRTX",
-    "info": "517.44",
-    "decision": "BOUGHT: 3 down days"
-   },
-   {
-    "ticker": "MPWR",
-    "info": "1418.26",
-    "decision": "BOUGHT: 3 down days"
-   }
-  ],
-  "last_run": "2026-12-23T19:31:34+00:00",
-  "market_open": true,
-  "last_daily": "2026-12-22T23:59:05+00:00"
+  "note": "no signals today",
+  "decisions": [],
+  "last_run": "2026-12-23T23:49:57+00:00",
+  "market_open": false,
+  "last_daily": "2026-12-23T23:50:17+00:00"
  }
 }

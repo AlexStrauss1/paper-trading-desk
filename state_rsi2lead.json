@@ -1,25 +1,10 @@
 {
- "cash": 9624.750584199994,
- "positions": {
-  "AMGN": {
-   "qty": 0.5285,
-   "avg_price": 466.96,
-   "opened": "2026-12-22T23:59:05+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "leader dip",
-   "entry_date": "2026-12-22",
-   "max_hold": 10,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": null
-  }
- },
+ "cash": 9875.196164199993,
+ "positions": {},
  "last_prices": {
   "MRNA": 242.05,
   "TGT": 163.19,
-  "AMGN": 473.69,
+  "AMGN": 473.88,
   "MSI": 552.97,
   "VEEV": 273.62,
   "MAR": 425.82,
@@ -1453,6 +1438,18 @@
    "broker": "sim",
    "source": "auto",
    "reason": "leader dip"
+  },
+  {
+   "time": "2026-12-23T23:50:17+00:00",
+   "ticker": "AMGN",
+   "side": "sell",
+   "qty": 0.5285,
+   "price": 473.88,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "bounced",
+   "pnl": 3.66,
+   "pnl_pct": 1.48
   }
  ],
  "events": [
@@ -2471,15 +2468,23 @@
    "price": 466.96,
    "source": "auto",
    "result": "filled buy 0.5285 @ 466.96 (leader dip)"
+  },
+  {
+   "time": "2026-12-23T23:50:17+00:00",
+   "ticker": "AMGN",
+   "action": "sell",
+   "price": 473.88,
+   "source": "auto",
+   "result": "filled sell 0.5285 @ 473.88 (bounced)"
   }
  ],
  "day": {
-  "date": "2026-12-22",
-  "start_equity": 9871.538944199994,
-  "trades": 2
+  "date": "2026-12-23",
+  "start_equity": 9875.196164199993,
+  "trades": 1
  },
  "halted": false,
- "last_daily_run": "2026-12-22",
+ "last_daily_run": "2026-12-23",
  "price_sources": {
   "MRNA": "yahoo",
   "TGT": "yahoo",
@@ -2522,21 +2527,16 @@
   "SHOP": "yahoo"
  },
  "status": {
-  "note": "next decision after 15:30 ET on trading days",
+  "note": "1 action(s) at today's run",
   "decisions": [
    {
-    "ticker": "LLY",
-    "info": "1321.72",
-    "decision": "CLOSED: bounced"
-   },
-   {
     "ticker": "AMGN",
-    "info": "466.96",
-    "decision": "BOUGHT: leader dip"
+    "info": "473.88",
+    "decision": "CLOSED: bounced"
    }
   ],
-  "last_run": "2026-12-23T19:31:34+00:00",
-  "market_open": true,
-  "last_daily": "2026-12-22T23:59:05+00:00"
+  "last_run": "2026-12-23T23:49:57+00:00",
+  "market_open": false,
+  "last_daily": "2026-12-23T23:50:17+00:00"
  }
 }
