@@ -62,14 +62,14 @@
   "PCG": 14.43,
   "ABBV": 291.1,
   "SO": 90.74,
-  "WELL": 262.81,
+  "WELL": 266.81,
   "RTX": 196.61,
   "XEL": 80.91,
   "CMCSA": 25.59,
   "CMG": 37.245,
-  "CCL": 30.4,
-  "T": 24.18,
-  "NFLX": 64.75
+  "CCL": 30.51,
+  "T": 24.44,
+  "NFLX": 65.59
  },
  "trades": [
   {
@@ -421,9 +421,9 @@
  "halted": false,
  "last_daily_run": "2026-12-23",
  "status": {
-  "note": "no signals today",
+  "note": "next decision after 15:30 ET on trading days",
   "decisions": [],
-  "last_run": "2026-12-24T02:54:17+00:00",
+  "last_run": "2026-12-24T19:21:56+00:00",
   "market_open": false,
   "last_daily": "2026-12-23T23:50:17+00:00"
  },
