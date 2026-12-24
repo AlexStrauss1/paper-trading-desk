@@ -1,20 +1,6 @@
 {
- "cash": 6231.3300411,
+ "cash": 8284.8340851,
  "positions": {
-  "AMGN": {
-   "qty": 4.3101,
-   "avg_price": 466.91,
-   "opened": "2026-12-16T21:30:11+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "leader pullback",
-   "entry_date": "2026-12-16",
-   "max_hold": 15,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": 434.23
-  },
   "TGT": {
    "qty": 12.3942,
    "avg_price": 162.37,
@@ -287,6 +273,18 @@
    "reason": "new 10-day high",
    "pnl": 96.88,
    "pnl_pct": 4.81
+  },
+  {
+   "time": "2026-12-24T23:42:49+00:00",
+   "ticker": "AMGN",
+   "side": "sell",
+   "qty": 4.3101,
+   "price": 476.44,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "new 10-day high",
+   "pnl": 41.08,
+   "pnl_pct": 2.04
   }
  ],
  "events": [
@@ -513,15 +511,23 @@
    "price": 1086.48,
    "source": "auto",
    "result": "filled sell 1.9414 @ 1086.48 (new 10-day high)"
+  },
+  {
+   "time": "2026-12-24T23:42:49+00:00",
+   "ticker": "AMGN",
+   "action": "sell",
+   "price": 476.44,
+   "source": "auto",
+   "result": "filled sell 4.3101 @ 476.44 (new 10-day high)"
   }
  ],
  "day": {
-  "date": "2026-12-23",
-  "start_equity": 10261.7059671,
-  "trades": 2
+  "date": "2026-12-24",
+  "start_equity": 10242.4979751,
+  "trades": 1
  },
  "halted": false,
- "last_daily_run": "2026-12-23",
+ "last_daily_run": "2026-12-24",
  "price_sources": {
   "MRNA": "yahoo",
   "VEEV": "yahoo",
@@ -536,21 +542,16 @@
   "MCK": "yahoo"
  },
  "status": {
-  "note": "next decision after 15:30 ET on trading days",
+  "note": "1 action(s) at today's run",
   "decisions": [
    {
-    "ticker": "V",
-    "info": "440.76",
-    "decision": "CLOSED: new 10-day high"
-   },
-   {
-    "ticker": "MCK",
-    "info": "1086.48",
+    "ticker": "AMGN",
+    "info": "476.44",
     "decision": "CLOSED: new 10-day high"
    }
   ],
-  "last_run": "2026-12-24T19:28:16+00:00",
+  "last_run": "2026-12-24T23:42:23+00:00",
   "market_open": false,
-  "last_daily": "2026-12-23T23:50:17+00:00"
+  "last_daily": "2026-12-24T23:42:49+00:00"
  }
 }

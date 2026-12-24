@@ -1,20 +1,6 @@
 {
- "cash": 8651.292242400006,
+ "cash": 9400.660940400006,
  "positions": {
-  "HLT": {
-   "qty": 0.6928,
-   "avg_price": 350.29,
-   "opened": "2026-12-16T21:30:11+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "3 down days",
-   "entry_date": "2026-12-16",
-   "max_hold": 7,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": 322.27
-  },
   "ACN": {
    "qty": 1.0986,
    "avg_price": 220.9,
@@ -28,34 +14,6 @@
    "trail": null,
    "tp": null,
    "sl": 203.23
-  },
-  "MDT": {
-   "qty": 2.663,
-   "avg_price": 92.7,
-   "opened": "2026-12-21T21:25:54+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "3 down days",
-   "entry_date": "2026-12-21",
-   "max_hold": 7,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": 85.28
-  },
-  "VRTX": {
-   "qty": 0.4774,
-   "avg_price": 517.44,
-   "opened": "2026-12-22T23:59:05+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "3 down days",
-   "entry_date": "2026-12-22",
-   "max_hold": 7,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": 476.04
   },
   "MPWR": {
    "qty": 0.1741,
@@ -2987,6 +2945,42 @@
    "broker": "sim",
    "source": "auto",
    "reason": "3 down days"
+  },
+  {
+   "time": "2026-12-24T23:42:49+00:00",
+   "ticker": "HLT",
+   "side": "sell",
+   "qty": 0.6928,
+   "price": 357.28,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "closed above prior high",
+   "pnl": 4.84,
+   "pnl_pct": 2.0
+  },
+  {
+   "time": "2026-12-24T23:42:49+00:00",
+   "ticker": "MDT",
+   "side": "sell",
+   "qty": 2.663,
+   "price": 94.26,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "closed above prior high",
+   "pnl": 4.15,
+   "pnl_pct": 1.68
+  },
+  {
+   "time": "2026-12-24T23:42:49+00:00",
+   "ticker": "VRTX",
+   "side": "sell",
+   "qty": 0.4774,
+   "price": 525.41,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "closed above prior high",
+   "pnl": 3.8,
+   "pnl_pct": 1.54
   }
  ],
  "events": [
@@ -5645,15 +5639,39 @@
    "price": 1418.26,
    "source": "auto",
    "result": "filled buy 0.1741 @ 1418.26 (3 down days)"
+  },
+  {
+   "time": "2026-12-24T23:42:49+00:00",
+   "ticker": "HLT",
+   "action": "sell",
+   "price": 357.28,
+   "source": "auto",
+   "result": "filled sell 0.6928 @ 357.28 (closed above prior high)"
+  },
+  {
+   "time": "2026-12-24T23:42:49+00:00",
+   "ticker": "MDT",
+   "action": "sell",
+   "price": 94.26,
+   "source": "auto",
+   "result": "filled sell 2.663 @ 94.26 (closed above prior high)"
+  },
+  {
+   "time": "2026-12-24T23:42:49+00:00",
+   "ticker": "VRTX",
+   "action": "sell",
+   "price": 525.41,
+   "source": "auto",
+   "result": "filled sell 0.4774 @ 525.41 (closed above prior high)"
   }
  ],
  "day": {
-  "date": "2026-12-22",
-  "start_equity": 9882.250934400006,
+  "date": "2026-12-24",
+  "start_equity": 9898.561383400007,
   "trades": 3
  },
  "halted": false,
- "last_daily_run": "2026-12-23",
+ "last_daily_run": "2026-12-24",
  "price_sources": {
   "TMO": "yahoo",
   "MMM": "yahoo",
@@ -5753,10 +5771,26 @@
   "MPWR": "yahoo"
  },
  "status": {
-  "note": "next decision after 15:30 ET on trading days",
-  "decisions": [],
-  "last_run": "2026-12-24T19:28:16+00:00",
+  "note": "3 action(s) at today's run",
+  "decisions": [
+   {
+    "ticker": "HLT",
+    "info": "357.28",
+    "decision": "CLOSED: closed above prior high"
+   },
+   {
+    "ticker": "MDT",
+    "info": "94.26",
+    "decision": "CLOSED: closed above prior high"
+   },
+   {
+    "ticker": "VRTX",
+    "info": "525.41",
+    "decision": "CLOSED: closed above prior high"
+   }
+  ],
+  "last_run": "2026-12-24T23:42:23+00:00",
   "market_open": false,
-  "last_daily": "2026-12-23T23:50:17+00:00"
+  "last_daily": "2026-12-24T23:42:49+00:00"
  }
 }

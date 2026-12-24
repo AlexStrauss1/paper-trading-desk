@@ -1,5 +1,5 @@
 {
- "cash": 5827.909366,
+ "cash": 4839.87697,
  "positions": {
   "WELL": {
    "qty": 4.0082,
@@ -56,6 +56,20 @@
    "trail": null,
    "tp": null,
    "sl": 58.02
+  },
+  "RTX": {
+   "qty": 4.6742,
+   "avg_price": 211.38,
+   "opened": "2026-12-24T23:42:49+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "squeeze breakout",
+   "entry_date": "2026-12-24",
+   "max_hold": 20,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": 194.47
   }
  },
  "last_prices": {
@@ -63,7 +77,7 @@
   "ABBV": 291.1,
   "SO": 90.74,
   "WELL": 266.81,
-  "RTX": 196.61,
+  "RTX": 211.38,
   "XEL": 80.91,
   "CMCSA": 25.59,
   "CMG": 37.245,
@@ -265,6 +279,16 @@
    "broker": "sim",
    "source": "auto",
    "reason": "squeeze breakout"
+  },
+  {
+   "time": "2026-12-24T23:42:49+00:00",
+   "ticker": "RTX",
+   "side": "buy",
+   "qty": 4.6742,
+   "price": 211.38,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "squeeze breakout"
   }
  ],
  "events": [
@@ -411,21 +435,35 @@
    "price": 63.07,
    "source": "auto",
    "result": "filled buy 15.504 @ 63.07 (squeeze breakout)"
+  },
+  {
+   "time": "2026-12-24T23:42:49+00:00",
+   "ticker": "RTX",
+   "action": "buy",
+   "price": 211.38,
+   "source": "auto",
+   "result": "filled buy 4.6742 @ 211.38 (squeeze breakout)"
   }
  ],
  "day": {
-  "date": "2026-12-21",
-  "start_equity": 9778.431288,
+  "date": "2026-12-24",
+  "start_equity": 9880.459532,
   "trades": 1
  },
  "halted": false,
- "last_daily_run": "2026-12-23",
+ "last_daily_run": "2026-12-24",
  "status": {
-  "note": "next decision after 15:30 ET on trading days",
-  "decisions": [],
-  "last_run": "2026-12-24T19:28:16+00:00",
+  "note": "1 action(s) at today's run",
+  "decisions": [
+   {
+    "ticker": "RTX",
+    "info": "211.38",
+    "decision": "BOUGHT: squeeze breakout"
+   }
+  ],
+  "last_run": "2026-12-24T23:42:23+00:00",
   "market_open": false,
-  "last_daily": "2026-12-23T23:50:17+00:00"
+  "last_daily": "2026-12-24T23:42:49+00:00"
  },
  "price_sources": {
   "PCG": "yahoo",

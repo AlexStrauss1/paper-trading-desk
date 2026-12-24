@@ -1,20 +1,6 @@
 {
- "cash": 6585.411716299999,
+ "cash": 7636.017858299998,
  "positions": {
-  "DUK": {
-   "qty": 2.0305,
-   "avg_price": 123.92,
-   "opened": "2026-12-16T21:30:13+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "below lower band",
-   "entry_date": "2026-12-16",
-   "max_hold": 10,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": 114.01
-  },
   "CL": {
    "qty": 2.6697,
    "avg_price": 94.25,
@@ -71,20 +57,6 @@
    "tp": null,
    "sl": 322.27
   },
-  "WM": {
-   "qty": 1.0738,
-   "avg_price": 234.32,
-   "opened": "2026-12-16T21:30:13+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "below lower band",
-   "entry_date": "2026-12-16",
-   "max_hold": 10,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": 215.57
-  },
   "COST": {
    "qty": 0.2482,
    "avg_price": 1013.51,
@@ -98,20 +70,6 @@
    "trail": null,
    "tp": null,
    "sl": 932.43
-  },
-  "AAPL": {
-   "qty": 0.7704,
-   "avg_price": 326.57,
-   "opened": "2026-12-16T21:30:13+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "below lower band",
-   "entry_date": "2026-12-16",
-   "max_hold": 10,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": 300.44
   },
   "CB": {
    "qty": 0.722,
@@ -154,20 +112,6 @@
    "trail": null,
    "tp": null,
    "sl": 253.69
-  },
-  "WMT": {
-   "qty": 2.1068,
-   "avg_price": 119.43,
-   "opened": "2026-12-16T21:30:13+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "below lower band",
-   "entry_date": "2026-12-16",
-   "max_hold": 10,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": 109.88
   },
   "JNJ": {
    "qty": 0.9925,
@@ -1064,6 +1008,54 @@
    "reason": "back to average",
    "pnl": 16.46,
    "pnl_pct": 6.54
+  },
+  {
+   "time": "2026-12-24T23:42:51+00:00",
+   "ticker": "DUK",
+   "side": "sell",
+   "qty": 2.0305,
+   "price": 129.14,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "back to average",
+   "pnl": 10.6,
+   "pnl_pct": 4.21
+  },
+  {
+   "time": "2026-12-24T23:42:51+00:00",
+   "ticker": "WM",
+   "side": "sell",
+   "qty": 1.0738,
+   "price": 241.52,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "back to average",
+   "pnl": 7.73,
+   "pnl_pct": 3.07
+  },
+  {
+   "time": "2026-12-24T23:42:51+00:00",
+   "ticker": "AAPL",
+   "side": "sell",
+   "qty": 0.7704,
+   "price": 345.67,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "back to average",
+   "pnl": 14.71,
+   "pnl_pct": 5.85
+  },
+  {
+   "time": "2026-12-24T23:42:51+00:00",
+   "ticker": "WMT",
+   "side": "sell",
+   "qty": 2.1068,
+   "price": 124.71,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "back to average",
+   "pnl": 11.12,
+   "pnl_pct": 4.42
   }
  ],
  "events": [
@@ -1674,27 +1666,74 @@
    "price": 260.9,
    "source": "auto",
    "result": "filled sell 1.0275 @ 260.9 (back to average)"
+  },
+  {
+   "time": "2026-12-24T23:42:51+00:00",
+   "ticker": "DUK",
+   "action": "sell",
+   "price": 129.14,
+   "source": "auto",
+   "result": "filled sell 2.0305 @ 129.14 (back to average)"
+  },
+  {
+   "time": "2026-12-24T23:42:51+00:00",
+   "ticker": "WM",
+   "action": "sell",
+   "price": 241.52,
+   "source": "auto",
+   "result": "filled sell 1.0738 @ 241.52 (back to average)"
+  },
+  {
+   "time": "2026-12-24T23:42:51+00:00",
+   "ticker": "AAPL",
+   "action": "sell",
+   "price": 345.67,
+   "source": "auto",
+   "result": "filled sell 0.7704 @ 345.67 (back to average)"
+  },
+  {
+   "time": "2026-12-24T23:42:51+00:00",
+   "ticker": "WMT",
+   "action": "sell",
+   "price": 124.71,
+   "source": "auto",
+   "result": "filled sell 2.1068 @ 124.71 (back to average)"
   }
  ],
  "day": {
-  "date": "2026-12-23",
-  "start_equity": 10211.9191823,
-  "trades": 1
+  "date": "2026-12-24",
+  "start_equity": 10242.6469523,
+  "trades": 4
  },
  "halted": false,
- "last_daily_run": "2026-12-23",
+ "last_daily_run": "2026-12-24",
  "status": {
-  "note": "next decision after 15:30 ET on trading days",
+  "note": "4 action(s) at today's run",
   "decisions": [
    {
-    "ticker": "ALL",
-    "info": "260.90",
+    "ticker": "DUK",
+    "info": "129.14",
+    "decision": "CLOSED: back to average"
+   },
+   {
+    "ticker": "WM",
+    "info": "241.52",
+    "decision": "CLOSED: back to average"
+   },
+   {
+    "ticker": "AAPL",
+    "info": "345.67",
+    "decision": "CLOSED: back to average"
+   },
+   {
+    "ticker": "WMT",
+    "info": "124.71",
     "decision": "CLOSED: back to average"
    }
   ],
-  "last_run": "2026-12-24T19:28:16+00:00",
+  "last_run": "2026-12-24T23:42:23+00:00",
   "market_open": false,
-  "last_daily": "2026-12-23T23:50:18+00:00"
+  "last_daily": "2026-12-24T23:42:51+00:00"
  },
  "price_sources": {
   "VEEV": "yahoo",

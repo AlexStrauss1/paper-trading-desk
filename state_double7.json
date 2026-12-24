@@ -1,70 +1,14 @@
 {
- "cash": 4892.853310599999,
+ "cash": 8842.056205599998,
  "positions": {
-  "JNJ": {
-   "qty": 3.7895,
-   "avg_price": 264.38,
-   "opened": "2026-12-03T21:46:11+00:00",
+  "TGT": {
+   "qty": 6.2199,
+   "avg_price": 157.95,
+   "opened": "2026-12-24T23:42:49+00:00",
    "side": "long",
    "source": "auto",
    "reason": "7-day low",
-   "entry_date": "2026-12-03",
-   "max_hold": 15,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": null
-  },
-  "PTC": {
-   "qty": 4.961,
-   "avg_price": 195.9,
-   "opened": "2026-12-18T21:49:33+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "7-day low",
-   "entry_date": "2026-12-18",
-   "max_hold": 15,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": null
-  },
-  "LLY": {
-   "qty": 0.739,
-   "avg_price": 1315.0,
-   "opened": "2026-12-18T21:49:33+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "7-day low",
-   "entry_date": "2026-12-18",
-   "max_hold": 15,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": null
-  },
-  "HD": {
-   "qty": 2.9597,
-   "avg_price": 327.56,
-   "opened": "2026-12-21T21:25:54+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "7-day low",
-   "entry_date": "2026-12-21",
-   "max_hold": 15,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": null
-  },
-  "KMB": {
-   "qty": 9.6422,
-   "avg_price": 101.2,
-   "opened": "2026-12-22T23:59:05+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "7-day low",
-   "entry_date": "2026-12-22",
+   "entry_date": "2026-12-24",
    "max_hold": 15,
    "meta": null,
    "trail": null,
@@ -94,7 +38,7 @@
   "SNPS": 441.33,
   "ISRG": 430.53,
   "OKTA": 174.54,
-  "TGT": 159.5,
+  "TGT": 157.95,
   "ABBV": 283.54,
   "JNJ": 257.76,
   "MSI": 519.29,
@@ -823,6 +767,76 @@
    "reason": "7-day high",
    "pnl": 4.6,
    "pnl_pct": 0.48
+  },
+  {
+   "time": "2026-12-24T23:42:49+00:00",
+   "ticker": "JNJ",
+   "side": "sell",
+   "qty": 3.7895,
+   "price": 257.76,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "7-day high",
+   "pnl": -25.09,
+   "pnl_pct": -2.5
+  },
+  {
+   "time": "2026-12-24T23:42:49+00:00",
+   "ticker": "PTC",
+   "side": "sell",
+   "qty": 4.961,
+   "price": 196.94,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "7-day high",
+   "pnl": 5.16,
+   "pnl_pct": 0.53
+  },
+  {
+   "time": "2026-12-24T23:42:49+00:00",
+   "ticker": "LLY",
+   "side": "sell",
+   "qty": 0.739,
+   "price": 1349.81,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "7-day high",
+   "pnl": 25.72,
+   "pnl_pct": 2.65
+  },
+  {
+   "time": "2026-12-24T23:42:49+00:00",
+   "ticker": "HD",
+   "side": "sell",
+   "qty": 2.9597,
+   "price": 332.4,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "7-day high",
+   "pnl": 14.32,
+   "pnl_pct": 1.48
+  },
+  {
+   "time": "2026-12-24T23:42:49+00:00",
+   "ticker": "KMB",
+   "side": "sell",
+   "qty": 9.6422,
+   "price": 103.35,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "7-day high",
+   "pnl": 20.73,
+   "pnl_pct": 2.12
+  },
+  {
+   "time": "2026-12-24T23:42:49+00:00",
+   "ticker": "TGT",
+   "side": "buy",
+   "qty": 6.2199,
+   "price": 157.95,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "7-day low"
   }
  ],
  "events": [
@@ -4153,15 +4167,63 @@
    "price": 93.59,
    "source": "auto",
    "result": "filled sell 10.2258 @ 93.59 (7-day high)"
+  },
+  {
+   "time": "2026-12-24T23:42:49+00:00",
+   "ticker": "JNJ",
+   "action": "sell",
+   "price": 257.76,
+   "source": "auto",
+   "result": "filled sell 3.7895 @ 257.76 (7-day high)"
+  },
+  {
+   "time": "2026-12-24T23:42:49+00:00",
+   "ticker": "PTC",
+   "action": "sell",
+   "price": 196.94,
+   "source": "auto",
+   "result": "filled sell 4.961 @ 196.94 (7-day high)"
+  },
+  {
+   "time": "2026-12-24T23:42:49+00:00",
+   "ticker": "LLY",
+   "action": "sell",
+   "price": 1349.81,
+   "source": "auto",
+   "result": "filled sell 0.739 @ 1349.81 (7-day high)"
+  },
+  {
+   "time": "2026-12-24T23:42:49+00:00",
+   "ticker": "HD",
+   "action": "sell",
+   "price": 332.4,
+   "source": "auto",
+   "result": "filled sell 2.9597 @ 332.4 (7-day high)"
+  },
+  {
+   "time": "2026-12-24T23:42:49+00:00",
+   "ticker": "KMB",
+   "action": "sell",
+   "price": 103.35,
+   "source": "auto",
+   "result": "filled sell 9.6422 @ 103.35 (7-day high)"
+  },
+  {
+   "time": "2026-12-24T23:42:49+00:00",
+   "ticker": "TGT",
+   "action": "buy",
+   "price": 157.95,
+   "source": "auto",
+   "result": "filled buy 6.2199 @ 157.95 (7-day low)"
   }
  ],
  "day": {
-  "date": "2026-12-23",
-  "start_equity": 9780.1500466,
-  "trades": 1
+  "date": "2026-12-24",
+  "start_equity": 9824.4894106,
+  "trades": 6
  },
  "halted": false,
- "last_daily_run": "2026-12-23",
+ "last_daily_run": "2026-12-24",
  "price_sources": {
   "PFE": "yahoo",
   "MRNA": "yahoo",
@@ -4195,16 +4257,41 @@
   "KMB": "yahoo"
  },
  "status": {
-  "note": "next decision after 15:30 ET on trading days",
+  "note": "6 action(s) at today's run",
   "decisions": [
    {
-    "ticker": "KO",
-    "info": "93.59",
+    "ticker": "JNJ",
+    "info": "257.76",
     "decision": "CLOSED: 7-day high"
+   },
+   {
+    "ticker": "PTC",
+    "info": "196.94",
+    "decision": "CLOSED: 7-day high"
+   },
+   {
+    "ticker": "LLY",
+    "info": "1349.81",
+    "decision": "CLOSED: 7-day high"
+   },
+   {
+    "ticker": "HD",
+    "info": "332.40",
+    "decision": "CLOSED: 7-day high"
+   },
+   {
+    "ticker": "KMB",
+    "info": "103.35",
+    "decision": "CLOSED: 7-day high"
+   },
+   {
+    "ticker": "TGT",
+    "info": "157.95",
+    "decision": "BOUGHT: 7-day low"
    }
   ],
-  "last_run": "2026-12-24T19:28:16+00:00",
+  "last_run": "2026-12-24T23:42:23+00:00",
   "market_open": false,
-  "last_daily": "2026-12-23T23:50:17+00:00"
+  "last_daily": "2026-12-24T23:42:49+00:00"
  }
 }

@@ -1,23 +1,6 @@
 {
- "cash": 2089.447820500002,
+ "cash": 2128.613590500003,
  "positions": {
-  "FDX": {
-   "qty": 6.736,
-   "avg_price": 308.29,
-   "opened": "2026-11-24T21:27:50+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "FDX lags UPS",
-   "entry_date": "2026-11-24",
-   "max_hold": 20,
-   "meta": [
-    "UPS",
-    "FDX"
-   ],
-   "trail": null,
-   "tp": null,
-   "sl": 283.63
-  },
   "CL": {
    "qty": 21.1364,
    "avg_price": 98.46,
@@ -68,6 +51,23 @@
    "trail": null,
    "tp": null,
    "sl": 23.93
+  },
+  "KO": {
+   "qty": 21.889,
+   "avg_price": 94.07,
+   "opened": "2026-12-24T23:42:51+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "KO lags PEP",
+   "entry_date": "2026-12-24",
+   "max_hold": 20,
+   "meta": [
+    "KO",
+    "PEP"
+   ],
+   "trail": null,
+   "tp": null,
+   "sl": 86.54
   }
  },
  "last_prices": {
@@ -79,7 +79,8 @@
   "CL": 96.31,
   "WMT": 125.72,
   "GOOGL": 292.91,
-  "PFE": 26.71
+  "PFE": 26.71,
+  "KO": 94.07
  },
  "trades": [
   {
@@ -253,6 +254,28 @@
    "reason": "held 20 trading days",
    "pnl": 24.76,
    "pnl_pct": 1.2
+  },
+  {
+   "time": "2026-12-24T23:42:51+00:00",
+   "ticker": "FDX",
+   "side": "sell",
+   "qty": 6.736,
+   "price": 311.5,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "held 20 trading days",
+   "pnl": 21.62,
+   "pnl_pct": 1.04
+  },
+  {
+   "time": "2026-12-24T23:42:51+00:00",
+   "ticker": "KO",
+   "side": "buy",
+   "qty": 21.889,
+   "price": 94.07,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "KO lags PEP"
   }
  ],
  "events": [
@@ -423,15 +446,31 @@
    "price": 158.67,
    "source": "auto",
    "result": "filled sell 13.1685 @ 158.67 (held 20 trading days)"
+  },
+  {
+   "time": "2026-12-24T23:42:51+00:00",
+   "ticker": "FDX",
+   "action": "sell",
+   "price": 311.5,
+   "source": "auto",
+   "result": "filled sell 6.736 @ 311.5 (held 20 trading days)"
+  },
+  {
+   "time": "2026-12-24T23:42:51+00:00",
+   "ticker": "KO",
+   "action": "buy",
+   "price": 94.07,
+   "source": "auto",
+   "result": "filled buy 21.889 @ 94.07 (KO lags PEP)"
   }
  ],
  "day": {
-  "date": "2026-12-22",
-  "start_equity": 10176.429389500003,
-  "trades": 1
+  "date": "2026-12-24",
+  "start_equity": 10295.505299500002,
+  "trades": 2
  },
  "halted": false,
- "last_daily_run": "2026-12-23",
+ "last_daily_run": "2026-12-24",
  "price_sources": {
   "NVDA": "yahoo",
   "HD": "yahoo",
@@ -443,10 +482,21 @@
   "PFE": "yahoo"
  },
  "status": {
-  "note": "next decision after 15:30 ET on trading days",
-  "decisions": [],
-  "last_run": "2026-12-24T19:28:16+00:00",
+  "note": "2 action(s) at today's run",
+  "decisions": [
+   {
+    "ticker": "FDX",
+    "info": "311.50",
+    "decision": "CLOSED: held 20 trading days"
+   },
+   {
+    "ticker": "KO",
+    "info": "94.07",
+    "decision": "BOUGHT: KO lags PEP"
+   }
+  ],
+  "last_run": "2026-12-24T23:42:23+00:00",
   "market_open": false,
-  "last_daily": "2026-12-23T23:50:18+00:00"
+  "last_daily": "2026-12-24T23:42:51+00:00"
  }
 }

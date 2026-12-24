@@ -2484,7 +2484,7 @@
   "trades": 1
  },
  "halted": false,
- "last_daily_run": "2026-12-23",
+ "last_daily_run": "2026-12-24",
  "price_sources": {
   "MRNA": "yahoo",
   "TGT": "yahoo",
@@ -2527,16 +2527,10 @@
   "SHOP": "yahoo"
  },
  "status": {
-  "note": "next decision after 15:30 ET on trading days",
-  "decisions": [
-   {
-    "ticker": "AMGN",
-    "info": "473.88",
-    "decision": "CLOSED: bounced"
-   }
-  ],
-  "last_run": "2026-12-24T19:28:16+00:00",
+  "note": "no signals today",
+  "decisions": [],
+  "last_run": "2026-12-24T23:42:23+00:00",
   "market_open": false,
-  "last_daily": "2026-12-23T23:50:17+00:00"
+  "last_daily": "2026-12-24T23:42:49+00:00"
  }
 }
