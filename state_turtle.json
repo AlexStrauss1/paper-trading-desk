@@ -4479,7 +4479,8 @@
   "PANW": "yahoo",
   "V": "yahoo",
   "ABNB": "yahoo",
-  "P": "yahoo"
+  "P": "yahoo",
+  "MSI": "yahoo"
  },
  "status": {
   "note": "3 action(s) at today's run",
@@ -4500,7 +4501,7 @@
     "decision": "more signals, out of cash: PTC, PSX, DIS, MCK, WELL, FTNT, ANET, MA\u2026"
    }
   ],
-  "last_run": "2026-12-24T23:42:23+00:00",
+  "last_run": "2026-12-25T02:44:35+00:00",
   "market_open": false,
   "last_daily": "2026-12-24T23:42:49+00:00"
  }
