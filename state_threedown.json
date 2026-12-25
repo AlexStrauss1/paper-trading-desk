@@ -5771,7 +5771,7 @@
   "MPWR": "yahoo"
  },
  "status": {
-  "note": "3 action(s) at today's run",
+  "note": "next decision after 15:30 ET on trading days",
   "decisions": [
    {
     "ticker": "HLT",
@@ -5789,7 +5789,7 @@
     "decision": "CLOSED: closed above prior high"
    }
   ],
-  "last_run": "2026-12-25T02:44:35+00:00",
+  "last_run": "2026-12-25T19:11:01+00:00",
   "market_open": false,
   "last_daily": "2026-12-24T23:42:49+00:00"
  }
