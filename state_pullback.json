@@ -1,5 +1,5 @@
 {
- "cash": 8284.8340851,
+ "cash": 6225.8853610999995,
  "positions": {
   "TGT": {
    "qty": 12.3942,
@@ -14,10 +14,24 @@
    "trail": null,
    "tp": null,
    "sl": 151.0
+  },
+  "MRNA": {
+   "qty": 8.7682,
+   "avg_price": 234.82,
+   "opened": "2026-12-28T23:11:12+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "leader pullback",
+   "entry_date": "2026-12-28",
+   "max_hold": 15,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": 218.38
   }
  },
  "last_prices": {
-  "MRNA": 243.8,
+  "MRNA": 234.82,
   "VEEV": 279.095,
   "TRV": 406.76,
   "ABBV": 300.28,
@@ -27,7 +41,7 @@
   "MAR": 406.64,
   "KO": 92.78,
   "AMGN": 476.44,
-  "TGT": 157.95,
+  "TGT": 162.17,
   "V": 440.76,
   "MCK": 1086.48,
   "CAH": 264.35,
@@ -285,6 +299,16 @@
    "reason": "new 10-day high",
    "pnl": 41.08,
    "pnl_pct": 2.04
+  },
+  {
+   "time": "2026-12-28T23:11:12+00:00",
+   "ticker": "MRNA",
+   "side": "buy",
+   "qty": 8.7682,
+   "price": 234.82,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "leader pullback"
   }
  ],
  "events": [
@@ -519,15 +543,23 @@
    "price": 476.44,
    "source": "auto",
    "result": "filled sell 4.3101 @ 476.44 (new 10-day high)"
+  },
+  {
+   "time": "2026-12-28T23:11:12+00:00",
+   "ticker": "MRNA",
+   "action": "buy",
+   "price": 234.82,
+   "source": "auto",
+   "result": "filled buy 8.7682 @ 234.82 (leader pullback)"
   }
  ],
  "day": {
-  "date": "2026-12-24",
-  "start_equity": 10242.4979751,
+  "date": "2026-12-28",
+  "start_equity": 10294.801499099998,
   "trades": 1
  },
  "halted": false,
- "last_daily_run": "2026-12-24",
+ "last_daily_run": "2026-12-28",
  "price_sources": {
   "MRNA": "yahoo",
   "VEEV": "yahoo",
@@ -542,16 +574,16 @@
   "MCK": "yahoo"
  },
  "status": {
-  "note": "next decision after 15:30 ET on trading days",
+  "note": "1 action(s) at today's run",
   "decisions": [
    {
-    "ticker": "AMGN",
-    "info": "476.44",
-    "decision": "CLOSED: new 10-day high"
+    "ticker": "MRNA",
+    "info": "234.82",
+    "decision": "BOUGHT: leader pullback"
    }
   ],
-  "last_run": "2026-12-26T02:36:26+00:00",
+  "last_run": "2026-12-28T23:10:44+00:00",
   "market_open": false,
-  "last_daily": "2026-12-24T23:42:49+00:00"
+  "last_daily": "2026-12-28T23:11:12+00:00"
  }
 }

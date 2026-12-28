@@ -1,5 +1,5 @@
 {
- "cash": 8842.056205599998,
+ "cash": 5886.868163599997,
  "positions": {
   "TGT": {
    "qty": 6.2199,
@@ -14,11 +14,53 @@
    "trail": null,
    "tp": null,
    "sl": null
+  },
+  "MRNA": {
+   "qty": 4.195,
+   "avg_price": 234.82,
+   "opened": "2026-12-28T23:11:12+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "7-day low",
+   "entry_date": "2026-12-28",
+   "max_hold": 15,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": null
+  },
+  "ABNB": {
+   "qty": 5.3994,
+   "avg_price": 182.44,
+   "opened": "2026-12-28T23:11:12+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "7-day low",
+   "entry_date": "2026-12-28",
+   "max_hold": 15,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": null
+  },
+  "RCL": {
+   "qty": 3.2582,
+   "avg_price": 302.33,
+   "opened": "2026-12-28T23:11:12+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "7-day low",
+   "entry_date": "2026-12-28",
+   "max_hold": 15,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": null
   }
  },
  "last_prices": {
   "PFE": 28.52,
-  "MRNA": 227.38,
+  "MRNA": 234.82,
   "MRK": 134.27,
   "TMO": 695.62,
   "VEEV": 274.73,
@@ -27,7 +69,7 @@
   "ACN": 213.98,
   "VRTX": 516.94,
   "DHR": 220.44,
-  "RCL": 306.17,
+  "RCL": 302.33,
   "GM": 81.58,
   "MMM": 177.98,
   "MSFT": 450.0,
@@ -38,7 +80,7 @@
   "SNPS": 441.33,
   "ISRG": 430.53,
   "OKTA": 174.54,
-  "TGT": 157.95,
+  "TGT": 162.17,
   "ABBV": 283.54,
   "JNJ": 257.76,
   "MSI": 519.29,
@@ -50,7 +92,7 @@
   "CRWD": 208.33,
   "EBAY": 101.08,
   "PTC": 196.94,
-  "ABNB": 170.36,
+  "ABNB": 182.44,
   "DAL": 79.4,
   "LIN": 502.56,
   "BNY": 140.61,
@@ -834,6 +876,36 @@
    "side": "buy",
    "qty": 6.2199,
    "price": 157.95,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "7-day low"
+  },
+  {
+   "time": "2026-12-28T23:11:12+00:00",
+   "ticker": "MRNA",
+   "side": "buy",
+   "qty": 4.195,
+   "price": 234.82,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "7-day low"
+  },
+  {
+   "time": "2026-12-28T23:11:12+00:00",
+   "ticker": "ABNB",
+   "side": "buy",
+   "qty": 5.3994,
+   "price": 182.44,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "7-day low"
+  },
+  {
+   "time": "2026-12-28T23:11:12+00:00",
+   "ticker": "RCL",
+   "side": "buy",
+   "qty": 3.2582,
+   "price": 302.33,
    "broker": "sim",
    "source": "auto",
    "reason": "7-day low"
@@ -4215,15 +4287,39 @@
    "price": 157.95,
    "source": "auto",
    "result": "filled buy 6.2199 @ 157.95 (7-day low)"
+  },
+  {
+   "time": "2026-12-28T23:11:12+00:00",
+   "ticker": "MRNA",
+   "action": "buy",
+   "price": 234.82,
+   "source": "auto",
+   "result": "filled buy 4.195 @ 234.82 (7-day low)"
+  },
+  {
+   "time": "2026-12-28T23:11:12+00:00",
+   "ticker": "ABNB",
+   "action": "buy",
+   "price": 182.44,
+   "source": "auto",
+   "result": "filled buy 5.3994 @ 182.44 (7-day low)"
+  },
+  {
+   "time": "2026-12-28T23:11:12+00:00",
+   "ticker": "RCL",
+   "action": "buy",
+   "price": 302.33,
+   "source": "auto",
+   "result": "filled buy 3.2582 @ 302.33 (7-day low)"
   }
  ],
  "day": {
-  "date": "2026-12-24",
-  "start_equity": 9824.4894106,
-  "trades": 6
+  "date": "2026-12-28",
+  "start_equity": 9850.737388599999,
+  "trades": 3
  },
  "halted": false,
- "last_daily_run": "2026-12-24",
+ "last_daily_run": "2026-12-28",
  "price_sources": {
   "PFE": "yahoo",
   "MRNA": "yahoo",
@@ -4258,41 +4354,26 @@
   "TGT": "yahoo"
  },
  "status": {
-  "note": "next decision after 15:30 ET on trading days",
+  "note": "3 action(s) at today's run",
   "decisions": [
    {
-    "ticker": "JNJ",
-    "info": "257.76",
-    "decision": "CLOSED: 7-day high"
+    "ticker": "MRNA",
+    "info": "234.82",
+    "decision": "BOUGHT: 7-day low"
    },
    {
-    "ticker": "PTC",
-    "info": "196.94",
-    "decision": "CLOSED: 7-day high"
+    "ticker": "ABNB",
+    "info": "182.44",
+    "decision": "BOUGHT: 7-day low"
    },
    {
-    "ticker": "LLY",
-    "info": "1349.81",
-    "decision": "CLOSED: 7-day high"
-   },
-   {
-    "ticker": "HD",
-    "info": "332.40",
-    "decision": "CLOSED: 7-day high"
-   },
-   {
-    "ticker": "KMB",
-    "info": "103.35",
-    "decision": "CLOSED: 7-day high"
-   },
-   {
-    "ticker": "TGT",
-    "info": "157.95",
+    "ticker": "RCL",
+    "info": "302.33",
     "decision": "BOUGHT: 7-day low"
    }
   ],
-  "last_run": "2026-12-26T02:36:26+00:00",
+  "last_run": "2026-12-28T23:10:44+00:00",
   "market_open": false,
-  "last_daily": "2026-12-24T23:42:49+00:00"
+  "last_daily": "2026-12-28T23:11:12+00:00"
  }
 }

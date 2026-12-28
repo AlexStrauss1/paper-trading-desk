@@ -1,5 +1,5 @@
 {
- "cash": 7636.017858299998,
+ "cash": 8171.682546299998,
  "positions": {
   "CL": {
    "qty": 2.6697,
@@ -85,34 +85,6 @@
    "tp": null,
    "sl": 320.6
   },
-  "GILD": {
-   "qty": 1.6208,
-   "avg_price": 155.24,
-   "opened": "2026-12-16T21:30:13+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "below lower band",
-   "entry_date": "2026-12-16",
-   "max_hold": 10,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": 142.82
-  },
-  "UNP": {
-   "qty": 0.9124,
-   "avg_price": 275.75,
-   "opened": "2026-12-16T21:30:13+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "below lower band",
-   "entry_date": "2026-12-16",
-   "max_hold": 10,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": 253.69
-  },
   "JNJ": {
    "qty": 0.9925,
    "avg_price": 253.5,
@@ -164,27 +136,27 @@
   "DE": 658.96,
   "BNY": 149.66,
   "PYPL": 59.14,
-  "UNP": 290.1,
+  "UNP": 292.92,
   "CSX": 51.16,
   "BLK": 1134.03,
   "AMGN": 473.935,
   "EBAY": 104.835,
   "TMO": 694.51,
   "DUK": 129.14,
-  "CL": 96.31,
-  "MAR": 403.45,
-  "MDLZ": 63.89,
-  "HLT": 357.28,
+  "CL": 95.72,
+  "MAR": 406.12,
+  "MDLZ": 64.32,
+  "HLT": 358.35,
   "WM": 241.52,
   "ALL": 260.9,
-  "COST": 1051.81,
+  "COST": 1053.08,
   "AAPL": 345.67,
-  "CB": 362.98,
-  "GILD": 163.33,
+  "CB": 363.79,
+  "GILD": 165.6,
   "WMT": 124.71,
-  "JNJ": 257.76,
+  "JNJ": 259.13,
   "MCK": 1080.21,
-  "CMG": 37.17
+  "CMG": 36.84
  },
  "trades": [
   {
@@ -1056,6 +1028,30 @@
    "reason": "back to average",
    "pnl": 11.12,
    "pnl_pct": 4.42
+  },
+  {
+   "time": "2026-12-28T23:11:14+00:00",
+   "ticker": "GILD",
+   "side": "sell",
+   "qty": 1.6208,
+   "price": 165.6,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "back to average",
+   "pnl": 16.79,
+   "pnl_pct": 6.67
+  },
+  {
+   "time": "2026-12-28T23:11:14+00:00",
+   "ticker": "UNP",
+   "side": "sell",
+   "qty": 0.9124,
+   "price": 292.92,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "back to average",
+   "pnl": 15.67,
+   "pnl_pct": 6.23
   }
  ],
  "events": [
@@ -1698,42 +1694,48 @@
    "price": 124.71,
    "source": "auto",
    "result": "filled sell 2.1068 @ 124.71 (back to average)"
+  },
+  {
+   "time": "2026-12-28T23:11:14+00:00",
+   "ticker": "GILD",
+   "action": "sell",
+   "price": 165.6,
+   "source": "auto",
+   "result": "filled sell 1.6208 @ 165.6 (back to average)"
+  },
+  {
+   "time": "2026-12-28T23:11:14+00:00",
+   "ticker": "UNP",
+   "action": "sell",
+   "price": 292.92,
+   "source": "auto",
+   "result": "filled sell 0.9124 @ 292.92 (back to average)"
   }
  ],
  "day": {
-  "date": "2026-12-24",
-  "start_equity": 10242.6469523,
-  "trades": 4
+  "date": "2026-12-28",
+  "start_equity": 10251.370668299998,
+  "trades": 2
  },
  "halted": false,
- "last_daily_run": "2026-12-24",
+ "last_daily_run": "2026-12-28",
  "status": {
-  "note": "next decision after 15:30 ET on trading days",
+  "note": "2 action(s) at today's run",
   "decisions": [
    {
-    "ticker": "DUK",
-    "info": "129.14",
+    "ticker": "GILD",
+    "info": "165.60",
     "decision": "CLOSED: back to average"
    },
    {
-    "ticker": "WM",
-    "info": "241.52",
-    "decision": "CLOSED: back to average"
-   },
-   {
-    "ticker": "AAPL",
-    "info": "345.67",
-    "decision": "CLOSED: back to average"
-   },
-   {
-    "ticker": "WMT",
-    "info": "124.71",
+    "ticker": "UNP",
+    "info": "292.92",
     "decision": "CLOSED: back to average"
    }
   ],
-  "last_run": "2026-12-26T02:36:26+00:00",
+  "last_run": "2026-12-28T23:10:44+00:00",
   "market_open": false,
-  "last_daily": "2026-12-24T23:42:51+00:00"
+  "last_daily": "2026-12-28T23:11:14+00:00"
  },
  "price_sources": {
   "VEEV": "yahoo",

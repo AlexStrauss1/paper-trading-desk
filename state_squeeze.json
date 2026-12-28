@@ -76,14 +76,14 @@
   "PCG": 14.43,
   "ABBV": 291.1,
   "SO": 90.74,
-  "WELL": 266.81,
-  "RTX": 211.38,
+  "WELL": 265.3,
+  "RTX": 210.25,
   "XEL": 80.91,
   "CMCSA": 25.59,
   "CMG": 37.245,
-  "CCL": 30.51,
-  "T": 24.44,
-  "NFLX": 65.59
+  "CCL": 29.92,
+  "T": 24.48,
+  "NFLX": 64.6
  },
  "trades": [
   {
@@ -451,19 +451,13 @@
   "trades": 1
  },
  "halted": false,
- "last_daily_run": "2026-12-24",
+ "last_daily_run": "2026-12-28",
  "status": {
-  "note": "next decision after 15:30 ET on trading days",
-  "decisions": [
-   {
-    "ticker": "RTX",
-    "info": "211.38",
-    "decision": "BOUGHT: squeeze breakout"
-   }
-  ],
-  "last_run": "2026-12-26T02:36:26+00:00",
+  "note": "no signals today",
+  "decisions": [],
+  "last_run": "2026-12-28T23:10:44+00:00",
   "market_open": false,
-  "last_daily": "2026-12-24T23:42:49+00:00"
+  "last_daily": "2026-12-28T23:11:13+00:00"
  },
  "price_sources": {
   "PCG": "yahoo",

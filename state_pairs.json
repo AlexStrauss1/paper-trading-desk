@@ -76,11 +76,11 @@
   "XOM": 158.67,
   "FDX": 311.5,
   "JPM": 290.2,
-  "CL": 96.31,
+  "CL": 95.72,
   "WMT": 125.72,
-  "GOOGL": 292.91,
-  "PFE": 26.71,
-  "KO": 94.07
+  "GOOGL": 290.16,
+  "PFE": 26.72,
+  "KO": 94.86
  },
  "trades": [
   {
@@ -470,7 +470,7 @@
   "trades": 2
  },
  "halted": false,
- "last_daily_run": "2026-12-24",
+ "last_daily_run": "2026-12-28",
  "price_sources": {
   "NVDA": "yahoo",
   "HD": "yahoo",
@@ -483,21 +483,10 @@
   "KO": "yahoo"
  },
  "status": {
-  "note": "next decision after 15:30 ET on trading days",
-  "decisions": [
-   {
-    "ticker": "FDX",
-    "info": "311.50",
-    "decision": "CLOSED: held 20 trading days"
-   },
-   {
-    "ticker": "KO",
-    "info": "94.07",
-    "decision": "BOUGHT: KO lags PEP"
-   }
-  ],
-  "last_run": "2026-12-26T02:36:26+00:00",
+  "note": "no signals today",
+  "decisions": [],
+  "last_run": "2026-12-28T23:10:44+00:00",
   "market_open": false,
-  "last_daily": "2026-12-24T23:42:51+00:00"
+  "last_daily": "2026-12-28T23:11:14+00:00"
  }
 }
