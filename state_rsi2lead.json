@@ -79,11 +79,11 @@
   "LLY": 1321.72,
   "MRK": 141.57,
   "KDP": 35.46,
-  "V": 447.095,
+  "V": 446.88,
   "CAH": 269.39,
   "KO": 93.38,
   "MCK": 1058.97,
-  "PG": 175.23,
+  "PG": 175.25,
   "MO": 75.76,
   "MA": 637.058,
   "CB": 375.37,
@@ -98,8 +98,8 @@
   "COST": 1041.02,
   "MRSH": 207.49,
   "SHOP": 173.65,
-  "P": 136.35,
-  "WELL": 263.4
+  "P": 136.29,
+  "WELL": 263.32
  },
  "trades": [
   {
@@ -2693,7 +2693,9 @@
   "CRWD": "yahoo",
   "COST": "yahoo",
   "MRSH": "yahoo",
-  "SHOP": "yahoo"
+  "SHOP": "yahoo",
+  "P": "yahoo",
+  "WELL": "yahoo"
  },
  "status": {
   "note": "5 action(s) at today's run",
@@ -2724,7 +2726,7 @@
     "decision": "BOUGHT: leader dip"
    }
   ],
-  "last_run": "2026-12-29T20:36:31+00:00",
+  "last_run": "2026-12-29T20:42:01+00:00",
   "market_open": true,
   "last_daily": "2026-12-29T20:37:00+00:00"
  }
