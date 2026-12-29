@@ -31,7 +31,7 @@
   }
  },
  "last_prices": {
-  "MRNA": 234.82,
+  "MRNA": 251.95,
   "VEEV": 279.095,
   "TRV": 406.76,
   "ABBV": 300.28,
@@ -41,7 +41,7 @@
   "MAR": 406.64,
   "KO": 92.78,
   "AMGN": 476.44,
-  "TGT": 162.17,
+  "TGT": 161.9,
   "V": 440.76,
   "MCK": 1086.48,
   "CAH": 264.35,
@@ -559,7 +559,7 @@
   "trades": 1
  },
  "halted": false,
- "last_daily_run": "2026-12-28",
+ "last_daily_run": "2026-12-29",
  "price_sources": {
   "MRNA": "yahoo",
   "VEEV": "yahoo",
@@ -574,16 +574,10 @@
   "MCK": "yahoo"
  },
  "status": {
-  "note": "1 action(s) at today's run",
-  "decisions": [
-   {
-    "ticker": "MRNA",
-    "info": "234.82",
-    "decision": "BOUGHT: leader pullback"
-   }
-  ],
-  "last_run": "2026-12-29T04:24:18+00:00",
-  "market_open": false,
-  "last_daily": "2026-12-28T23:11:12+00:00"
+  "note": "no signals today",
+  "decisions": [],
+  "last_run": "2026-12-29T20:36:31+00:00",
+  "market_open": true,
+  "last_daily": "2026-12-29T20:36:59+00:00"
  }
 }

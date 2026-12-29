@@ -1,14 +1,56 @@
 {
- "cash": 9628.329898199994,
+ "cash": 8903.965541699996,
  "positions": {
-  "MRNA": {
-   "qty": 1.0513,
-   "avg_price": 234.82,
-   "opened": "2026-12-28T23:11:12+00:00",
+  "P": {
+   "qty": 1.8139,
+   "avg_price": 136.35,
+   "opened": "2026-12-29T20:37:00+00:00",
    "side": "long",
    "source": "auto",
    "reason": "leader dip",
-   "entry_date": "2026-12-28",
+   "entry_date": "2026-12-29",
+   "max_hold": 10,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": null
+  },
+  "WELL": {
+   "qty": 0.9389,
+   "avg_price": 263.4,
+   "opened": "2026-12-29T20:37:00+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "leader dip",
+   "entry_date": "2026-12-29",
+   "max_hold": 10,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": null
+  },
+  "PG": {
+   "qty": 1.4114,
+   "avg_price": 175.23,
+   "opened": "2026-12-29T20:37:00+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "leader dip",
+   "entry_date": "2026-12-29",
+   "max_hold": 10,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": null
+  },
+  "V": {
+   "qty": 0.5531,
+   "avg_price": 447.095,
+   "opened": "2026-12-29T20:37:00+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "leader dip",
+   "entry_date": "2026-12-29",
    "max_hold": 10,
    "meta": null,
    "trail": null,
@@ -17,7 +59,7 @@
   }
  },
  "last_prices": {
-  "MRNA": 234.82,
+  "MRNA": 251.95,
   "TGT": 163.19,
   "AMGN": 473.88,
   "MSI": 552.97,
@@ -37,11 +79,11 @@
   "LLY": 1321.72,
   "MRK": 141.57,
   "KDP": 35.46,
-  "V": 410.06,
+  "V": 447.095,
   "CAH": 269.39,
   "KO": 93.38,
   "MCK": 1058.97,
-  "PG": 170.08,
+  "PG": 175.23,
   "MO": 75.76,
   "MA": 637.058,
   "CB": 375.37,
@@ -55,7 +97,9 @@
   "CRWD": 257.23,
   "COST": 1041.02,
   "MRSH": 207.49,
-  "SHOP": 173.65
+  "SHOP": 173.65,
+  "P": 136.35,
+  "WELL": 263.4
  },
  "trades": [
   {
@@ -1475,6 +1519,58 @@
    "broker": "sim",
    "source": "auto",
    "reason": "leader dip"
+  },
+  {
+   "time": "2026-12-29T20:37:00+00:00",
+   "ticker": "MRNA",
+   "side": "sell",
+   "qty": 1.0513,
+   "price": 251.95,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "bounced",
+   "pnl": 18.01,
+   "pnl_pct": 7.29
+  },
+  {
+   "time": "2026-12-29T20:37:00+00:00",
+   "ticker": "P",
+   "side": "buy",
+   "qty": 1.8139,
+   "price": 136.35,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "leader dip"
+  },
+  {
+   "time": "2026-12-29T20:37:00+00:00",
+   "ticker": "WELL",
+   "side": "buy",
+   "qty": 0.9389,
+   "price": 263.4,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "leader dip"
+  },
+  {
+   "time": "2026-12-29T20:37:00+00:00",
+   "ticker": "PG",
+   "side": "buy",
+   "qty": 1.4114,
+   "price": 175.23,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "leader dip"
+  },
+  {
+   "time": "2026-12-29T20:37:00+00:00",
+   "ticker": "V",
+   "side": "buy",
+   "qty": 0.5531,
+   "price": 447.095,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "leader dip"
   }
  ],
  "events": [
@@ -2509,15 +2605,55 @@
    "price": 234.82,
    "source": "auto",
    "result": "filled buy 1.0513 @ 234.82 (leader dip)"
+  },
+  {
+   "time": "2026-12-29T20:37:00+00:00",
+   "ticker": "MRNA",
+   "action": "sell",
+   "price": 251.95,
+   "source": "auto",
+   "result": "filled sell 1.0513 @ 251.95 (bounced)"
+  },
+  {
+   "time": "2026-12-29T20:37:00+00:00",
+   "ticker": "P",
+   "action": "buy",
+   "price": 136.35,
+   "source": "auto",
+   "result": "filled buy 1.8139 @ 136.35 (leader dip)"
+  },
+  {
+   "time": "2026-12-29T20:37:00+00:00",
+   "ticker": "WELL",
+   "action": "buy",
+   "price": 263.4,
+   "source": "auto",
+   "result": "filled buy 0.9389 @ 263.4 (leader dip)"
+  },
+  {
+   "time": "2026-12-29T20:37:00+00:00",
+   "ticker": "PG",
+   "action": "buy",
+   "price": 175.23,
+   "source": "auto",
+   "result": "filled buy 1.4114 @ 175.23 (leader dip)"
+  },
+  {
+   "time": "2026-12-29T20:37:00+00:00",
+   "ticker": "V",
+   "action": "buy",
+   "price": 447.095,
+   "source": "auto",
+   "result": "filled buy 0.5531 @ 447.095 (leader dip)"
   }
  ],
  "day": {
-  "date": "2026-12-28",
-  "start_equity": 9875.196164199993,
-  "trades": 1
+  "date": "2026-12-29",
+  "start_equity": 9893.204933199993,
+  "trades": 5
  },
  "halted": false,
- "last_daily_run": "2026-12-28",
+ "last_daily_run": "2026-12-29",
  "price_sources": {
   "MRNA": "yahoo",
   "TGT": "yahoo",
@@ -2560,16 +2696,36 @@
   "SHOP": "yahoo"
  },
  "status": {
-  "note": "1 action(s) at today's run",
+  "note": "5 action(s) at today's run",
   "decisions": [
    {
     "ticker": "MRNA",
-    "info": "234.82",
+    "info": "251.95",
+    "decision": "CLOSED: bounced"
+   },
+   {
+    "ticker": "P",
+    "info": "136.35",
+    "decision": "BOUGHT: leader dip"
+   },
+   {
+    "ticker": "WELL",
+    "info": "263.40",
+    "decision": "BOUGHT: leader dip"
+   },
+   {
+    "ticker": "PG",
+    "info": "175.23",
+    "decision": "BOUGHT: leader dip"
+   },
+   {
+    "ticker": "V",
+    "info": "447.10",
     "decision": "BOUGHT: leader dip"
    }
   ],
-  "last_run": "2026-12-29T04:24:18+00:00",
-  "market_open": false,
-  "last_daily": "2026-12-28T23:11:12+00:00"
+  "last_run": "2026-12-29T20:36:31+00:00",
+  "market_open": true,
+  "last_daily": "2026-12-29T20:37:00+00:00"
  }
 }
