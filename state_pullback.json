@@ -31,7 +31,7 @@
   }
  },
  "last_prices": {
-  "MRNA": 251.0,
+  "MRNA": 258.165,
   "VEEV": 279.095,
   "TRV": 406.76,
   "ABBV": 300.28,
@@ -41,7 +41,7 @@
   "MAR": 406.64,
   "KO": 92.78,
   "AMGN": 476.44,
-  "TGT": 161.96,
+  "TGT": 158.79,
   "V": 440.76,
   "MCK": 1086.48,
   "CAH": 264.35,
@@ -574,10 +574,10 @@
   "MCK": "yahoo"
  },
  "status": {
-  "note": "no signals today",
+  "note": "next decision after 15:30 ET on trading days",
   "decisions": [],
-  "last_run": "2026-12-30T02:57:54+00:00",
-  "market_open": false,
+  "last_run": "2026-12-30T20:01:21+00:00",
+  "market_open": true,
   "last_daily": "2026-12-29T20:36:59+00:00"
  }
 }

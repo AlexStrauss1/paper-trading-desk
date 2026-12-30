@@ -129,20 +129,20 @@
   "EBAY": 104.835,
   "TMO": 694.51,
   "DUK": 129.14,
-  "CL": 95.8,
-  "MAR": 408.67,
-  "MDLZ": 64.4,
-  "HLT": 358.21,
+  "CL": 94.53,
+  "MAR": 407.505,
+  "MDLZ": 63.335,
+  "HLT": 356.99,
   "WM": 241.52,
   "ALL": 260.9,
-  "COST": 1056.83,
+  "COST": 1051.53,
   "AAPL": 345.67,
   "CB": 365.4,
   "GILD": 165.6,
   "WMT": 124.71,
-  "JNJ": 259.8,
+  "JNJ": 258.016,
   "MCK": 1080.21,
-  "CMG": 37.26
+  "CMG": 37.165
  },
  "trades": [
   {
@@ -1726,7 +1726,7 @@
  "halted": false,
  "last_daily_run": "2026-12-29",
  "status": {
-  "note": "1 action(s) at today's run",
+  "note": "next decision after 15:30 ET on trading days",
   "decisions": [
    {
     "ticker": "CB",
@@ -1734,8 +1734,8 @@
     "decision": "CLOSED: back to average"
    }
   ],
-  "last_run": "2026-12-30T02:57:54+00:00",
-  "market_open": false,
+  "last_run": "2026-12-30T20:01:21+00:00",
+  "market_open": true,
   "last_daily": "2026-12-29T20:37:02+00:00"
  },
  "price_sources": {

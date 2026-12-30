@@ -79,11 +79,11 @@
   "LLY": 1321.72,
   "MRK": 141.57,
   "KDP": 35.46,
-  "V": 446.89,
+  "V": 443.071,
   "CAH": 269.39,
   "KO": 93.38,
   "MCK": 1058.97,
-  "PG": 175.31,
+  "PG": 173.91,
   "MO": 75.76,
   "MA": 637.058,
   "CB": 375.37,
@@ -98,8 +98,8 @@
   "COST": 1041.02,
   "MRSH": 207.49,
   "SHOP": 173.65,
-  "P": 135.64,
-  "WELL": 263.08
+  "P": 138.055,
+  "WELL": 262.3
  },
  "trades": [
   {
@@ -2698,7 +2698,7 @@
   "WELL": "yahoo"
  },
  "status": {
-  "note": "5 action(s) at today's run",
+  "note": "next decision after 15:30 ET on trading days",
   "decisions": [
    {
     "ticker": "MRNA",
@@ -2726,8 +2726,8 @@
     "decision": "BOUGHT: leader dip"
    }
   ],
-  "last_run": "2026-12-30T02:57:54+00:00",
-  "market_open": false,
+  "last_run": "2026-12-30T20:01:21+00:00",
+  "market_open": true,
   "last_daily": "2026-12-29T20:37:00+00:00"
  }
 }
