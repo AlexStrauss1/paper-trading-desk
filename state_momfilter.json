@@ -420,8 +420,8 @@
  "status": {
   "note": "no signals today \u00b7 next rebalance in 13 trading days",
   "decisions": [],
-  "last_run": "2026-12-29T20:42:01+00:00",
-  "market_open": true,
+  "last_run": "2026-12-30T01:40:06+00:00",
+  "market_open": false,
   "last_daily": "2026-12-29T20:36:59+00:00"
  }
 }

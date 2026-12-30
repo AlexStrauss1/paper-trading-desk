@@ -157,9 +157,9 @@
   "SHW": 340.77,
   "CMG": 35.73,
   "TDG": 1236.03,
-  "MPWR": 1422.05,
-  "CVNA": 79.66,
-  "TSLA": 384.855
+  "MPWR": 1426.06,
+  "CVNA": 79.76,
+  "TSLA": 384.24
  },
  "trades": [
   {
@@ -5858,8 +5858,8 @@
     "decision": "BOUGHT: 3 down days"
    }
   ],
-  "last_run": "2026-12-29T20:42:01+00:00",
-  "market_open": true,
+  "last_run": "2026-12-30T01:40:06+00:00",
+  "market_open": false,
   "last_daily": "2026-12-29T20:37:00+00:00"
  }
 }
