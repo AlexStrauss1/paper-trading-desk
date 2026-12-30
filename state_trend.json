@@ -133,16 +133,16 @@
   }
  },
  "last_prices": {
-  "TMO": 722.3,
-  "ACN": 230.13,
-  "LLY": 1339.875,
-  "AMGN": 472.865,
-  "ABBV": 292.39,
-  "ABNB": 180.67,
-  "MDT": 92.87,
-  "TGT": 158.79,
-  "PYPL": 55.56,
-  "MRK": 137.355,
+  "TMO": 721.81,
+  "ACN": 229.67,
+  "LLY": 1339.76,
+  "AMGN": 472.44,
+  "ABBV": 292.295,
+  "ABNB": 180.79,
+  "MDT": 92.825,
+  "TGT": 158.63,
+  "PYPL": 55.5,
+  "MRK": 137.32,
   "MA": 684.47,
   "GILD": 165.79,
   "V": 447.095,
@@ -4408,7 +4408,7 @@
     "decision": "more signals, out of cash: MRNA, PLTR, OKTA, PTC, P, REGN, PSX, SHOP\u2026"
    }
   ],
-  "last_run": "2026-12-30T20:01:21+00:00",
+  "last_run": "2026-12-30T20:09:33+00:00",
   "market_open": true,
   "last_daily": "2026-12-29T20:36:59+00:00"
  }
