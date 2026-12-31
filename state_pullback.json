@@ -27,7 +27,7 @@
   "MAR": 406.64,
   "KO": 92.78,
   "AMGN": 476.44,
-  "TGT": 158.41,
+  "TGT": 156.89,
   "V": 440.76,
   "MCK": 1086.48,
   "CAH": 264.35,
@@ -580,7 +580,7 @@
   "MCK": "yahoo"
  },
  "status": {
-  "note": "1 action(s) at today's run",
+  "note": "next decision after 15:30 ET on trading days",
   "decisions": [
    {
     "ticker": "MRNA",
@@ -588,8 +588,8 @@
     "decision": "CLOSED: new 10-day high"
    }
   ],
-  "last_run": "2026-12-31T02:59:47+00:00",
-  "market_open": false,
+  "last_run": "2026-12-31T20:23:18+00:00",
+  "market_open": true,
   "last_daily": "2026-12-31T01:05:49+00:00"
  }
 }

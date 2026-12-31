@@ -90,15 +90,15 @@
   "PCG": 14.43,
   "ABBV": 291.1,
   "SO": 90.74,
-  "WELL": 261.72,
-  "RTX": 209.3,
+  "WELL": 258.185,
+  "RTX": 207.42,
   "XEL": 80.91,
   "CMCSA": 25.59,
   "CMG": 37.245,
-  "CCL": 30.23,
-  "T": 24.21,
-  "NFLX": 62.28,
-  "ABT": 111.44
+  "CCL": 28.895,
+  "T": 24.185,
+  "NFLX": 62.31,
+  "ABT": 110.21
  },
  "trades": [
   {
@@ -486,7 +486,7 @@
  "halted": false,
  "last_daily_run": "2026-12-30",
  "status": {
-  "note": "1 action(s) at today's run",
+  "note": "next decision after 15:30 ET on trading days",
   "decisions": [
    {
     "ticker": "ABT",
@@ -494,8 +494,8 @@
     "decision": "BOUGHT: squeeze breakout"
    }
   ],
-  "last_run": "2026-12-31T02:59:47+00:00",
-  "market_open": false,
+  "last_run": "2026-12-31T20:23:18+00:00",
+  "market_open": true,
   "last_daily": "2026-12-31T01:05:49+00:00"
  },
  "price_sources": {
