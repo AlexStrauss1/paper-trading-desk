@@ -219,27 +219,27 @@
   }
  },
  "last_prices": {
-  "ABBV": 292.295,
-  "LLY": 1339.76,
-  "KO": 94.155,
+  "ABBV": 291.99,
+  "LLY": 1339.25,
+  "KO": 94.11,
   "JNJ": 253.5,
-  "MO": 77.335,
-  "AAPL": 338.62,
-  "PG": 173.93,
-  "CL": 94.47,
-  "COST": 1051.46,
-  "CAH": 282.39,
+  "MO": 77.26,
+  "AAPL": 339.98,
+  "PG": 173.85,
+  "CL": 94.2,
+  "COST": 1053.83,
+  "CAH": 282.94,
   "HUM": 385.55,
-  "MCK": 1103.16,
-  "BRK-B": 591.52,
+  "MCK": 1105.25,
+  "BRK-B": 591.36,
   "CB": 381.39,
-  "ADP": 320.905,
+  "ADP": 321.51,
   "WM": 247.22,
   "PGR": 239.14,
   "ELV": 446.47,
   "DUK": 132.17,
-  "CME": 323.83,
-  "DIS": 134.64,
+  "CME": 324.22,
+  "DIS": 134.86,
   "TGT": 178.7,
   "GILD": 178.29,
   "REGN": 1060.48,
@@ -248,8 +248,8 @@
   "MSI": 573.405,
   "MDLZ": 67.81,
   "PTC": 197.0,
-  "OKTA": 242.62,
-  "PANW": 519.31,
+  "OKTA": 254.05,
+  "PANW": 522.92,
   "WELL": 266.81,
   "UPS": 119.13,
   "XEL": 82.41,
@@ -258,13 +258,14 @@
   "V": 447.41,
   "MAR": 432.09,
   "ICE": 184.09,
-  "AMT": 197.59,
-  "ANET": 232.26,
-  "CSCO": 136.71,
-  "FTNT": 207.45,
+  "AMT": 196.76,
+  "ANET": 233.24,
+  "CSCO": 137.38,
+  "FTNT": 214.82,
   "TMO": 728.63,
   "VZ": 51.48,
-  "SHOP": 179.99
+  "SHOP": 179.99,
+  "PLTR": 212.92
  },
  "trades": [
   {
@@ -1376,15 +1377,55 @@
    "price": 728.63,
    "source": "auto",
    "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-31T01:05:49+00:00",
+   "ticker": "OKTA",
+   "action": "buy",
+   "price": 254.05,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-31T01:05:49+00:00",
+   "ticker": "FTNT",
+   "action": "buy",
+   "price": 214.82,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-31T01:05:49+00:00",
+   "ticker": "ADP",
+   "action": "buy",
+   "price": 321.51,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-31T01:05:49+00:00",
+   "ticker": "CME",
+   "action": "buy",
+   "price": 324.22,
+   "source": "auto",
+   "result": "rejected: not enough cash"
+  },
+  {
+   "time": "2026-12-31T01:05:49+00:00",
+   "ticker": "PLTR",
+   "action": "buy",
+   "price": 212.92,
+   "source": "auto",
+   "result": "rejected: not enough cash"
   }
  ],
  "day": {
-  "date": "2026-12-29",
-  "start_equity": 9695.9114468,
+  "date": "2026-12-30",
+  "start_equity": 9631.106939500001,
   "trades": 0
  },
  "halted": false,
- "last_daily_run": "2026-12-29",
+ "last_daily_run": "2026-12-30",
  "price_sources": {
   "ABBV": "yahoo",
   "LLY": "yahoo",
@@ -1406,16 +1447,16 @@
   "CSCO": "yahoo"
  },
  "status": {
-  "note": "next decision after 15:30 ET on trading days",
+  "note": "1 action(s) at today's run",
   "decisions": [
    {
-    "ticker": "+8",
+    "ticker": "+5",
     "info": "",
-    "decision": "more signals, out of cash: OKTA, MSI, PTC, FTNT, ADP, CME, VZ, TMO"
+    "decision": "more signals, out of cash: OKTA, FTNT, ADP, CME, PLTR"
    }
   ],
-  "last_run": "2026-12-30T20:09:33+00:00",
-  "market_open": true,
-  "last_daily": "2026-12-29T20:36:59+00:00"
+  "last_run": "2026-12-31T01:05:24+00:00",
+  "market_open": false,
+  "last_daily": "2026-12-31T01:05:49+00:00"
  }
 }

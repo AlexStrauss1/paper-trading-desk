@@ -76,11 +76,11 @@
   "XOM": 158.67,
   "FDX": 311.5,
   "JPM": 290.2,
-  "CL": 94.47,
+  "CL": 94.2,
   "WMT": 125.72,
-  "GOOGL": 280.737,
+  "GOOGL": 282.05,
   "PFE": 26.55,
-  "KO": 94.155
+  "KO": 94.11
  },
  "trades": [
   {
@@ -470,7 +470,7 @@
   "trades": 2
  },
  "halted": false,
- "last_daily_run": "2026-12-29",
+ "last_daily_run": "2026-12-30",
  "price_sources": {
   "NVDA": "yahoo",
   "HD": "yahoo",
@@ -483,10 +483,10 @@
   "KO": "yahoo"
  },
  "status": {
-  "note": "next decision after 15:30 ET on trading days",
+  "note": "no signals today",
   "decisions": [],
-  "last_run": "2026-12-30T20:09:33+00:00",
-  "market_open": true,
-  "last_daily": "2026-12-29T20:37:02+00:00"
+  "last_run": "2026-12-31T01:05:24+00:00",
+  "market_open": false,
+  "last_daily": "2026-12-31T01:05:50+00:00"
  }
 }

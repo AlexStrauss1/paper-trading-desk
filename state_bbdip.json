@@ -129,20 +129,20 @@
   "EBAY": 104.835,
   "TMO": 694.51,
   "DUK": 129.14,
-  "CL": 94.47,
-  "MAR": 407.27,
-  "MDLZ": 63.275,
-  "HLT": 356.68,
+  "CL": 94.2,
+  "MAR": 408.38,
+  "MDLZ": 63.17,
+  "HLT": 357.42,
   "WM": 241.52,
   "ALL": 260.9,
-  "COST": 1051.46,
+  "COST": 1053.83,
   "AAPL": 345.67,
   "CB": 365.4,
   "GILD": 165.6,
   "WMT": 124.71,
-  "JNJ": 258.045,
+  "JNJ": 257.93,
   "MCK": 1080.21,
-  "CMG": 37.12
+  "CMG": 37.25
  },
  "trades": [
   {
@@ -1724,19 +1724,13 @@
   "trades": 1
  },
  "halted": false,
- "last_daily_run": "2026-12-29",
+ "last_daily_run": "2026-12-30",
  "status": {
-  "note": "next decision after 15:30 ET on trading days",
-  "decisions": [
-   {
-    "ticker": "CB",
-    "info": "365.40",
-    "decision": "CLOSED: back to average"
-   }
-  ],
-  "last_run": "2026-12-30T20:09:33+00:00",
-  "market_open": true,
-  "last_daily": "2026-12-29T20:37:02+00:00"
+  "note": "no signals today",
+  "decisions": [],
+  "last_run": "2026-12-31T01:05:24+00:00",
+  "market_open": false,
+  "last_daily": "2026-12-31T01:05:50+00:00"
  },
  "price_sources": {
   "VEEV": "yahoo",

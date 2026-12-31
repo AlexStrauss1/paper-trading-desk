@@ -1,5 +1,5 @@
 {
- "cash": 6225.8853610999995,
+ "cash": 8504.5651771,
  "positions": {
   "TGT": {
    "qty": 12.3942,
@@ -14,24 +14,10 @@
    "trail": null,
    "tp": null,
    "sl": 151.0
-  },
-  "MRNA": {
-   "qty": 8.7682,
-   "avg_price": 234.82,
-   "opened": "2026-12-28T23:11:12+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "leader pullback",
-   "entry_date": "2026-12-28",
-   "max_hold": 15,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": 218.38
   }
  },
  "last_prices": {
-  "MRNA": 258.39,
+  "MRNA": 259.88,
   "VEEV": 279.095,
   "TRV": 406.76,
   "ABBV": 300.28,
@@ -41,7 +27,7 @@
   "MAR": 406.64,
   "KO": 92.78,
   "AMGN": 476.44,
-  "TGT": 158.63,
+  "TGT": 158.41,
   "V": 440.76,
   "MCK": 1086.48,
   "CAH": 264.35,
@@ -309,6 +295,18 @@
    "broker": "sim",
    "source": "auto",
    "reason": "leader pullback"
+  },
+  {
+   "time": "2026-12-31T01:05:49+00:00",
+   "ticker": "MRNA",
+   "side": "sell",
+   "qty": 8.7682,
+   "price": 259.88,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "new 10-day high",
+   "pnl": 219.73,
+   "pnl_pct": 10.67
   }
  ],
  "events": [
@@ -551,15 +549,23 @@
    "price": 234.82,
    "source": "auto",
    "result": "filled buy 8.7682 @ 234.82 (leader pullback)"
+  },
+  {
+   "time": "2026-12-31T01:05:49+00:00",
+   "ticker": "MRNA",
+   "action": "sell",
+   "price": 259.88,
+   "source": "auto",
+   "result": "filled sell 8.7682 @ 259.88 (new 10-day high)"
   }
  ],
  "day": {
-  "date": "2026-12-28",
-  "start_equity": 10294.801499099998,
+  "date": "2026-12-30",
+  "start_equity": 10467.9303991,
   "trades": 1
  },
  "halted": false,
- "last_daily_run": "2026-12-29",
+ "last_daily_run": "2026-12-30",
  "price_sources": {
   "MRNA": "yahoo",
   "VEEV": "yahoo",
@@ -574,10 +580,16 @@
   "MCK": "yahoo"
  },
  "status": {
-  "note": "next decision after 15:30 ET on trading days",
-  "decisions": [],
-  "last_run": "2026-12-30T20:09:33+00:00",
-  "market_open": true,
-  "last_daily": "2026-12-29T20:36:59+00:00"
+  "note": "1 action(s) at today's run",
+  "decisions": [
+   {
+    "ticker": "MRNA",
+    "info": "259.88",
+    "decision": "CLOSED: new 10-day high"
+   }
+  ],
+  "last_run": "2026-12-31T01:05:24+00:00",
+  "market_open": false,
+  "last_daily": "2026-12-31T01:05:49+00:00"
  }
 }

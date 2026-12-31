@@ -1,5 +1,5 @@
 {
- "cash": 4839.87697,
+ "cash": 3861.8126660000003,
  "positions": {
   "WELL": {
    "qty": 4.0082,
@@ -70,20 +70,35 @@
    "trail": null,
    "tp": null,
    "sl": 194.47
+  },
+  "ABT": {
+   "qty": 8.7766,
+   "avg_price": 111.44,
+   "opened": "2026-12-31T01:05:49+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "squeeze breakout",
+   "entry_date": "2026-12-30",
+   "max_hold": 20,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": 102.52
   }
  },
  "last_prices": {
   "PCG": 14.43,
   "ABBV": 291.1,
   "SO": 90.74,
-  "WELL": 262.34,
-  "RTX": 207.65,
+  "WELL": 261.72,
+  "RTX": 209.3,
   "XEL": 80.91,
   "CMCSA": 25.59,
   "CMG": 37.245,
-  "CCL": 30.015,
-  "T": 24.165,
-  "NFLX": 62.315
+  "CCL": 30.23,
+  "T": 24.21,
+  "NFLX": 62.28,
+  "ABT": 111.44
  },
  "trades": [
   {
@@ -289,6 +304,16 @@
    "broker": "sim",
    "source": "auto",
    "reason": "squeeze breakout"
+  },
+  {
+   "time": "2026-12-31T01:05:49+00:00",
+   "ticker": "ABT",
+   "side": "buy",
+   "qty": 8.7766,
+   "price": 111.44,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "squeeze breakout"
   }
  ],
  "events": [
@@ -443,21 +468,35 @@
    "price": 211.38,
    "source": "auto",
    "result": "filled buy 4.6742 @ 211.38 (squeeze breakout)"
+  },
+  {
+   "time": "2026-12-31T01:05:49+00:00",
+   "ticker": "ABT",
+   "action": "buy",
+   "price": 111.44,
+   "source": "auto",
+   "result": "filled buy 8.7766 @ 111.44 (squeeze breakout)"
   }
  ],
  "day": {
-  "date": "2026-12-24",
-  "start_equity": 9880.459532,
+  "date": "2026-12-30",
+  "start_equity": 9780.736432000002,
   "trades": 1
  },
  "halted": false,
- "last_daily_run": "2026-12-29",
+ "last_daily_run": "2026-12-30",
  "status": {
-  "note": "next decision after 15:30 ET on trading days",
-  "decisions": [],
-  "last_run": "2026-12-30T20:09:33+00:00",
-  "market_open": true,
-  "last_daily": "2026-12-29T20:37:00+00:00"
+  "note": "1 action(s) at today's run",
+  "decisions": [
+   {
+    "ticker": "ABT",
+    "info": "111.44",
+    "decision": "BOUGHT: squeeze breakout"
+   }
+  ],
+  "last_run": "2026-12-31T01:05:24+00:00",
+  "market_open": false,
+  "last_daily": "2026-12-31T01:05:49+00:00"
  },
  "price_sources": {
   "PCG": "yahoo",
