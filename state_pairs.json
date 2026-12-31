@@ -76,11 +76,11 @@
   "XOM": 158.67,
   "FDX": 311.5,
   "JPM": 290.2,
-  "CL": 93.845,
+  "CL": 93.865,
   "WMT": 125.72,
-  "GOOGL": 280.9,
-  "PFE": 26.345,
-  "KO": 93.29
+  "GOOGL": 280.77,
+  "PFE": 26.315,
+  "KO": 93.31
  },
  "trades": [
   {
@@ -485,7 +485,7 @@
  "status": {
   "note": "next decision after 15:30 ET on trading days",
   "decisions": [],
-  "last_run": "2026-12-31T20:23:18+00:00",
+  "last_run": "2026-12-31T20:28:26+00:00",
   "market_open": true,
   "last_daily": "2026-12-31T01:05:50+00:00"
  }
