@@ -6551,7 +6551,15 @@
   "SHOP": "yahoo",
   "MPWR": "yahoo",
   "CVNA": "yahoo",
-  "TSLA": "yahoo"
+  "TSLA": "yahoo",
+  "WELL": "yahoo",
+  "PG": "yahoo",
+  "HCA": "yahoo",
+  "GE": "yahoo",
+  "MNST": "yahoo",
+  "META": "yahoo",
+  "HD": "yahoo",
+  "ISRG": "yahoo"
  },
  "status": {
   "note": "22 action(s) at today's run",
@@ -6667,7 +6675,7 @@
     "decision": "BOUGHT: 3 down days"
    }
   ],
-  "last_run": "2026-12-31T01:05:24+00:00",
+  "last_run": "2026-12-31T02:59:47+00:00",
   "market_open": false,
   "last_daily": "2026-12-31T01:05:49+00:00"
  }
