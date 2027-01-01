@@ -1,90 +1,6 @@
 {
- "cash": 8435.501346299998,
+ "cash": 9705.225359299997,
  "positions": {
-  "CL": {
-   "qty": 2.6697,
-   "avg_price": 94.25,
-   "opened": "2026-12-16T21:30:13+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "below lower band",
-   "entry_date": "2026-12-16",
-   "max_hold": 10,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": 86.71
-  },
-  "MAR": {
-   "qty": 0.6357,
-   "avg_price": 395.77,
-   "opened": "2026-12-16T21:30:13+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "below lower band",
-   "entry_date": "2026-12-16",
-   "max_hold": 10,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": 364.11
-  },
-  "MDLZ": {
-   "qty": 4.0201,
-   "avg_price": 62.59,
-   "opened": "2026-12-16T21:30:13+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "below lower band",
-   "entry_date": "2026-12-16",
-   "max_hold": 10,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": 57.58
-  },
-  "HLT": {
-   "qty": 0.7183,
-   "avg_price": 350.29,
-   "opened": "2026-12-16T21:30:13+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "below lower band",
-   "entry_date": "2026-12-16",
-   "max_hold": 10,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": 322.27
-  },
-  "COST": {
-   "qty": 0.2482,
-   "avg_price": 1013.51,
-   "opened": "2026-12-16T21:30:13+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "below lower band",
-   "entry_date": "2026-12-16",
-   "max_hold": 10,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": 932.43
-  },
-  "JNJ": {
-   "qty": 0.9925,
-   "avg_price": 253.5,
-   "opened": "2026-12-16T21:30:13+00:00",
-   "side": "long",
-   "source": "auto",
-   "reason": "below lower band",
-   "entry_date": "2026-12-16",
-   "max_hold": 10,
-   "meta": null,
-   "trail": null,
-   "tp": null,
-   "sl": 233.22
-  },
   "CMG": {
    "qty": 7.2959,
    "avg_price": 34.59,
@@ -98,6 +14,20 @@
    "trail": null,
    "tp": null,
    "sl": 31.82
+  },
+  "ABNB": {
+   "qty": 1.4358,
+   "avg_price": 178.1,
+   "opened": "2027-01-01T01:35:05+00:00",
+   "side": "long",
+   "source": "auto",
+   "reason": "below lower band",
+   "entry_date": "2026-12-31",
+   "max_hold": 10,
+   "meta": null,
+   "trail": null,
+   "tp": null,
+   "sl": 163.85
   }
  },
  "last_prices": {
@@ -129,20 +59,21 @@
   "EBAY": 104.835,
   "TMO": 694.51,
   "DUK": 129.14,
-  "CL": 93.865,
-  "MAR": 398.655,
-  "MDLZ": 62.72,
-  "HLT": 349.46,
+  "CL": 94.06,
+  "MAR": 399.81,
+  "MDLZ": 62.79,
+  "HLT": 350.32,
   "WM": 241.52,
   "ALL": 260.9,
-  "COST": 1050.47,
+  "COST": 1051.37,
   "AAPL": 345.67,
   "CB": 365.4,
   "GILD": 165.6,
   "WMT": 124.71,
-  "JNJ": 256.61,
+  "JNJ": 257.09,
   "MCK": 1080.21,
-  "CMG": 36.581
+  "CMG": 36.7,
+  "ABNB": 178.1
  },
  "trades": [
   {
@@ -1050,6 +981,88 @@
    "reason": "back to average",
    "pnl": 12.22,
    "pnl_pct": 4.86
+  },
+  {
+   "time": "2027-01-01T01:35:05+00:00",
+   "ticker": "CL",
+   "side": "sell",
+   "qty": 2.6697,
+   "price": 94.06,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "held 10 trading days",
+   "pnl": -0.51,
+   "pnl_pct": -0.2
+  },
+  {
+   "time": "2027-01-01T01:35:05+00:00",
+   "ticker": "MAR",
+   "side": "sell",
+   "qty": 0.6357,
+   "price": 399.81,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "held 10 trading days",
+   "pnl": 2.57,
+   "pnl_pct": 1.02
+  },
+  {
+   "time": "2027-01-01T01:35:05+00:00",
+   "ticker": "MDLZ",
+   "side": "sell",
+   "qty": 4.0201,
+   "price": 62.79,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "held 10 trading days",
+   "pnl": 0.8,
+   "pnl_pct": 0.32
+  },
+  {
+   "time": "2027-01-01T01:35:05+00:00",
+   "ticker": "HLT",
+   "side": "sell",
+   "qty": 0.7183,
+   "price": 350.32,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "held 10 trading days",
+   "pnl": 0.02,
+   "pnl_pct": 0.01
+  },
+  {
+   "time": "2027-01-01T01:35:05+00:00",
+   "ticker": "COST",
+   "side": "sell",
+   "qty": 0.2482,
+   "price": 1051.37,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "held 10 trading days",
+   "pnl": 9.4,
+   "pnl_pct": 3.74
+  },
+  {
+   "time": "2027-01-01T01:35:05+00:00",
+   "ticker": "JNJ",
+   "side": "sell",
+   "qty": 0.9925,
+   "price": 257.09,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "held 10 trading days",
+   "pnl": 3.56,
+   "pnl_pct": 1.42
+  },
+  {
+   "time": "2027-01-01T01:35:05+00:00",
+   "ticker": "ABNB",
+   "side": "buy",
+   "qty": 1.4358,
+   "price": 178.1,
+   "broker": "sim",
+   "source": "auto",
+   "reason": "below lower band"
   }
  ],
  "events": [
@@ -1716,21 +1729,113 @@
    "price": 365.4,
    "source": "auto",
    "result": "filled sell 0.722 @ 365.4 (back to average)"
+  },
+  {
+   "time": "2027-01-01T01:35:05+00:00",
+   "ticker": "CL",
+   "action": "sell",
+   "price": 94.06,
+   "source": "auto",
+   "result": "filled sell 2.6697 @ 94.06 (held 10 trading days)"
+  },
+  {
+   "time": "2027-01-01T01:35:05+00:00",
+   "ticker": "MAR",
+   "action": "sell",
+   "price": 399.81,
+   "source": "auto",
+   "result": "filled sell 0.6357 @ 399.81 (held 10 trading days)"
+  },
+  {
+   "time": "2027-01-01T01:35:05+00:00",
+   "ticker": "MDLZ",
+   "action": "sell",
+   "price": 62.79,
+   "source": "auto",
+   "result": "filled sell 4.0201 @ 62.79 (held 10 trading days)"
+  },
+  {
+   "time": "2027-01-01T01:35:05+00:00",
+   "ticker": "HLT",
+   "action": "sell",
+   "price": 350.32,
+   "source": "auto",
+   "result": "filled sell 0.7183 @ 350.32 (held 10 trading days)"
+  },
+  {
+   "time": "2027-01-01T01:35:05+00:00",
+   "ticker": "COST",
+   "action": "sell",
+   "price": 1051.37,
+   "source": "auto",
+   "result": "filled sell 0.2482 @ 1051.37 (held 10 trading days)"
+  },
+  {
+   "time": "2027-01-01T01:35:05+00:00",
+   "ticker": "JNJ",
+   "action": "sell",
+   "price": 257.09,
+   "source": "auto",
+   "result": "filled sell 0.9925 @ 257.09 (held 10 trading days)"
+  },
+  {
+   "time": "2027-01-01T01:35:05+00:00",
+   "ticker": "ABNB",
+   "action": "buy",
+   "price": 178.1,
+   "source": "auto",
+   "result": "filled buy 1.4358 @ 178.1 (below lower band)"
   }
  ],
  "day": {
-  "date": "2026-12-29",
-  "start_equity": 10256.358462299999,
-  "trades": 1
+  "date": "2026-12-31",
+  "start_equity": 10228.700869299997,
+  "trades": 7
  },
  "halted": false,
- "last_daily_run": "2026-12-30",
+ "last_daily_run": "2026-12-31",
  "status": {
-  "note": "next decision after 15:30 ET on trading days",
-  "decisions": [],
-  "last_run": "2026-12-31T20:28:26+00:00",
-  "market_open": true,
-  "last_daily": "2026-12-31T01:05:50+00:00"
+  "note": "7 action(s) at today's run",
+  "decisions": [
+   {
+    "ticker": "CL",
+    "info": "94.06",
+    "decision": "CLOSED: held 10 trading days"
+   },
+   {
+    "ticker": "MAR",
+    "info": "399.81",
+    "decision": "CLOSED: held 10 trading days"
+   },
+   {
+    "ticker": "MDLZ",
+    "info": "62.79",
+    "decision": "CLOSED: held 10 trading days"
+   },
+   {
+    "ticker": "HLT",
+    "info": "350.32",
+    "decision": "CLOSED: held 10 trading days"
+   },
+   {
+    "ticker": "COST",
+    "info": "1051.37",
+    "decision": "CLOSED: held 10 trading days"
+   },
+   {
+    "ticker": "JNJ",
+    "info": "257.09",
+    "decision": "CLOSED: held 10 trading days"
+   },
+   {
+    "ticker": "ABNB",
+    "info": "178.10",
+    "decision": "BOUGHT: below lower band"
+   }
+  ],
+  "last_run": "2027-01-01T01:34:37+00:00",
+  "market_open": false,
+  "last_daily": "2027-01-01T01:35:05+00:00"
  },
  "price_sources": {
   "VEEV": "yahoo",

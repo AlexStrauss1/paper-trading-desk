@@ -219,19 +219,19 @@
   }
  },
  "last_prices": {
-  "ABBV": 290.272,
-  "LLY": 1325.21,
-  "KO": 93.31,
+  "ABBV": 290.78,
+  "LLY": 1326.73,
+  "KO": 93.24,
   "JNJ": 253.5,
-  "MO": 76.53,
-  "AAPL": 337.105,
-  "PG": 172.395,
-  "CL": 93.865,
-  "COST": 1050.47,
-  "CAH": 280.165,
+  "MO": 76.61,
+  "AAPL": 337.33,
+  "PG": 172.63,
+  "CL": 94.06,
+  "COST": 1051.37,
+  "CAH": 280.96,
   "HUM": 385.55,
-  "MCK": 1091.27,
-  "BRK-B": 586.635,
+  "MCK": 1093.0,
+  "BRK-B": 587.01,
   "CB": 381.39,
   "ADP": 321.51,
   "WM": 247.22,
@@ -239,7 +239,7 @@
   "ELV": 446.47,
   "DUK": 132.17,
   "CME": 324.22,
-  "DIS": 132.8,
+  "DIS": 133.12,
   "TGT": 178.7,
   "GILD": 178.29,
   "REGN": 1060.48,
@@ -249,7 +249,7 @@
   "MDLZ": 67.81,
   "PTC": 197.0,
   "OKTA": 254.05,
-  "PANW": 515.94,
+  "PANW": 514.17,
   "WELL": 266.81,
   "UPS": 119.13,
   "XEL": 82.41,
@@ -258,9 +258,9 @@
   "V": 447.41,
   "MAR": 432.09,
   "ICE": 184.09,
-  "AMT": 195.635,
-  "ANET": 228.615,
-  "CSCO": 134.585,
+  "AMT": 195.84,
+  "ANET": 228.02,
+  "CSCO": 134.31,
   "FTNT": 214.82,
   "TMO": 728.63,
   "VZ": 51.48,
@@ -1425,7 +1425,7 @@
   "trades": 0
  },
  "halted": false,
- "last_daily_run": "2026-12-30",
+ "last_daily_run": "2026-12-31",
  "price_sources": {
   "ABBV": "yahoo",
   "LLY": "yahoo",
@@ -1447,16 +1447,10 @@
   "CSCO": "yahoo"
  },
  "status": {
-  "note": "next decision after 15:30 ET on trading days",
-  "decisions": [
-   {
-    "ticker": "+5",
-    "info": "",
-    "decision": "more signals, out of cash: OKTA, FTNT, ADP, CME, PLTR"
-   }
-  ],
-  "last_run": "2026-12-31T20:28:26+00:00",
-  "market_open": true,
-  "last_daily": "2026-12-31T01:05:49+00:00"
+  "note": "no signals today",
+  "decisions": [],
+  "last_run": "2027-01-01T01:34:37+00:00",
+  "market_open": false,
+  "last_daily": "2027-01-01T01:35:03+00:00"
  }
 }
